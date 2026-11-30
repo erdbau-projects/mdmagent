@@ -1,18 +1,28 @@
 {
   "serial": "838ebba597a60444",
   "model": "SM-X236B",
-  "dpcVersionCode": 23,
-  "dpcVersionName": "1.3.1",
-  "lastCheckIn": "2026-11-30T06:14:54Z",
-  "profilo": "integrato",
+  "dpcVersionCode": 36,
+  "dpcVersionName": "1.5.4",
+  "lastCheckIn": "2026-11-30T06:15:16Z",
+  "profilo": "camionisti",
+  "impostazioni": {},
+  "stato": {
+    "posizione": true,
+    "bluetooth": true,
+    "wifi": true,
+    "playProtect": true,
+    "schermoAccesoInCarica": false
+  },
+  "lingua": "it-IT",
+  "linguaIso3": "ITA",
+  "serialeCifrato": "RUgcEMOC5B2X\/XKcI+H7lKGtCjJZBsEKQ\/3GYEGwGUK+BnCI+1tSbj9bhSKmPoUmttXW6wr5BEUbcbboTJEd\/RTfqLofwgiItWP+fi7TExTMZiS6EEETTqsQDX2Oku3T0unKfessDMP9Bzsh60hreknjUWzm2vNFsQLOV3hWTr0RI2734OjyvVMyABhO0HQk7iCjdxIeVUNeJck4K773vG9dMyby0wQMk56k5UQfcmdQ01ltaF1rkKJ9P6MaYtaydwvs5THo3I8bsOevI7GJqcy+E5RkxC1D0\/yPrk1\/3J01EUewofd+3tDEgm2Az8bewUf6tLDbKai6olboI78jWA==",
+  "simCifrate": [
+    "zfDYvOUO779JXkWLHqYWdOLNG4Z+WhYm7CYR5NcCSc4xuhrEWKcaYiXF438f2WZqBy\/sFUAnVjeS6KvFInrd0UnbO690UCgN7JSN8W+s+uOLsUcS8A01Yw6z2oavdAh0ZoD77c0zUnJxbqET6kTavtT1NaKPYN6DVduTd3Hp0QgQOaVWTQK89ctAqrYzeljFGFiXV5xEwoAInOSMnJS4YnvlX4QrYJOTCrpXuhwOPbthNVfzIW7VzS80itis\/mn6dn1iPjEuYHz3dfuGJeqY5fkFyg9C4tS8mJWhSAkojftBYyGYfW7gmfezcSgvDrZzCbCzfjho9HHA80lJlDuEvQ=="
+  ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
       "versionName": "1.7.6"
-    },
-    "com.carriez.flutter_hbb": {
-      "installed": true,
-      "versionName": "1.4.9"
     },
     "com.adobe.reader": {
       "installed": true,
@@ -33,9 +43,6 @@
     "com.google.android.apps.maps": {
       "installed": true,
       "versionName": "26.47.01.1022347503"
-    },
-    "net.osmand": {
-      "installed": false
     }
   }
 }
