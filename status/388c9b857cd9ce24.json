@@ -3,55 +3,38 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-11-30T05:53:27Z",
-  "profilo": "ufficio",
+  "lastCheckIn": "2026-12-01T08:29:01Z",
+  "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
     "wifi": true,
-    "oraAutomatica": true,
-    "schermoAccesoInCarica": true,
-    "bloccaReset": true,
-    "bloccaHotspotRete": true,
-    "playProtect": true,
     "telefono": true,
     "inviaPosizione": true,
-    "volumeMinimo": 50
+    "intervalloPosizione": 30
   },
   "stato": {
     "posizione": true,
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
-    "schermoAccesoInCarica": true
+    "schermoAccesoInCarica": false
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "52Ag19nDYmho6i\/dyNR17RolPgATF3hJb4qAxgxtuZJWKO3oMyM\/gNgVLWZV9cs81QUNW8zj5+qeoOnR\/azftnjHt5a0Swe3mQLobq4BtMlS1sHZq17ubSKdtthqACMuSVB822To83b0AdkRg1QDw4tK95ZAG3yEySWyPXLraFcltINAEUkVLmL\/4uU3tR9Bey5EkF0aPM86FPWHQ1tE0ll09nfN28QyQHngeaqtN0fXwEPCPUC0p2r7SeXJB3U3ma6QDp6CsvuQIGTBa87EfUs3YE67nvTAwX\/\/uMncJL+33vzy5u1d0duA6nzMpA22s6CYmz4MRQqFufY9O3sItg==",
+  "serialeCifrato": "JuatW7wB2vVkmQwmNXjMjGfqSbksdVH6FB0Wa6eJhNGqRf5MPIfWxYykdWvMKc56sNxzINm6rbOI2V+m4VUQskT\/vCAb02\/Dl5hBKj7vJiKVfuVc2vaCwhOsi\/hShyy8IS42kgkXjJuTLoIzs3TIzWlET0aPTOEPUP2YVGgryyHS6DXP7s9Su17FKTj1N1CGGSDSB8ZPulDjBPHtCFgQXB7Bv699S5tZ4FC4MzC3OnbyyadXxi0pMn0y9+675uoXv0QAi9Vu3Z1HWUSQbaDBmewC5qHC41FunkftPk5TQ4gLD5yc43rh+8Q\/b6xd7ZRWtyWdDRfAYmnblWPEAT2wUA==",
   "simCifrate": [],
+  "posizioneCifrata": "THTfXJeO0ErKGtaDgFz5NjTo1eyGYtBQRb98TmrJtz81LO0laA5QtiFfgDWpbQGcHjda07Mmrb+A\/NZrPFADB+j7dKA3IwFNLtyTFWG06T\/04GvY8nDD5Uhymg1uYpMwe8iuMWWcMTj1t440Khc2D6qcGhojo9kF0paMZJcwEyrixoyBTIeuVCmvXUz5Lb1qX1lTTzXSmKDzPAGM24AjMS11qJBF6pbVgs1trVd6TfDyINrhIl4PZYU1VjZZL1RH4l3Ke6VUKFW+7K3a7Vn9EbPPCdWKZmpL6gzglFryP+L6XAhzY98sxULDLTecQWl85gV3f7koveetM2lCsHIayw==",
   "apps": {
-    "it.rentri.appmobile.firdigitale": {
-      "installed": true,
-      "versionName": "1.7.6"
-    },
-    "com.adobe.reader": {
-      "installed": true,
-      "versionName": "26.10.2.51485"
-    },
-    "de.mts_ag.android.mts_smart.mts": {
-      "installed": true,
-      "versionName": "2.2.0(165)-MTS"
-    },
     "com.sec.android.app.myfiles": {
       "installed": true,
       "versionName": "15.4.09.5"
     },
-    "com.sec.android.app.camera": {
-      "installed": true,
-      "versionName": "16.0.00.77"
-    },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.47.00.1022347503"
+      "versionName": "26.47.01.1022347503"
+    },
+    "net.osmand": {
+      "installed": false
     }
   }
 }
