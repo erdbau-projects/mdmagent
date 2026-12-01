@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-01T08:08:13Z",
+  "lastCheckIn": "2026-12-01T12:05:36Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -24,9 +24,9 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "tvqzcFMe4Bc+obptz4yTabdADAmGQI1z3HwBUL7Dmreo54dGu3uWkkbKJokvfLuGf8cZY8kMyxojvjJSlSw6vwue3R5mEO+XL4XS2ii7f+ZN6jeL80fJNkus\/Qf+4EnQ+cVSGwTyAdRIZnTYVfuFZybSwt1AUw+BBbtoN6Z5VnTZUX37uu6xswwLwkAFn986BM8rlq6vC20aJKcDCkh\/2XqDSlYNiIh44oiS2tqbm1MX0oI\/4BB6946PIe9Bw5NyC\/TDCdRYHnhUSLZzL6NUtdsCXQBgnBkxFBDHxHTZeAlgm3YX3+2GrYd\/3uN7GwAljNCAJ6ttk4\/D\/73nelSesQ==",
+  "serialeCifrato": "HC6p5M\/H2sRwWeA9lmYOzXJC5LMmqjRIxYZaxT0budObK\/O5OmC4qbOLFcDixjzthgFW8yEhYS3BxJqj\/BmbhoOPtndMUmvYds\/LdL1x6E9uKLR\/jDgpjxa0+1+uIj3nP\/xrcEP+48RjQmQZXTCDHd0vbEkkIpyLcvoupKCihlB0Y4BX9LnjTMNRgjvenWzpB4JIrXVd5m3juSbHS7Up\/G1wNnAOtg6r0HZlxAeG\/Rn46R6B81YmtHR0Ch3t\/InffakonolflQqq45cGhqPQm\/L\/F50v9SFc5jlcPUWTG4i\/pbps3VEk1GrPPrM3Xsg+SFntCBBSuoqPa0IFnk27EQ==",
   "simCifrate": [
-    "WlEJZL1ERxkW0QE6LzVT4CxUv4snKPdQUlCpVZXQijcBOZkK0R6pAlFXCfkctTcwH5thaFCBT4L3i+NeE5INRrXgbrg47zj3JBNjq0S0YzbXTJDKl+dKmnL+ZDIMATF2ptbd9oFxFw0fU1so4zA7\/j4UT2p2KI1lcvXj+t2k2vt7hnDhiMqyWLAqlksvL4rqPd8GLWuEPPxoK46cXOQstt8qOmOxUHycsnwQrfAF6\/bDarzFig3LICaAeD16wwYxQGWq45XKxK39dzt8S1ZScQhCLLQop4W2iol0FZAdz\/RF2HDnff9fCK0OZtfILoaLs5PlB64NvfstrnTsWN4eSw=="
+    "ynvvAACcrCsNbUWqiSEDoUDnzCugCeVQ7mGPB3pgonCpQIdltF\/WWwmbt0v\/AonRGBLkDsH8pwq+aeucWPQpPJbP\/LyoJCJe6A7oGXB3xyI1oCb5gcsSvvNozJqqMwY9EI53ydExz1ni8J3ewccOos8NOU3UrtLbOIqk\/0Uv2TRG0QVqLvo+GESfbfs+Hc43UvdJwEMhdceP0TWYs5lXulWDBwyMOsSfDfkDEnPgaq8jJzsFUPrtvFvfuNEAmYST7tRgN7xGh2tvgAsEqZdToM1L7sRUpFSKY9sQly2yjtpzwcB4MY4BmrgNMAUo0CG77B9vvn1ZdkAUzzGY9Pn5hA=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -43,7 +43,7 @@
     },
     "com.sec.android.app.myfiles": {
       "installed": true,
-      "versionName": "15.4.01.22"
+      "versionName": "15.4.09.5"
     },
     "com.sec.android.app.camera": {
       "installed": true,
@@ -51,7 +51,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.35.05.969485213"
+      "versionName": "26.47.01.1022347503"
     }
   }
 }
