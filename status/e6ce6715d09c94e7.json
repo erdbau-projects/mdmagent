@@ -3,21 +3,30 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-01T12:26:28Z",
-  "profilo": "integrato",
-  "impostazioni": {},
+  "lastCheckIn": "2026-12-01T12:28:02Z",
+  "profilo": "camionisti",
+  "impostazioni": {
+    "posizione": true,
+    "oraAutomatica": true,
+    "schermoAccesoInCarica": true,
+    "bloccaReset": true,
+    "bloccaHotspotRete": true,
+    "playProtect": true,
+    "telefono": true,
+    "volumeMinimo": 50
+  },
   "stato": {
     "posizione": true,
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
-    "schermoAccesoInCarica": false
+    "schermoAccesoInCarica": true
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "D8qb1hg2+TIeZ78YqZl6fXqzCDgMGh4BYzZjxJcysD6QdzIjwpTMnuzr4htKdC9GMztzLfCjNbLcCtotPtP7JhIZ1VxO2lj7h9aRIwXUKhAaqeAAkhvXkh\/9oZZb1B1a\/uU6PaWZfA7OGFgBQUFw9yVIneMDs2L0HwgW9KexLBo2Yc2\/iwRumTWj\/nh+s6UapkDgO3mtIMU9+Ur0m6BfWrn7DVCE7DazeeVaIweTUC\/vfXq+pLzAXAjvjWS3crYN9qwjet2dRvyPBOSa7H9luCnqGRIvRUy+SmcIsufo1FZ6HayKDOLuVLgr8EORSrDhgOJSR5MmozYihBJq2lPNcA==",
+  "serialeCifrato": "kB24Ds57f08MpGSMFJgGuCpbdKeF0jagu\/QtzHyORG647A8JYnX0bK\/WldCteHfm4RN22d57tYnvHgFnoPpqt5pdPdLiZdhS2TKrMNjwUzvfMiOrfZjPjlGRQNuGSNmCNdUCo5c0aIQDMehPfQD3lgVVKYUYBXp\/fm\/que9WwBvJzjo9bXX6VZ+zeOnAw\/NGNwUkSzZoNpN0bPvZbOrC\/KQIQv\/kNZYszAVMkv15c+3teLeVyQ0U4miZddRoBpmIgYMDb\/abLtiC\/djqC\/T3hc8HlZhrIzxO3TajX2UyHH3tY7Oz961LzLuv9yaXg6+pPWARfHU2xd+pS\/CSA96GRQ==",
   "simCifrate": [
-    "ij7cd8saNasd\/4EPeOAAX3VLKZc2OMZKl282RamICB9znEwx0WgMRRoT3\/l7YdMkNDkFh9rJzfsBc2979xpgTp2pGqCLPU6xc75PYUsanGglhqBXVFrGPH3LX4OsPlig1H0UnGSqCAN7zJKRVThMaWzX8IvQnf+LbGk6QG83IiqVC9Ajde9QUd9hFzoIm1UOVYBZKTHiE4rKme2RFgSZJoEgEjRq0nFYy65NRaWCkikGDssk7GQ96+0Ek1oY9D+x0j\/qvwyxcobVfaga\/yo6COhc1dop25JakbM0PmElv0TRvKCfGIyZYiUiVgDhnvJrAQtWdwQfASfrgtX8rLz0\/w=="
+    "aYmgibgnA2ilC\/8586L0R+OyY2bFffgexseD1cXoHsaIltJmvofo7f5eNcoazQUG6cAUAtIzgUUd+3cXLIvaeHtypZtWJ6wpFT1gMnaPu9ubFX2L8H5PY\/ey\/oUKWDE9PQ4B4b665QfMcUK7M+2c8knzgRh965Lr2Rc4ER4G1akrCIni+q5VfmMKmVErhZqZ9ArqculmWnkeCGGTEKO0sfQkv1ttVCX5vauQgNvfPgLZmPsEB+4oFlYmEqZiXxGi6FNyjgn\/OCP0Ac6lekm6ze4VY35TJVUy1k0NNWc\/SKtPXpsYOnyO3gYGYYecxp1oWBiAjg4RL0hSWa7\/8YU9vQ=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -42,7 +51,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.40.00.989295350"
+      "versionName": "26.47.00.1022347503"
     }
   }
 }
