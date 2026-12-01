@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-01T08:29:01Z",
+  "lastCheckIn": "2026-12-01T08:29:54Z",
   "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
@@ -21,9 +21,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "JuatW7wB2vVkmQwmNXjMjGfqSbksdVH6FB0Wa6eJhNGqRf5MPIfWxYykdWvMKc56sNxzINm6rbOI2V+m4VUQskT\/vCAb02\/Dl5hBKj7vJiKVfuVc2vaCwhOsi\/hShyy8IS42kgkXjJuTLoIzs3TIzWlET0aPTOEPUP2YVGgryyHS6DXP7s9Su17FKTj1N1CGGSDSB8ZPulDjBPHtCFgQXB7Bv699S5tZ4FC4MzC3OnbyyadXxi0pMn0y9+675uoXv0QAi9Vu3Z1HWUSQbaDBmewC5qHC41FunkftPk5TQ4gLD5yc43rh+8Q\/b6xd7ZRWtyWdDRfAYmnblWPEAT2wUA==",
+  "serialeCifrato": "84\/oyz\/vGo7DUC+I2Ko5PBaemj7EFS5VFkidDmSq9\/duRWgNMIEFNsE3\/1a2RCDyvFShA+s6\/keOV3ojE39YJ3cS7ehQtRevePcf3iNIsG776MquM6NQU47z6PHui4OtWZOvaQZc7thI9i0pWhHhgZ4Sz4ltaWl\/KhBCOZHy3iWxWSdYYCLncbgRBlLdwmQBNU1vc\/19gfhgO3852Zb9a9R\/fjYN2VZQkvWJl90zgZT9LUQ331314FKxrL73gXsCuIfs4HDWDsdZCFQ01oeNYCqmaJE+gWiEKBWX4yVbrI1T6IOFuRNL1aMLovjkmwd4mCpGG0++7gMa0fDMm5qe1A==",
   "simCifrate": [],
-  "posizioneCifrata": "THTfXJeO0ErKGtaDgFz5NjTo1eyGYtBQRb98TmrJtz81LO0laA5QtiFfgDWpbQGcHjda07Mmrb+A\/NZrPFADB+j7dKA3IwFNLtyTFWG06T\/04GvY8nDD5Uhymg1uYpMwe8iuMWWcMTj1t440Khc2D6qcGhojo9kF0paMZJcwEyrixoyBTIeuVCmvXUz5Lb1qX1lTTzXSmKDzPAGM24AjMS11qJBF6pbVgs1trVd6TfDyINrhIl4PZYU1VjZZL1RH4l3Ke6VUKFW+7K3a7Vn9EbPPCdWKZmpL6gzglFryP+L6XAhzY98sxULDLTecQWl85gV3f7koveetM2lCsHIayw==",
+  "posizioneCifrata": "RJ3rxPMORCrgC6w2TQws7zq477\/W+JAUFFk\/XtFXXKZd25WFLGr\/t8hK2XjbVTYIORIKg78v1hrNVnmnFXvJRlL34XoZp0VruGudxqMJKjGsT15LVej9xH4MdM3m5zVgK8m+3J7C8xHRmjsGfQ3Xxp\/6z6PPoJ3ef8Vhw\/Q4j4WcFQtMZblLnwD\/Zat+bXtcGLhMJxk6YMfhGCAhPkqkDHpi1OQ2VyTHZdBfsh8l2d4Y\/VpMIAAyAmAaRfPE6gUjDEisgjCVcQeIJAn\/xkwnXzoAPfkCL\/ckf5RcPQZ2Am6J\/\/iS90wv2Mpj\/\/zFST9\/aRxQhg4fGcbPHmxK3J68ag==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -34,7 +34,8 @@
       "versionName": "26.47.01.1022347503"
     },
     "net.osmand": {
-      "installed": false
+      "installed": true,
+      "versionName": "5.5.2"
     }
   }
 }
