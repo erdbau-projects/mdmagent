@@ -85,24 +85,8 @@
       "nome": "Servizio_Neve",
       "apps": [
         {
-          "packageName": "it.rentri.appmobile.firdigitale",
-          "displayName": "RENTRI FIR Digitale"
-        },
-        {
-          "packageName": "com.adobe.reader",
-          "displayName": "Adobe Acrobat Reader"
-        },
-        {
-          "packageName": "de.mts_ag.android.mts_smart.mts",
-          "displayName": "MTS"
-        },
-        {
           "packageName": "com.sec.android.app.myfiles",
           "displayName": "I miei file"
-        },
-        {
-          "packageName": "com.sec.android.app.camera",
-          "displayName": "Fotocamera"
         },
         {
           "packageName": "com.google.android.apps.maps",
@@ -110,9 +94,26 @@
         },
         {
           "packageName": "net.osmand",
-          "displayName": "OsmAnd"
+          "displayName": "OsmAnd",
+          "permessi": [
+            "bluetooth",
+            "foto",
+            "fotocamera",
+            "microfono",
+            "notifiche",
+            "posizione",
+            "posizioneSempre",
+            "telefono"
+          ]
         }
-      ]
+      ],
+      "impostazioni": {
+        "posizione": true,
+        "wifi": true,
+        "telefono": true,
+        "inviaPosizione": true,
+        "intervalloPosizione": 30
+      }
     },
     "ufficio": {
       "nome": "ufficio",
