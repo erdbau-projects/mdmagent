@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-01T13:45:19Z",
+  "lastCheckIn": "2026-12-01T13:46:05Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -24,9 +24,9 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "LN7c8aD1UpcG5MkktS9W4iV73RtCQJgedVL\/DZ7OEYIonWvwU8lfaNNVUucvdlgSClDSHnoNNmIXRZZfEJ3u1Rjb1lIlflL4ZUoCOPAIfD9\/XCfGuE78dkYHYS1VkmIerrZJwhHRaPRACSH3vut2Gwg7j6wW6geDdZONVmQDyEoFypLel8E06zRhUrUtTCPAV3\/w1GQ8RP+hI+E3g12cRp9oxplAIBG7KnIBWveTPdXYHCBjQgnQW3KwyUSEp\/i29Tlzki3NCZi70S+ZHqR3pO5iK++PYYMF+tcwPyfARJ18Uq3BSADJxVOVYQT1d+YV2LMbeU9U\/Bq\/BFWNMDzfdw==",
+  "serialeCifrato": "3tKd0tubpdowATGa+Vb1pDx1Ck0b\/m4ohlues1P\/bc+SCgLCw8D+1U0zD+Htyx3c+a0KpNj1WsMvJW3HKBro0fHNsDra7fcDawQ12prQAq\/DtpkLYHO6+7AhR4okp7auLKaMioGlrcTDeCg+I\/3HJvq+ir1n6zO+2EMktIWjPzSZMht\/uMenB+5iP9o8T6N3xASJPuH7FXexYPjXJKSZZSB7KEVIg0zU5EgAyaPEqumOm8SQfvNbmXqfnJHb4LVdOpLQQXBxEKYXBRuzpSd0kXwpCR5Y2tkIBXz8oX7hPsKqTXnXVDoBfkDyycGVRdf\/Rb8UTa7qjIVmHM7Czri4gA==",
   "simCifrate": [
-    "G7leSz59xFBdtUkaUJYieaHLEbDO9VZVzXTuDnO6\/zEVqxQG+ZJG8ni9Iv6l3\/dGeRWkUfWpPFD9KZZAdLpxXpEhdWh7KSU0Js8\/BLsuOnlVxBYuQMRGm4NHng1mWUGq0PgxUWpBVSOQ3M3CnxXg2IARI0ro5NLHJLWDotEiUAOtepWEuh47w11uCkE7J6w0y3ZVtbEsQOYZd+mouwYilbGbLp5\/ZOQW6rhywJoAKAM3klhOE8SeUE9sv5Ouv6Uv6aHXckoYUmp22MtuP\/JQUBTPh50vI9\/eCOH53gO0WhVkWMh3n\/bGbbZ7lZhPmXIWLD2SHTs35RjmOb2JKNJ+gg=="
+    "Ksv8yb4r46Jn3lSsDAL1c3KYDE79+3yR225j8vieiJorFEYqHoQ\/LiCM9UC6CI2GyDz0uvYEJGUK+yIMawxvcZ+PpUpTXkw88tYSNMkr4kj19jBHfjlR07z9ynctr2qSo3GOqU32GACRo\/sQYfclIQQ3XrnDZu0EUPEBB3vCgakhYXTu8jGq+R\/uiXpaUnKnsWrKJ7vhdDR\/LnZa2kbRdk4YK8pT3cgTsXLzVK28eh74hllNUXSWynA7VIx4WkKfPXU4IZ6eJvvMBD8462KAXWoFfmGamWU2ivLOjhIXzB5TCoYMZ\/+elY8OPltKiHse\/UqES\/UCfKpQkM83t9SJdQ=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -39,7 +39,7 @@
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
-      "versionName": "2.1.2(156)-MTS"
+      "versionName": "2.2.0(165)-MTS"
     },
     "com.sec.android.app.myfiles": {
       "installed": true,
