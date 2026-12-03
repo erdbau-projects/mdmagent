@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-03T08:04:13Z",
+  "lastCheckIn": "2026-12-03T08:12:03Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,9 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "lRTl2VqiQCCYUzCPSOpkn3VFPnLWH+HIsOS18+N\/IuNt2vkSHuWoHidV6FVZh+UkBmrKJ2umhBW6MnUc\/8TfWLYRscqNLUaDOl0nPfQSLZKLPYehXTsPpCPZyuoTBQNCInZE0fwnW5uMNw3DCdM3s6aMvYmc1zuWgUl\/OL80b7cD3T1Cl49r4j94ocxQ60ZRFQbqTp1r\/TvuYdT07YaDrLN+OGbxmXlRlrzY41TCO0xjwe5hsBAoDD6YRIdqW2BGvMhvCe7fbO2GH2n\/5Mzl6xz+fzj\/Dy6jQXhG6PztN2\/eOqDa6wk+vdtLasIViX4NqBbe1ZvZrdBb0DXYlBTQUA==",
+  "serialeCifrato": "PWdLhvhxNqrpdBczQDS3yC4M4vOMqJbhnolu1juG5h3ptDeyaF9bp\/I5idkYoImYbTbjJ37XESCjm482X2twrdY9SDZwH88JxRkFCiLTDYXg34xXfta4rgnWbn8\/KyxbHaYYQ6O8CbXmPC8x0y9kggXaiS8t0n\/omayfazR8NqRH0sHYbhyrIIZHAHH\/zeVv3OR0IZC4bLFaJvh14VxyKib68w27k12upjbak1xVE9EyK0PNWjHpOBG3ep5MZJh02\/HIuao+UIHw244fJ3B4\/b7mK4hrAZchQS0YBl2x3iPFxDKgmVFoiVTLWKVGVOekir0AGSgjXlYm8JJIgptvPg==",
   "simCifrate": [],
-  "posizioneCifrata": "PgMbEJxQQFu+uSG3olgaQ2MVHSaV2B1TuDDnXQ7OgESifeKYfozjw\/5DxxBCMoNLZIBuAIGgg6vKP+BYLT65x1vEjF5AOZK3xZfeSTf+mu9mcBNqIS5FBTXpVVIgH7MCwTDIdMUtLTptjGY\/LXlDQgB\/aFEOxbmqGk29lsjRzNdEvVO2xRFwk7pNH1mbLXAD+bRhHRz0z69ps\/AiaDF\/+ccktY6Di13wD7uJ4HOmXBIla4CLkD2k6nFuxmgwCgutkPHZh3qZge6tXOL1NCsc8Xl7ztV8nBpu0uLjKMGgEgXDXcLW6UEXVjEClVFskO+pX2hPuUGRAUSHH5GotdfA1Q==",
+  "posizioneCifrata": "ZawoLqSWaBuucIH9xveE4OykWQMWSNyG86htryTNqhN40DylBHdq2OM\/olOaqkpU0Xrwa8UjhvWrVdxHvhfTKf8dlfd1sfdQVVJqhdX6GixzsNamfPhxKq6c\/oDHeag2UqzCCYkjCAFdTwxCW0nkoc7GnhyeMvv\/HafWYt0M7V7pjPS0mcomn2CyOVQVkXwPjOjxg1BHhca22ByTpnKF1n8E7t6Ow+vshFKiqgTew9VjtUZx4Vl+I0blXE2IXuCypXSi4NHNky3YZrlSt7I0+HS8v4cgj9M+7FwduRp\/ABHGaxiU9SVNj2tXx5+ZQcyvEpBGcs\/QsTRlr1nKk3bvvQ==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -43,7 +43,8 @@
       "versionName": "26.48.00.1027729593"
     },
     "com.foxit.mobile.pdf.lite": {
-      "installed": false
+      "installed": true,
+      "versionName": "2026.6.0.1026.0325"
     },
     "com.android.chrome": {
       "installed": true,
