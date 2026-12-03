@@ -3,38 +3,51 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-03T06:32:07Z",
-  "profilo": "servizio_neve",
+  "lastCheckIn": "2026-12-03T06:59:57Z",
+  "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
     "wifi": true,
+    "oraAutomatica": true,
+    "schermoAccesoInCarica": true,
+    "bloccaReset": true,
+    "bloccaHotspotRete": true,
+    "playProtect": true,
     "telefono": true,
     "inviaPosizione": true,
-    "intervalloPosizione": 30
+    "volumeMinimo": 50
   },
   "stato": {
     "posizione": true,
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
-    "schermoAccesoInCarica": false
+    "schermoAccesoInCarica": true
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "0A\/f2UiAtchPFrbGvkovYVKwamRLU7i5I\/+Y7LSBnwsryImSVssiaOY72ClXFQapIFMCh65FzvRLqqh48t4Hn\/7rdEKH4x2npWaTMk9fWWFINuBSOHDACFAs80EihixZGcsXntTOon4uNAnmSLJVfVfhCgBzLVehDSwIkGk2I\/2jHY4xKsLq95SMosvvENZPNbAklGcUPT0p9iW0OxyhmHCXk6VlGq4YGgkdkISZqDdFK2eJfY3+MGWGKLY+X4ZygCZlj+k20NaBSLeLHQcQRzIMpysNi2JdCC2B9YBgUGOBQO1ICiHoRlG+KxY8jEa9vh3w5lClPvPihRCt+7mFBA==",
+  "serialeCifrato": "EkkUEreS+25S5+c8tKL98lwCOJE7RQ61mNklkrTI09bk8bsU2XrZL6Fmi+g0U4zLs67AlLOuEVozgqtoFG\/veO5\/dTWuuXYrDb\/agc9Kjj+2eYafnsaiNkOoRCHZY5F5PPNhZNt8cE+v2QXEV5mF16tDMJgOvYVPO2z0sMpViPAjeU2VQTkyfsx36TPHnYv8I8lJ73vaO4b5ICQRtssJ1VVrOpRyLYagD1UxVyOWL6hyB8eHtOHkmOZz+p4GYsHdokIJa16nUk7do\/nrYYyj1QvVlsTrhTFuWFX1PduvidN\/KERbHJIC+tSbBOCHayMxDTLVDZdzdn7ZO41Y4sy7AA==",
   "simCifrate": [],
+  "posizioneCifrata": "qB\/KrdVihBtcKqF3vINzOIHqMmgP5bfI2g5Y4wpOI1k\/q\/xlvxzx4L4Ewf5eR7Um5Z8klcOGHajF3t5tDdLgGejN46sMlf33vt8P\/dsKLPkVpwiaDlG54pBYLOr7V2FTexNAHDZkNf4wLF+kLgiqP8Gb8V9+LgRuw23e49htVn\/Y27D5dvxw4rbcspVrlReO8ptwZpAZ0bTA9x7V9Fcv7gNNiGAyQ7h37nI9sRnp0FPaEWtp5yUeIglCaf8S8nqx5ayAt5PaWvshQbCJDooJvKKQbKsYy8BjOXDDTs77fAd\/ifGyFAdsm7Auj0CSuyvadVzzAPoZpAEZYsMJh9D3Fg==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
       "versionName": "15.4.09.5"
     },
+    "com.sec.android.app.camera": {
+      "installed": true,
+      "versionName": "16.0.00.77"
+    },
     "com.google.android.apps.maps": {
       "installed": true,
       "versionName": "26.48.00.1027729593"
     },
-    "net.osmand": {
+    "com.foxit.mobile.pdf.lite": {
+      "installed": false
+    },
+    "com.android.chrome": {
       "installed": true,
-      "versionName": "5.5.3"
+      "versionName": "158.0.8127.92"
     }
   }
 }
