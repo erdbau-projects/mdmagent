@@ -1,17 +1,28 @@
 {
   "serial": "8657661bfc27033e",
   "model": "SM-X236B",
-  "dpcVersionCode": 19,
-  "dpcVersionName": "1.2.7",
-  "lastCheckIn": "2026-12-03T15:35:24Z",
+  "dpcVersionCode": 36,
+  "dpcVersionName": "1.5.4",
+  "lastCheckIn": "2026-12-03T15:36:39Z",
+  "profilo": "integrato",
+  "impostazioni": {},
+  "stato": {
+    "posizione": true,
+    "bluetooth": true,
+    "wifi": true,
+    "playProtect": true,
+    "schermoAccesoInCarica": false
+  },
+  "lingua": "it-IT",
+  "linguaIso3": "ITA",
+  "serialeCifrato": "M91Vx7vwCA\/iYJsEVd4vG2zi8M0+vWU\/q2\/4wX5U+6d9cV94U9PRV0t3tCjUOlm7lIV9U66tmChEC4dp5CTKxXcsjjxemKWeE814f4zPDrSMyzKOBQBiz\/TA7ZOh2uzbSSqUN5MPr32nf8WqvS7K2Ok6iYeHF2OF9CGnyH7HzlRLyAx7ITYgk0+0RPFjAjYbLG5Vdi6u3LKTAEB+rjCFY7qge8\/fwAbEFcQWIvXiDZVYzdLH+KKJqZYXA+d6qe7mWIYwdylazeefDlrxu6MssK9anpNWbuOFWdKoZN63nPXVJ\/UkZJGaZofthqLoPNygLArgOFYCNE2SvC+ehJtC6w==",
+  "simCifrate": [
+    "RXxY9\/aj0aOpilJZ4B3ZcQgcnuMVu6yvDAX21o2G\/BXo9XF0ZgJCuw23h3HDPjRQ+w+eAbzNai4J9sNJNuCHvg1KtqevTMga0+nL99sp7z\/zD4zD3g1S1yOq8jiNujKTr+ITE5q8xBgFEUKQmGVroQIc3tnwtF80n6K3fvbFEZwpfwTQmYLP8bxNDXb+A0LSRojP+s\/\/Ip9juuYZ2NQl\/3SDP5VO9vJ3tTzKwubyCLnhtlCIG\/sHOF0DosL5aN1506MH\/FkH1bzOC\/rGg7W\/SiXtTbnWvTW9bikdSGCd\/QAgQEJc6WQTmgWsHUBObnt6p\/gzv9t4nWzfCUI85fsEVA=="
+  ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
       "versionName": "1.7.6"
-    },
-    "com.carriez.flutter_hbb": {
-      "installed": true,
-      "versionName": "1.4.9"
     },
     "com.adobe.reader": {
       "installed": true,
@@ -32,9 +43,6 @@
     "com.google.android.apps.maps": {
       "installed": true,
       "versionName": "26.46.00.1016872485"
-    },
-    "net.osmand": {
-      "installed": false
     }
   }
 }
