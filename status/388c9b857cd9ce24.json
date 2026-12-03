@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-01T10:28:08Z",
+  "lastCheckIn": "2026-12-03T06:25:59Z",
   "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
@@ -21,9 +21,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "spUWt6PR9r8nWmuPJiCpLQGffwTMKgp3yYkwsuHYso6oLBYJ0wwYF+9myGxhfn+Y7dU\/bpzGGw0Bmp667snCHrRr2gdY01prclLhLTfhFcJ\/yrdFeaw0O54BbbywrvA\/5bPYdQFWJWXVUOo0MyZnmDzt961exx\/2LmD6F1z5yy8mPepgF03tfZfBES73OYX+LFsgVpWU78YGuVgoEVxMl76nGa7sNyMs9sG6XcbKBGeuA65yetUi\/5YHoUSWostCT7uxQL0KuNRsrNNzWTls1NZpI1+oT1Vex3QK4yqmGT\/Hd\/HRsBCbrTqhlpWdqaAPSuSQsRQXK4eGjAIsLCIvNQ==",
+  "serialeCifrato": "lTw1WFPqPsbZQmUBKXsl8S7msmirYxsqNwHZ2oJ7\/hrSZUX7+hZ+r+JsGnjqvaFFTyoN+5A5WGb4ieY1OCOoQmWMaUYXWLvyD6zVIrS57gcHnX3HrTs4QMhwiDRDrJ0HYGZmbL6wdymk6pEIC98YZ6PbqbNjnqe51dOXYiQMREle+9BvOwLRHPb75GO9ud6DMqNxR96oOHZmLtGwJ95748K6Bh5owJp9YL310JRrTKsiWH4zbMaZalbrG98fb1aHZa4lhCsz9UKnDOaXEnmy8Q4KUkulnjhHCXpNMtmcn0t0\/jvvGF8MmxlUFYnjzn+Tr\/4bK0PyUQ8alPrjAQKrAw==",
   "simCifrate": [],
-  "posizioneCifrata": "Giiz8A3cPBN\/BXr6AAr7mqpP3vDZa8GuN2uUUQ\/6xa238c7\/XZ7TPylGG\/yHbCPocuUqWrXKHJCd4E3kiMqjl+MTPVVvDk6pfeNrfY\/ISg6zS0vDy3uiBCeRsm4EIAsifkSQidKsFGvJFrmoXaPA4IeTmcQo+OabWmQINcGzEU8iM5C\/dgBDmy11P7eXYqgxoWZEC2R+Omz8OjP57FFFeAbOjFvKYwhqm+rIdUP8Uj38PfncxdPEZk8R\/N\/KHwtkI6T2wh6hNYZ+XFXrhp7hiHEqOMrYfbapKMCPaP5BSxbdCNpsW1KwnPfzzte3os+OzmdrA6b\/DEUzEieLQT20Bw==",
+  "posizioneCifrata": "CYjUWbNq0UidgLuOIzT7kugDKdxIFmpxpE\/MTlky7cBJlXkdM4F21qyUVLsYDrSTpin2T\/HFtrdntLHiXpsn2MPsyK68Cwac\/mCN+AP3jc6XHDKHoLnriJti7p1WaQgDzfknMq5WNHmOBd69miKw8QjzRdFJVFREcjiHOaFivN6pCu5FJ8mNK6AqvhwRU6kh+gIyZgE6ETp+SXJAB8CpSXs5\/5rKFOe4DB1VhVRqNYV8UMasx4BlPGPlrGi6xKFam6U+cLskeq2tFy5XhF\/9Kt8UtgxBWq+AJJ81MKkTNNTYJReXIR8x9GG6FIGoDPPJ\/hYQW8CMGtpQyqomiTBegQ==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -31,11 +31,11 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.47.01.1022347503"
+      "versionName": "26.48.00.1027729593"
     },
     "net.osmand": {
       "installed": true,
-      "versionName": "5.5.2"
+      "versionName": "5.5.3"
     }
   }
 }
