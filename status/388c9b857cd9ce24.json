@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-03T07:03:02Z",
+  "lastCheckIn": "2026-12-03T07:40:44Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,8 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "R+Cipy1icV2S6CzS82k2Fw5XAMIKtnVCdv1eS6BI1\/rIO4WGFsM1Mlp1b6DDR2wxlqd\/WQW+TKHDuQrALAxa3yIS0QQS9Di2J7kjl6GL4GIkGfizmHEvbt5SdFNJChMdafSDi98n6X3RGBwjxleaMTlvwgrLcb+AK1zgpcvuL7AdnlO+Fv4yYmr8dYq8SXvZKo8ioIHcYdmZS6dsOPFti\/eVCr\/f1cPAzRno6uNvu7\/isf9k9b9e+3UDwzBtPCM4A9USa5z+U\/F\/gXKcwNGbN5w145q2rn3B7NKBZAu\/F4xugQ1qyNVF8\/wZdhk2ezcqQ8RZe9REJ58xqgu9Ik8sbg==",
+  "serialeCifrato": "51fVdaHcfqLOXvznXv4Q\/5gDBmBFgHgm\/qxX7nN725FpIzVtXI0RToVSJPTxBCB9Y2v6uhTK1U5PoEGqUroA4wFB4ZXlsM+jwywqaiNRYw2viGejGTjuono7cVkfbfxdF5eFzJVAka8o3jgW9Qi9RwPu8pF+T4PIoEJaN+oi9k5caPGynkqfSa0NmviH3GS3\/ejfodZSHtFpW2+kU\/2gbvCnJSutj5dKJYqDdCC2Xel3ySmQn37+gjOnHedoFWZyp08zUqisUa\/IgLnB+rXhJjhFmxVUq92tF6McO8\/Sh2tN\/qeVP5OkfqahgP0uf9LEYqLLgAKgPKqzkAFA3FRCGw==",
   "simCifrate": [],
+  "posizioneCifrata": "e6X472wCsv5El5P9hys8aM\/98CEh1Voi91bmp4uIdVzarxSrmidj5ysbr2eMrgHHqmrkkloQhqDkjAHj8hajWiaYTQaAunF44WUOvBGPMJlld3prwsQs9eeDMh9VHKO\/VqloP9axLJmTEhDAxp+BXFAOEVX9uOlLi7r8gS65G1lQUyeV+PqfR6LRez0LBjUgSVtyX2NVCWWjbLWem+ojIt9wDCMkn7A0+PamiFbha5zsobqjy9Fh5kp47QfNNQxcCKlqrgOqJvAxbvebZu2q8hKNcZiP92I0ccuS27y45sY\/oq3vqkS6Z1W6QBOukGZvir8Znv5zCgqaemgXeKbBTQ==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
