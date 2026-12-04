@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-01T07:12:10Z",
+  "lastCheckIn": "2026-12-04T06:12:40Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -24,9 +24,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "tYJRbUiKViwHeo00o0raaFUZCteXyO4f9A9rQ1ds2RAvKD67rl0hkJr2mKGUsEwJiz0EFJBcAoJSIr2dHcRmZTTVO1q95rZ7arztuR7yh9meR9xwtPscKC9\/JBszUVyxON7IA\/c6XRVSxCit+6BjU4BEbQcPgl3Viakg+jAzTdgAQYk5jNDlZxT6jUWda6yZC61mrYUl2L0rlKGDwX\/14Li+w2T\/D7lyAaNVaVCW3nV\/FcHP1mLKN7Dm3UANws5B2CKXBQoJzWyJsTOnPk9s7M+77+Bhs8T7yTgb2hYX1PdIR7x5M7iYDq6g64TTWhgYT0ZSRIu2pfaP9TyuQtV0yw==",
+  "serialeCifrato": "liKnw68Kd4JPKLhaqxDVdiuXLeN9eFF0W1dYKMg98+d2b0qnfVYVX\/R4zHIam5sXgAA+FxfXp\/ZJ3BXO0YoL6Gu3oenbCiciSbCVynu\/4Rw5x6BtryAKVZSmy8uxyIAdiQsavG+Av1Dzyk8Wi52G9kWDPKQOVtVVOufwSZTQwN3tXBtbp8Hb2Ob5pp7+R2RGLUwsOkp3x9prs6nHCHDxmclbiPk6pQJUPzTML+5Jtg5zyNKcEyPp3nfEE5udAUpovH\/WbP5NZ\/lpDLMND1kpGaBtNRHftA7GLhS1SEI3BXGnxhMBxcVeBQkHcXJGOHG5LCZnu2DTut43wpZJoEIrmg==",
   "simCifrate": [
-    "AlSldmVH60mLCivbgLSu3RVnGjCX2Bne6xe5v+GJ1kZtCPstzbvtRiXW2kX+RwZ4FVkrnv5c\/XsPYgI3tl9ktCka6Xo5qlPvwDFSKPTxhCuiXUqAPTnU6\/+j+nzwItLTinbD0\/ZX7H4vKdti++oTNZ\/Em9OOjRPBeBl8bM3ou40u7VvN7h83suE9UJMuGhY8vqFRGWcteaSAbqmZ8XglKv8dX5G\/Z5q\/GUkaNPeO\/AHiiX5Ku\/Mykrahrhr+nozDbrf0SNp2MvqlNR9BIxI1DyitAZ+EYg7SF\/5PwcnwrkaGo3BsmUEEgwuMV\/SPTOuQaBximMXfdPUxIr8xmTME6g=="
+    "xN0NF3hkLK7G5Uljz+4QMpCoGigQ89bAF8dnoBIaT2NmSyO\/qWxx0aBnbyUDO\/jAy22HUxSBUVuuP8\/eF6tX\/NRtutN\/ksTrNsI\/6Vga6evNsD9KaTcWWrOnxwON14pwwZJEyY0ym+XmNXm4JfrgVE9vnN56iSwaPjW7akS04zgk7wIKpTVliD5pQjg\/8IJa6wYCKlyWtF+4PN2u+7qZ9HkO+OIlpprbF+VaW16Ywg83iH5LNv\/ou40MoipBUtMaArsGN2EU2vygb04GjtNwMIUgBJiTF1gopeFmykmEUDEbWJfVeS8wFnk5V3B4xn1xNAa59pALG95bKONgv8aTGA=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -51,7 +51,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.47.01.1022347503"
+      "versionName": "26.48.00.1027729593"
     }
   }
 }
