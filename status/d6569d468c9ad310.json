@@ -3,26 +3,35 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-04T06:55:05Z",
-  "profilo": "integrato",
-  "impostazioni": {},
+  "lastCheckIn": "2026-12-04T06:55:46Z",
+  "profilo": "camionisti",
+  "impostazioni": {
+    "posizione": true,
+    "oraAutomatica": true,
+    "schermoAccesoInCarica": true,
+    "bloccaReset": true,
+    "bloccaHotspotRete": true,
+    "playProtect": true,
+    "telefono": true,
+    "volumeMinimo": 50
+  },
   "stato": {
     "posizione": true,
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
-    "schermoAccesoInCarica": false
+    "schermoAccesoInCarica": true
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "3b9gx81e+AeDK5toUBy+AUxrL10wRYVHdOaFI7GHd+6z3qMvMhZJ09yM\/nqgmyNWACdP2SrVFmSbKc3x1AfNGKox0plkqYh2I9SYhI8SCZgGRNBNkKggmfiZfK6uQw4czprFlk38t1TiUrXG3pYeQCTTKBlizmWr9AV2g1ESUkIb7\/fK89RNiVmRwrf+WvYRZueYOI7W7Vqcru+AYkrBlkoJwITVu68\/RL4oDM7Xizjso6WNGJ5qBWuuYgijvnPjYTVQpOyR5GkrFK8PusmfX1mInkavabqmnMjVbY9b6BLPNt7aET10\/ju8mkFvpKJaAgYnKyDeUl3oo8oAFd0Q6g==",
+  "serialeCifrato": "UBEA9EiT8UZ307RZjewveLFozIlpeHTmSBSq+nrcgnJHqKnYxBTiTHaqT4ACI140BBd2tPRhcPTOaCIrADTijz0LKWruErRnLvHdWToOb72NsFEzqpe3ZKVy07DR0CCN\/SJtj9yVVZL\/KVd2GapNReorYMvEVsfbCYuLtPwUgaHyZ7tyATZ+W+XsixB08uaaVCq8yR7C5ReRYsy6EwGait8NeRpCqkFsTLaaVnvIPbamG\/qVj9pXPCa2C\/VyWwY0CQMAn7MmYPCFSHrY3WRn0BGw4zRRy9s5ci0wMkSmfUOIIvrJ0k26ZI7kWXuwckPt\/f6PquoYYfEsu8IXprMPdg==",
   "simCifrate": [
-    "H87JYgKNVbc79KdTh35CsMmkCSALQirhXT1QyL+\/peC1\/WD\/UtOdU34a81rRl3PdQbJid35SZuSrsrcGxb6\/7NN6Ve9OkRAq\/6fHe2tLFu2BHiPR8ppfPqEWbJOrVPojq2qc4uZYFEdQq8NxiCho3ORebBl6Xe+Aw1mXyVOmSKyrp1HDfhlUZ23ZwdjfDigv5YRfVbXLO1LsR6LYqPYpJqZT6EohjYeq5b68LVnZ2McydB\/mcQWS9aCskeSVQOSJUcjpV1YDqtpDAPrAR4z5cfYc8MjUeUnzy9WyoqtTEccH8G2lch8hqmEGBjusyxXKGdjDbPcEI4762e3d9TTfyg=="
+    "UOIbheCty7XnX7\/ec7glWdJKJdpSkOezN1hbU9i0ohkX4hrb7StlWvcw95T+exJQwgn\/Pb4W89iKO6M\/D1emJkLOHJWZo2cc6A2ZSPUh3r+NDdD3FTTXdESP\/bZYhhH\/OcrYtQrLGrJC9yOKQuKnDU6Xx5MxNEzDxLyBn7CeaLsRTKI3OR6mR4VjMgUoDWV4MfVP8+U+owA\/X3ES4YVjFFetRrH1Va5pYr9vydsftlqxpKi2qI855VYNi3qOExbLbscJZUOrnpivaP0N4IV9SyjhRSWvraE0wJEqaMDUxI3UVXsRiXBjU1QMg9NUBuwrIfBCAc165EQTKDKf\/FuSdA=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.0"
+      "versionName": "1.7.6"
     },
     "com.adobe.reader": {
       "installed": true,
