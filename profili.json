@@ -197,7 +197,11 @@
         },
         {
           "packageName": "com.appgeneration.itunerfree",
-          "displayName": "com.appgeneration.itunerfree"
+          "displayName": "com.appgeneration.itunerfree",
+          "permessi": [
+            "microfono",
+            "posizione"
+          ]
         }
       ],
       "impostazioni": {
