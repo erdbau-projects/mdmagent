@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-04T09:53:00Z",
+  "lastCheckIn": "2026-12-04T09:53:26Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,8 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "0x8oPndqueOP6SUl6p2UYDtn24sHCL9FDhlIQO3WeyIUvq3cWaEDgSYUXHnUYMVSVDkpETeu3OpaFme5X6caG1kLBZ42iQ1Rdf0kSzUCUK56oYBFop7ClgoCixYZaa02FV4ZEs+4IcNbSmNYmXugqkk5P070SOAvJQFJwg6A5JoHpl8awR3xojRwVChpKp4QQcQBT4XfZw\/CIoD7LqUDouDGP+QlkSB5SjcqtCN9KQE1taWPrn+TTOva7lbuCYlhuC+I6neO4\/jwmhrBZiSCegvBWGFboplkucqVs2Vf\/bXoQP2u1cDqo8R\/bI3oYqXRgC\/SoiM92IT98NPUjJd86g==",
+  "serialeCifrato": "oLCcvgjrE25v0\/VkGaNa2e6WfQ7OAO+X5xU0kGiuJSzOvaa6yG8M8WN0yGngu9J6Y9Gbzwbmw20sfr\/1jqXmlu1yDVxB5R8mESFwWdQAjaPx3zGnc2yHVy\/7AecN+HbokU816vAyYBOyRuII1TIvsJXWtEMPImdeBKsbwVpSIQJvaFJ7CHWUdvqAWy1+XIQyzeJShV4TbHQ+1ATYEeaOp7KcVWGarrOr3TcKdKgA8geLtZH0Bb5X44HjnNJlTinJ5mUIOxJTde28JykFc3lC6HofY9ITC29Oaf6V6dSoq5IZddY4lN9FOXauS77LDzjGWDH24d\/cB5tb5Vkw9vP8wQ==",
   "simCifrate": [],
+  "posizioneCifrata": "6Fzb\/THQokoSVj9j2WVh4t3i2XFXOKoLT8J7k0X77ea3rduhUyh2bcBlD\/VI5zwvQmf8yQvkTsiE1neowyl\/n0uIO+klfUaTfYjUtLUhO922JQBn1cyMbdRXLuaA9iaqhaBLGk1S+t2BdhPCzel+6+Min5quYexdES0msGay+L3IJI7Myp4DLt+YD+DK6sxR59ngk\/F7YIc6DPNN4HdnAlI7al+AnchtTwDTiVycFajevjta8ErNpt36npHZtU3lY1ymcIq3laGyX+NQi41InGg\/FAhoXs3UhCCqTszS9N\/Qe3iVoWcYhNfhhLOdGaBf0SvnQ47ExPBIw7Qbva2dLQ==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -48,10 +49,6 @@
     "com.android.chrome": {
       "installed": true,
       "versionName": "158.0.8127.92"
-    },
-    "com.appgeneration.itunerfree": {
-      "installed": true,
-      "versionName": "10.0.7"
     }
   }
 }
