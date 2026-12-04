@@ -194,14 +194,6 @@
         {
           "packageName": "com.android.chrome",
           "displayName": "Chrome"
-        },
-        {
-          "packageName": "com.appgeneration.itunerfree",
-          "displayName": "com.appgeneration.itunerfree",
-          "permessi": [
-            "microfono",
-            "posizione"
-          ]
         }
       ],
       "impostazioni": {
