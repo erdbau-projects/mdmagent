@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-04T08:45:21Z",
+  "lastCheckIn": "2026-12-04T08:46:34Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,9 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "eHdz39mVLB1+0HJlXY44\/loB5c8VuNaasMSe8meT1qv+zTcgBJn5fKt85QGC5YFn+LraFbnSmMajuGM71GkkeByuI9IXUmTrvkUucJUbH9dk7S237f2jZPEi9p6DWgjaYHNVEgly3EsJFlddywn2vnUtE7CbGJzm19QmLG7Xg8Tez45DwcacmH2x0r9z6ByZOcMV\/ys0a3kH5L9Dkw6sCH6HUs5FKmcsuEGOLpRDuMOsIFfIfSX0iffbopE1PHkeP1GclDLGGjzZPibmuO8QD7JZZ6V2yO\/e+X6ewSg2tjYoqWQXM10UBar4WsUTMZFkz1CiXJae6ArkcGenCoY7iQ==",
+  "serialeCifrato": "4KSAbDaAII8\/r5KSrfInMVvL3jiAGQIInXoTbP\/fKohJS1a0vwjcqBGYkOh8rwKX4q58DK7oaet3xdsFaP\/A5PiLjeeBFBCxLCBOKYhm4AX\/RmXHN0XECwcPUJhIpjOrYnGqI38C1v0roclyTGGXD6GVXnUc+4K8WGVd1vqHwLKcKOPOJzIOP\/v6zIjscrf0HZsrj5DAHGGRwsGujXeWRsOD54\/roMVucaW+VFGU8EIXnbksixrNOe9NwQUMq+jjZomC79dUsynSPOHtQ2Pf1vmlAPELpPtzNHYhCjP2tkegiCmit06raxnDABgL76OvnWpr7fn3qoP6dSzRlFnMgw==",
   "simCifrate": [],
-  "posizioneCifrata": "tNB3yEsoLLpqTYT0N0C6t4RdJ22BmfGC9e+udGSzkPROcydQxxP0YG956dvsegvj4Y65HjXHGcdLyL77Gk8z9GXzl5iXSm\/0BMSQmzBREZitSDxadzhv7+K16RBiQ9fZ6wHSUFL3eot6KRdWPzze\/16mJ751TRBYzOPhVaEzT2zVN0TnwNybFFmybNtFcYvrbQT17T+5oPPI3K2IC\/ndzzg7SAcsqn3czMI70lMXoQuopj94GuaOcllrPc9IhoU+BLrCCp3HWAPYbDX8LolPSODE3Czm1b08ek9tyASpB\/FrcCUFluDI5thwxZv9m1LV\/D0XRrt+Iy9zacEm+JNnlQ==",
+  "posizioneCifrata": "NizOD5bIFjMD\/SvuAXR8JHHLoY6KW6kui0ksYvjn8DbSAEpezer7ox57fKfqE+oyXQx2LvAygqH5Y6QnGfj3HocTkB\/DhAVVaKpLdGpyGLU153zV\/v6yYykt9PQa19OmDnsuTTzjA0bt9AwJlXO\/X3B9uCX2tvia4CT4Suf\/reG6d4csxBYUNdFNzvz41gYtT\/SSzCTmGIAt+XdjYIUy8wfg7VQ+8l8Af1N6j\/gEs1d3FiqTOTfnQeg7OQnW3a79FvqRnAGhqUBbiebY2MOJwmWw1pBLSN6IJedLh5xoI2cXz2G17mToFgJ36NAyoRJUdtvDUuzpyH5EKI99KYSlmA==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -49,6 +49,10 @@
     "com.android.chrome": {
       "installed": true,
       "versionName": "158.0.8127.92"
+    },
+    "com.appgeneration.itunerfree": {
+      "installed": true,
+      "versionName": "10.0.7"
     }
   }
 }
