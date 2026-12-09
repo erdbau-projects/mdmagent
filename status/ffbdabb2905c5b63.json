@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-09T06:08:36Z",
+  "lastCheckIn": "2026-12-09T06:12:36Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -24,9 +24,9 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "lKoZzmDAyL9O1DxtH5U3FzxDa2\/Z6zaUe1q6YDeilBG69d9wD14e71hmE16+pWG5NzB0JTPniScrntwo06HJqpTsASUC7HOs9UdMwgNPe0vGY\/vpaVDuhAiVVo44CpRmndOpMBNl3eoIGbfBjykQ8kTToLN0JDSknjcJpcf58MR88ljVcHn3xs15f+ar4cHAiukrRfFFS61vLDYD1jKBmD2bYl\/0n\/IjAZ7u+IH\/OANvstKY796+NUl+zrilurRz\/OaYf3AW4EFXeFnGXvPPQwcsbDB3ChotsIE8lH0BCbvc3VUXExJvJ9uwvA8Tgrsa0OddgJN8ZRhyLFPBdaPprg==",
+  "serialeCifrato": "T8HJb\/sAuJYdT9IdsFMmf09a7mw59LUQpGVHzTh01o+jeXbEflFEEsLGyNzFzt4uSX1Qi3Ozo+UhFi27rU0VyMlWASMJk7HXWcvqmqcyjgHRZyK1eaWOXpVt4JCOV+PUBeWdFsbwUoRFLquM4mRUXomDRX7zsm0h+kXhJlRKp5sn9wfIdlx7saAamQU3fJr3inSuVyvqSc93asChKbaritJCX8wtb7615QZaqfCad66KUaxLJoo2gcXEOIlWPQ70m1HJ\/1w2DTUqx\/d3JPCXuXgxQB1ETTn1wk60ImMmARFV1c6Q6G7p7ZtCTlEtPOK4JMJMwUb8lhPGTrJWF7pDeg==",
   "simCifrate": [
-    "Z78Wr+Gc8SOiqPYVAHE3vGQaFemxAK6pVZyvGYQZzYj6+Qp0kzshkVtYBMYnDLe2WqyTFgy3j\/nWbP1+2Cu9plTZLZo0VDjGG9Bns+aHGPGOXyhmDmCqKFBGM7sGPxQGi2brgLpo\/Ul1qhJdbHBlJv7WnOA1gaI\/\/J00WFznPMdca1V5ri9uMX3ubmyti47ki2\/j5LEc1cNKgSbhuThKBb4QTdXUYwn1sebK5JScRs3yZPj8jxfSvirTQu3mNFc8E1r9Ifx1OhVONeLssOcov\/UBEWHN+YsPsh\/v7AR8Un7hRcOvb0lxDCDQYdKb1Na+IDvIJqqSXeBETwXZFo2feA=="
+    "cmaXY+kFfXUVeyfDN4y9ctHe++38yH9K5ClfloHsxwKEH4PvP+vNLZjMuC3EWsIx\/S+Md3YPp6em8DJpeNkg2SAcKigErlBTADWSI9q1vJZUF8KZHIuT\/ofw7hbMCPmI3iQRMRKoODZNDLpTH3KFIyO5fVYeOtWCrec2eFO44JUgDRxv9wdmPZdpdkhIHvyU8gi6whDSIV4IUIpqhwy3eaH2b9LrYqr09+x8t3i2BBREz0W\/4dv7RJP8lPR7o09U2bIFWf83vXvGfHhrxURbH6mZbVwar87RisQ12WhxDGfgCtcxG7R4cXhEoMCGhoU+FMuVjr4yae+wvLxnXHi1Rw=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
