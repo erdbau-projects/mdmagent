@@ -3,56 +3,48 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-10T08:42:45Z",
-  "profilo": "camionisti",
+  "lastCheckIn": "2026-12-10T08:43:05Z",
+  "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
-    "oraAutomatica": true,
-    "schermoAccesoInCarica": true,
-    "bloccaReset": true,
-    "bloccaHotspotRete": true,
-    "playProtect": true,
+    "wifi": true,
     "telefono": true,
-    "volumeMinimo": 50
+    "inviaPosizione": true,
+    "intervalloPosizione": 30
   },
   "stato": {
     "posizione": true,
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
-    "schermoAccesoInCarica": true
+    "schermoAccesoInCarica": false
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "ebic8V\/NV5CMnxo\/WLhd0NXC8zwukmJUj+LfZR1DR+c+zfTK3mSQNwaY9bBsMTPnEAZtIyAXkfBbuB9xHxfF9nF2feCBJcuLabhREdp7ndoXDyHAqhWEj3GHicVXHRkMulsSfrmGmcCoujZHbl+HqzTIVtgb\/xAg01X2MsSKhwqclxeVW3j\/DGOIwhwhYzZcMXxKIWVQxYm5R7u128cj2Y1TZCj8hHqz2r\/6rYux8t\/2u\/DtRwR44hxNJm98iBw0H21UNdmRHhbb\/CMB4MuEphPpnSxIqwvhOQuHkJNI6Tye9m3lL80ap\/58BotojhKuwTxwbEm3g66\/H0R0XdJjLg==",
+  "serialeCifrato": "mWKoYVmXCBouJxQ\/+AWcOFaD7KrnDoPyVg78xxD2aNncmWimKK7\/grR50B9f3YlIymKaZE8xd3vYfZZhPbkfHsDAD\/x8PnkvSQJlR6LVq4D6NCvZPK84DdsZsfMp6iJGZwkijDb0TWD45Wx7vSyIR9mbija2HeqbgPeyDfY7Axyt0\/4CiXodmRR5lYfdiICmT6\/QcEBuOhipdvVYvPBX1M1j8S7dcisOQXSPAEOZwHFflYSOCdhuALJzCXh0mOj9xbifjgCc7ntBbCqL92jP+9jYxF\/K4Hc6HA\/RJc5CoWgZrwOGn8BKLzSio4PzZjPclmc2Mz2Foo6F0zDMXXHm0w==",
   "simCifrate": [
-    "WodKLWEdsDS9TDZx8jVPnaSekBopRDi9iLA+3CkriTp6U8sHLCbzeoWvE6ElJCDgy6bj8std13GK7qQxMFYG6yrBaMMDDbZ+GpUceK+mrekcIQHb6bugdk7BFmnPyhsTKmxcnsIoBiP3LbVRrYCdpiK5VrjkiPCGqLqQI9PwS1VbxR1tfEA6YQJKct\/xgp3t0YJJoN2FiEjd8aIvM6FyUiLJAV4mpptASvrwQ4TKpVLmr5G6Zfe09v27nCh2A+p5acrvZ5zxIOGdJuoYZPpUQQXu9aGoHI6QmBTN6HYGZcDJvbE4tqKCgPv5K5dcLgK7KYRdq4nAQ9DvcVE19szbSQ=="
+    "wORmIYsAHeqBKw86+rm14rpgoNunx24wEGsipf8xGCGPiBz8uKJnOhdBnaGgHpUn+SvjYpT7sE6WKchaYCejTVYEiHf2WKaCskGdb8dW4+bBNT7evsaFSpR+JmAAN7YhEM3Pto5DNq4VKPD5Qw2z596orbazIpNKai5NN2chGpZXe\/t0ZqrTOMiErmUc3MpgIrPAagfff5Ysf3IbUPdcAsqtMJzGgWs\/YoIIPUs6qGIPDNUbjj42QPGJ\/OOBcdic9bVQQHZcEtMhB1yRKWrrlbjwp8V7VSOLD4rHItUpESdsKkkalzPkiPwqMGR980sJxLukYRfJCxRFHJr33rkBIg=="
   ],
-  "posizioneCifrata": "JQP14GuYFoqNbtA9\/9ElPYh0Jjai6ir9H0+TC9PY\/VElq2E37MDGShwRNsDSRazbTi9CR+6jgGv19vk3+csfMWKAtFMacz6heCyU47bAdtZEVQe82emhtygizpZ8r4cXhf2o1zfHJPHIzCRwQ3dyNr9+HlCopRQ68HVZF3w6pvraK5xZFut+cAz0CY8HUdhLPA+hKwv+sCIgU+B6n16QvdkmtMzyuFuQd2WvidPzydGlFzgcUBdbqgsYy\/jLlONGgw2lr89lFNmR42OMYw5WHOPapENu1azdVmr5LXWSqdEjfeW9PvIn1MsTznD+bIpa1L7scR5qutd8E5U8q6ZzmQ==",
+  "posizioneCifrata": "X9cfI5KpworYZBIV31HipR7TLX4dIt0+8kfIMualLmNGiuJ5oZJEvNVWiSdqmmgMU2tb1Aoa4bvqfgwLXFiU0GrOdhplATzuZAcx7Y7Gi2XMJdWnFdb3jdqAP1a0AEPCP8KHnyIiFyo6CF1573HnvvQzScKeZJegvab8Jrz2d2QhYrhE7C3oXJkI7ksLUo4LSBD0yGGNkwW6WFI3SL5AK3WzKQ5vb0ShDB3GHWJ2qWQmhj4v\/MK9BJqmW3\/k3Wps2xDqs5aL19RQDuq7XuwijZw+9HqgRu5FSleYBSIdvE00NTM9J\/TVtk\/e9ttMrG3BJ4nuEl+ggoZdNIuycyZY5w==",
   "apps": {
-    "it.rentri.appmobile.firdigitale": {
-      "installed": true,
-      "versionName": "1.7.6"
-    },
-    "com.adobe.reader": {
-      "installed": true,
-      "versionName": "26.9.0.49916"
-    },
-    "de.mts_ag.android.mts_smart.mts": {
-      "installed": true,
-      "versionName": "2.2.0(165)-MTS"
-    },
     "com.sec.android.app.myfiles": {
       "installed": true,
       "versionName": "15.4.09.5"
     },
-    "com.sec.android.app.camera": {
-      "installed": true,
-      "versionName": "16.0.00.77"
-    },
     "com.google.android.apps.maps": {
       "installed": true,
       "versionName": "26.39.04.984891338"
+    },
+    "net.osmand": {
+      "installed": false
+    },
+    "it.rentri.appmobile.firdigitale": {
+      "installed": true,
+      "versionName": "1.7.6"
+    },
+    "de.mts_ag.android.mts_smart.mts": {
+      "installed": true,
+      "versionName": "2.2.0(165)-MTS"
     }
   }
 }
