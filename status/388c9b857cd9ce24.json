@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-04T09:53:26Z",
+  "lastCheckIn": "2026-12-10T06:58:18Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,9 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "oLCcvgjrE25v0\/VkGaNa2e6WfQ7OAO+X5xU0kGiuJSzOvaa6yG8M8WN0yGngu9J6Y9Gbzwbmw20sfr\/1jqXmlu1yDVxB5R8mESFwWdQAjaPx3zGnc2yHVy\/7AecN+HbokU816vAyYBOyRuII1TIvsJXWtEMPImdeBKsbwVpSIQJvaFJ7CHWUdvqAWy1+XIQyzeJShV4TbHQ+1ATYEeaOp7KcVWGarrOr3TcKdKgA8geLtZH0Bb5X44HjnNJlTinJ5mUIOxJTde28JykFc3lC6HofY9ITC29Oaf6V6dSoq5IZddY4lN9FOXauS77LDzjGWDH24d\/cB5tb5Vkw9vP8wQ==",
+  "serialeCifrato": "bGpQlsyQaJMwb4\/OVgDM3xsIlFv27flUVNzAFGTVy7kybGPkChpKeobPGBBgQJMB69xTn1t8MsqtzbFEDgIHuwHc2MQheaxT0kI14yW42bn12gtZqksDCnBdfDHgRgTqyDnVhcI0pNCeB9o4gwsOBnblQE2cWRLTSg+6OyqaL388G\/25NQn73+YHf\/RYLImKJeuSQ3tuX7UBcF89COPUpbhWECkHzCF4rzgRfpgCgIznQrFXpGbPkV2MccqrxxeGasJTzxCsO4CH5EI3k6RLmg2hD\/ttZcKV8rhLVHgmwOboLTYtirnc8kloZEL\/a8kWhNMa2y1fDPrnTM+KwE6XFg==",
   "simCifrate": [],
-  "posizioneCifrata": "6Fzb\/THQokoSVj9j2WVh4t3i2XFXOKoLT8J7k0X77ea3rduhUyh2bcBlD\/VI5zwvQmf8yQvkTsiE1neowyl\/n0uIO+klfUaTfYjUtLUhO922JQBn1cyMbdRXLuaA9iaqhaBLGk1S+t2BdhPCzel+6+Min5quYexdES0msGay+L3IJI7Myp4DLt+YD+DK6sxR59ngk\/F7YIc6DPNN4HdnAlI7al+AnchtTwDTiVycFajevjta8ErNpt36npHZtU3lY1ymcIq3laGyX+NQi41InGg\/FAhoXs3UhCCqTszS9N\/Qe3iVoWcYhNfhhLOdGaBf0SvnQ47ExPBIw7Qbva2dLQ==",
+  "posizioneCifrata": "H7eAgZFHt9vP6q6wSFUHgkEeF1OscCeS8efK+dSOhclPkh9g1oH8Hh5V\/x4V1qDkfCv0TEl0jrY+\/65gAm9TJewsOdwX8ELjTWJ44TVsoMEEh7gs\/dsw3m9dqq0R6SmR2t1jZNB2TdLNwQwOIqFf2gkr+KzfPGkoYr0hnTLht1k+pZND2jZxQw85tuwUc5icQoQOajHuhpvN+Df1ElnddgqpFKXHrR6Yuut\/+1QB6gD3PItREySPPR6ADU26GhsrSvVxXdxqQ0oiUD0Hswji1M6UMS\/V3JCAFtQuJ7lPiaIQBF3DdiHh1sERqo09JinNSSblgNAnKRwfCbagnKr0CA==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -48,7 +48,7 @@
     },
     "com.android.chrome": {
       "installed": true,
-      "versionName": "158.0.8127.92"
+      "versionName": "158.0.8127.107"
     }
   }
 }
