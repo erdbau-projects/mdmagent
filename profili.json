@@ -105,6 +105,14 @@
             "posizioneSempre",
             "telefono"
           ]
+        },
+        {
+          "packageName": "it.rentri.appmobile.firdigitale",
+          "displayName": "Rentri Fir"
+        },
+        {
+          "packageName": "de.mts_ag.android.mts_smart.mts",
+          "displayName": "MTS"
         }
       ],
       "impostazioni": {
