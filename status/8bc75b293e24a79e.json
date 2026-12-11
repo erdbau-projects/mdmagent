@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-11T12:07:09Z",
+  "lastCheckIn": "2026-12-11T13:08:13Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -24,9 +24,9 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "IslYepWnS7\/aO\/j00gW6CcI\/ra1ooElc28jCn6jhuSh3rxfVJ1jKdLKF2lTwn5yHHtTSlVLhol9lMVPQA3\/iYxIC7SHakIXS+4SDNfQ5iEF3XHcA+NQUy1wEpZqHgQrym7OYdf22Ui1ngxDADfGgJVFdfB+dnBjRDxMrHrAUHcOiIkv3N3RBApDn7gRoD4tgqq\/0o+I9ldI+k0vTA\/RiB+NRHe9zcBvMoCVTEDAI4S4gxI5C2+yQNGnNO6gtX1LofmEZ15MNK9CFd3w1pAoBq5GITxmumCayK2p2tWuHE4\/DE6OhfjK80n\/5U\/QswLmeDmFNRmk1dh3END3TE6XTFg==",
+  "serialeCifrato": "XEo3GYZEMkSlh2kgy7hQH+wJjy\/xPTGi6qClhQwanBQuuflcBwpKs+H6BtnGrx2XyEt3QBL+7ScgU40FUC\/XbTuH5qiGOSpzo7SRxMRtjISTyab5MJV7mbnIW0RdhrREmaj1y0bY+oxUEdt25Dz85CcWZ0Or\/dDGimkUawGAjC8C4\/iP9md69sfWC82sVxJzgWDICnoB\/\/zr53i3OhRawPE4ZtmekbAElYKUDxpUPRG8jxFNWTQTGGiTAHfdECkcGsxMjMy6Qtxvit4aEG1se4jt1VJ+UquTXocDP+aCTWwwSdVQYGi3IYHfiUnuJTNyKYsU2rZGuA92+r9\/lr134Q==",
   "simCifrate": [
-    "iYOB7pPhwk9eAFbLYPs7Kp082wT4TRNZl7Fg39MtJlHfXJPCLdTe25y4O2clDud8\/i7cnFpojpSlJew+L3yx41c4+8wmFP2OAmx71If0ZTzYAxXZz3zN2ThC+KuMwQYwSQBGZxzMIy7oVRrBm+lWTCXphfN0sYPKkr5PkW7hdW2lQbD4RQx1LLehn3kMfVWj8VRe9BMve6AUdN7tOJ\/BwsiWapGbAVqi12VufpRUJXLfmxBrgFS+Fb0PixR11bko+cK8bVKy0WtCkoyPfsANdDkDd5+2s9xEsovkbKCGOJK3pKZOzHUX+sTfwUb76gRGwe1n+EkIp3SLmDz8jXApeA=="
+    "85LaPrWMY8jp92wPenRelYUAzM0V60hmqECLxUtxsW+kk4vlPT5Zv4dDZEVp1DOyYc8P+f651S50NJZjjZafXE95xrQ2U63XhJaarzy3diP8G5qLVZ4T0e9bbjYU9DOCflbUdEByFvwP\/J8xDiFY1s0AtIPBe9\/ytuSxn2lgE0Tyc9RqHA1JZD6pKhN2ynrF07mP9fD4vZPgCQhylmhSXDreiSmJPFnfg6u4JilzGyfdG0\/+LVEkS4vYop5wBnW8wtQ5HnH8V35bd\/r2xZLc2E6S1u6V8w1D0eUzJSS13KpOEAknZ3p7xqjUMV0lsA7y4szawgn75cXK6EWwkvRD\/A=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -51,7 +51,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.46.00.1016872485"
+      "versionName": "26.49.00.1032234246"
     }
   }
 }
