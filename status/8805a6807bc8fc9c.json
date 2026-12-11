@@ -1,0 +1,48 @@
+{
+  "serial": "8805a6807bc8fc9c",
+  "model": "SM-X236B",
+  "dpcVersionCode": 36,
+  "dpcVersionName": "1.5.4",
+  "lastCheckIn": "2026-12-11T11:59:36Z",
+  "profilo": "integrato",
+  "impostazioni": {},
+  "stato": {
+    "posizione": true,
+    "bluetooth": true,
+    "wifi": true,
+    "playProtect": true,
+    "schermoAccesoInCarica": false
+  },
+  "lingua": "de-DE",
+  "linguaIso3": "DEU",
+  "serialeCifrato": "58ljxdymoiDDTyuQDl9iWUePDhNKXRY5mFCHT1mx7a78lrB1Py7G7QXcQ8ygdw8VKJgMpLgiTtP+6UyplXKoyvG7Vx8Vyd6T5Ivnph2M5Ia7IdYlY6EcfZI5wlZY+OX\/bJMShWNbDRsZo8dCfE53mko8Qee926jis\/oY78tS9A\/xX9SkY\/V+prTzRJ\/bFwJssaYitAwy+u6ezI1ywZeLpSG74QhpjilkAzdNC5R72sfMN89WmK3x\/ClU36RXwV\/mj1q0pnTG1Xt6HsJTnB\/3bqbjSwllR\/eaGu\/zaJDZKu3GrVtQQoHlqder+eAi4o7OSXNpReYT7hqZHSTCsNV1wQ==",
+  "simCifrate": [
+    "1UfrSz6cBLun7YvNZo14DVr9wHzAlXx7lophp60PudnKBMal6fFvN7xW1HEemjUvR9SJRV5cJwdRYDhnH1Y24OWDUOqSNJc0vqBCm+Lz0Y5TQHPxiVTFXRw6FoUKrmqrpi8Dy8ZgCzDOZmq3dobjL0W3EDAvs4vK6ewNmI\/3JtN5o0qqJoJl9+EOEdFpW+ylT4Fvv8syIHGle7yKM0v3CuQQkNNNHbrrTqdK7nTvCN14lvizskUApP6AlF4pTqQybUlrIkJ2vi5FYi+zRyaqh1zNa5Xb3z7j2PfqrjsOVy\/McZD5m54DoAeFvM\/u7HHXaAsIa2KOnSRda9X+E62Ubw=="
+  ],
+  "apps": {
+    "it.rentri.appmobile.firdigitale": {
+      "installed": true,
+      "versionName": "1.7.0"
+    },
+    "com.adobe.reader": {
+      "installed": true,
+      "versionName": "26.8.1.48379"
+    },
+    "de.mts_ag.android.mts_smart.mts": {
+      "installed": true,
+      "versionName": "2.1.2(156)-MTS"
+    },
+    "com.sec.android.app.myfiles": {
+      "installed": true,
+      "versionName": "15.4.01.22"
+    },
+    "com.sec.android.app.camera": {
+      "installed": true,
+      "versionName": "16.0.00.77"
+    },
+    "com.google.android.apps.maps": {
+      "installed": true,
+      "versionName": "26.35.05.969485213"
+    }
+  }
+}
