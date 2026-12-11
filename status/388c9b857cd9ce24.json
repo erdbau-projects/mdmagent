@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-10T06:58:18Z",
+  "lastCheckIn": "2026-12-11T09:48:49Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,9 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "bGpQlsyQaJMwb4\/OVgDM3xsIlFv27flUVNzAFGTVy7kybGPkChpKeobPGBBgQJMB69xTn1t8MsqtzbFEDgIHuwHc2MQheaxT0kI14yW42bn12gtZqksDCnBdfDHgRgTqyDnVhcI0pNCeB9o4gwsOBnblQE2cWRLTSg+6OyqaL388G\/25NQn73+YHf\/RYLImKJeuSQ3tuX7UBcF89COPUpbhWECkHzCF4rzgRfpgCgIznQrFXpGbPkV2MccqrxxeGasJTzxCsO4CH5EI3k6RLmg2hD\/ttZcKV8rhLVHgmwOboLTYtirnc8kloZEL\/a8kWhNMa2y1fDPrnTM+KwE6XFg==",
+  "serialeCifrato": "3x856ZIwTiLch3EMD0+iSet8M\/inb28as2H7+QHsFV70lD553\/MvdlwCTUtHkTO997avjjlOwgEtyzx3fHR8nXLVUBcnUOpyQfFN7lvKiBpcQjxqmSwWvWdvt8KB2Khd5kpYdFwYDYT2QE2\/j5S95hEnPojjanGPz3yP1yUsXIbAg\/5kGpwpn6bu4z5V\/iZSb7slqe8WVLW38PyaPr7I3LdlrnPMlsNukUo4G96CSsfC61htr1BWPCNpGVn69HAENgoUM\/V3up89kKGCiXBOdki7Sy9bza+cL107Xt09WEwOH3+VGB4pj+b8S+36qbIOrWtxLM+TCHnq+wUkY0oPww==",
   "simCifrate": [],
-  "posizioneCifrata": "H7eAgZFHt9vP6q6wSFUHgkEeF1OscCeS8efK+dSOhclPkh9g1oH8Hh5V\/x4V1qDkfCv0TEl0jrY+\/65gAm9TJewsOdwX8ELjTWJ44TVsoMEEh7gs\/dsw3m9dqq0R6SmR2t1jZNB2TdLNwQwOIqFf2gkr+KzfPGkoYr0hnTLht1k+pZND2jZxQw85tuwUc5icQoQOajHuhpvN+Df1ElnddgqpFKXHrR6Yuut\/+1QB6gD3PItREySPPR6ADU26GhsrSvVxXdxqQ0oiUD0Hswji1M6UMS\/V3JCAFtQuJ7lPiaIQBF3DdiHh1sERqo09JinNSSblgNAnKRwfCbagnKr0CA==",
+  "posizioneCifrata": "cnnm+XkC0vu8nQ4OERHlgwuHtfKQhQp5mYPTS9K3BMkqJ05SxGNNQMHhE3TH72PEVhz6A+1t1DZNo2XHNK2xe8PU4YSsFXwKQuN4yubO4QasbaVk0ZFQLW4L6BP4kfCuI1Z0o5tu6CQxp9Zo8XdLMWacjOnKISgHfcLO2ILIfBCJTG8wNuH+OVBVA3aHX+Vki98jKgGrRTm\/QT9fDP3BqCBkR2hrlNnHejlYWwt77SSiu4zq96W6XehbwLXqzhMsGObaMoxiTBDhHykiwI\/gy1D8IMPCEZ7+k\/hHcki1aiodsjngQEPpbg3YkX1qst0pFvczD7LolXZz+LztU2otaw==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -40,7 +40,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.48.00.1027729593"
+      "versionName": "26.49.00.1032234246"
     },
     "com.foxit.mobile.pdf.lite": {
       "installed": true,
