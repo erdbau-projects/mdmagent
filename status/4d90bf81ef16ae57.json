@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-11T10:01:47Z",
+  "lastCheckIn": "2026-12-11T10:41:37Z",
   "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
@@ -21,11 +21,10 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "Imj94rD+KgD3fNLn\/Vs\/s0Cx3VVhhoLnXmCF2IZkGOvtqEXe2aDf2Uh2eZilszAO6xt8h2QIIZVHelrynzasXQ8UTcBMcJzZTaCyzP0rew7ckiFs\/DDZG2AuWw6JQ6fh\/HVidrUQYnXzQQaKXkxn9zFCBZLbfh4A3kZPqpRSj2VGMFX7tfGuTywVe9Go3gsxX7b3BAs3I91L7n9mACbUI7EVgk+eBplKBZHO5neX+Wpax0BGlEZfHaf8tx2+\/0p60dPR49iUVyTrE1wycccjFtAOQuUx8yPjvADFbVz5xKA+7QdFAN6PHgQt6y817PTb9PHlozaXgonmbj+rdSXCZA==",
+  "serialeCifrato": "evhcIPk+3oXh8ftoHSQ+BZ0\/W8b+KPJioCRHk0c1XqXasqLMZdGIhUKK0HFF3ERevUnHmllBxEQ7FQAJKJL2IyGnFF3yfGJqd3aL6lyx\/WJ5YxIRBqOB1a2xz31N2Avgi8WYywFfBGcsHyAGYDOXuiHWD+69ImY7kt2MQHHmsy9qIxlfH1Cw+XeSRkjL6TSERSGUrFnBlXS1OkP3nIq9XPquEnlt5urErF\/+xbWkLZr1chwhp1k1LeTCufPtlE6Xh8+yHeKOc4IhWItut04elu\/6YrXd1zrnP+X5Gty4GCzECgGxv7lHchpDwwqTHVbhOd3OZTUYR4Ue0mUmirxgkA==",
   "simCifrate": [
-    "W7IVF9lcRLez+DJWjD1SgEdLw4uz97M1i1e4qmthfz4nAHdsi+RDbOo3kH47r1bifsuDDnJyHUKVjEfBnHKsJ4TV7n9Iu8gJNkZqVO6QFFa4ZVMEtY5POAo4hyTrBe7Gz7dpmk6L5gBUIiq+HfYLxEOD2Tm4LTT6Ir4ZJR22wzLMeAn9gr7u2fxRRqEZRK7RoPei24wT81sg2zVGmBlrR5HmwAe0fU3ie5pGAQoNAQcOSKNIT9zgP\/idtbHbUB6P\/sd\/fjCUisPL4nwTyMLaWALv+WdkKCsxafgQflN1oTpUzcMJVPgjWN2wF1LizyvofSr86oqv9isrzWKE31BOMQ=="
+    "dvnFgI3sC5b0LVxug0EHf7jYtKP5Bb5bEWlN0j7lYCNCQ4bexxpcqE6Gab4BgKEHxt6FfydYWGkHn8JH5NgAC6G54eFiP07LqMKjHgJKnlvjnNPa1yMc\/CCeIX3qCfiHtJ8WPcMPz6VUFQwz2rmAKG7pECtBvyqL8nSVPZzNWadY4QSdA2+cAe2EpKZo+A\/JwsAZw+USt5w6WrkRlzjG28kTk4OWOayH+6WH2h2hr4U5DG0N72Ma65FNdQZ3q9HkpxYFaB3EUf4Kg0Q0kmexKMnU3RjeklVt5hxk+j83HTHKHVykTXi5y1Ev\/klVWH+Xx36b8SFAOGk9ECtlQ9NKPQ=="
   ],
-  "posizioneCifrata": "ckuNZpJrjj0gPA6GVveqvZiPnUd23Tlnl6PlTVNMQ0nX\/yCM4wY4DpnvkNOw8kVPqgrxndgAOJ3pfWW4qgLqsAxpLT5jRhl5gXNPPoMhGeruJOjTMLzhckuHo9TC1NAN2vy3SdTLJA15EnHpIVTqwvFSkxwVLJ431zHO3\/girM3hiuGSBZfkUnFOv\/+3OL8PYqW+Z1llg57jwdrexbwKwxDGP0BNkjvDn1diP84WrzKX3IP7pZUhj+sozKr5DHV4vFi++rXSzX9Ceeg4AJMOPfWkjDb0yh0QYi\/PH1j9pxYpUNMM8Jg9p3H8fnBMXMgFq+2kAPyyHTc5B1wLUQaboQ==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -36,7 +35,8 @@
       "versionName": "26.49.00.1032234246"
     },
     "net.osmand": {
-      "installed": false
+      "installed": true,
+      "versionName": "5.5.3"
     },
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
