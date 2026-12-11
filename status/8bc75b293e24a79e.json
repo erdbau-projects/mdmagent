@@ -1,9 +1,9 @@
 {
   "serial": "8bc75b293e24a79e",
   "model": "SM-X236B",
-  "dpcVersionCode": 29,
-  "dpcVersionName": "1.4.3",
-  "lastCheckIn": "2026-11-23T11:51:47Z",
+  "dpcVersionCode": 36,
+  "dpcVersionName": "1.5.4",
+  "lastCheckIn": "2026-12-11T07:24:05Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -11,9 +11,9 @@
     "schermoAccesoInCarica": true,
     "bloccaReset": true,
     "bloccaHotspotRete": true,
-    "volumeMinimo": 50,
     "playProtect": true,
-    "telefono": true
+    "telefono": true,
+    "volumeMinimo": 50
   },
   "stato": {
     "posizione": true,
@@ -22,6 +22,12 @@
     "playProtect": true,
     "schermoAccesoInCarica": true
   },
+  "lingua": "de-DE",
+  "linguaIso3": "DEU",
+  "serialeCifrato": "fDa2T\/yzGrWWWGi4uXDPRmViGHRIwqoQtM1rEC9nLXYOtsHJf8pqm80NtV8mWb0SGVP5McWzGJYz9Ncq4nXbzVWqW0YUp+ONsVmZiteWt4b\/q39BuuJKDnddDOMwnjp39DYmS3GGOBWpfbVXTuYJgE9C0ZgP9mENU1tSaoTEdf2LUkIEsSdYLDr4Z8tE9XA9uIvG0VhrKISAXcGpQuj0kFRiShbpRdg29ujF0agijnVqM\/9YKzGu640DaVumR\/A5ILrsl4r8MODz8pDdCudFx86ChE294eUhudqP2foaeyMyxG746JLqQD\/LZGhe4IAbcinZsf1wPJhIP4jkVahhfQ==",
+  "simCifrate": [
+    "5ehI5DvEg5U3TltljN+Xc6zZ6LT\/ZL657h\/yMf3caXzmWq0hItfFZI8jMV7QRcgy6MYi0fRB3TaL\/QlwCpkYjnnTlUgOA\/98wvySRfvAvDpHFbVudM4TUWwE5qM0poVbkpbMqecQcovDnTzE+YsTLfolVW5wzFF5ur8cze9gtMhKAQATRk3TAjRH9xdcGXWrMFved7xo77u4MWQBJYQkzYEQrLquvYEDkO\/SU4VWFYoT6DPuY1+OwIck1Oqn2YWEtAPnR5qwPZLUy\/lctFZNLnKe5dnmvDRfGsWyQcfUQ8CoIV4YFzImovAyCuWVzxO+RrzbEXLDAStmYQMb\/ybQIA=="
+  ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
