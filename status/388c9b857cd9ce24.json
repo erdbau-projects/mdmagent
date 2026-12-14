@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-11T09:48:49Z",
+  "lastCheckIn": "2026-12-14T06:34:49Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,9 +26,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "3x856ZIwTiLch3EMD0+iSet8M\/inb28as2H7+QHsFV70lD553\/MvdlwCTUtHkTO997avjjlOwgEtyzx3fHR8nXLVUBcnUOpyQfFN7lvKiBpcQjxqmSwWvWdvt8KB2Khd5kpYdFwYDYT2QE2\/j5S95hEnPojjanGPz3yP1yUsXIbAg\/5kGpwpn6bu4z5V\/iZSb7slqe8WVLW38PyaPr7I3LdlrnPMlsNukUo4G96CSsfC61htr1BWPCNpGVn69HAENgoUM\/V3up89kKGCiXBOdki7Sy9bza+cL107Xt09WEwOH3+VGB4pj+b8S+36qbIOrWtxLM+TCHnq+wUkY0oPww==",
+  "serialeCifrato": "4ezh3E0VOqp\/r7NaEimqQw7vC2XIh+mNrN7CsvAq+Ug5Hh3LCAL0D294wph\/KyZ94L1aPcoe+zpenI7pIJhoshgW4WzhRbhUHyz+RTDfPUejqMzz2MZPLRzrcZWymcSHhPAKxrzStpboHm+\/B7gK1LlxfRyNoPHSN24i7vY32+ZnYaBVDY8+xWxXy7OltZOthdEfa4BymJ1Vxt47H\/qCo6xR7Yl2EfIg09pFKd+dvGEaUS6pACi6OQEEDu1s9eKXEKUYIumZMqTE7N20LXR9HJ5uFcCnxy5yN4OLP29epMr17JsvQi4oMEBRiV3s1vh\/NbdI2eo6swq4lolZfP3YGA==",
   "simCifrate": [],
-  "posizioneCifrata": "cnnm+XkC0vu8nQ4OERHlgwuHtfKQhQp5mYPTS9K3BMkqJ05SxGNNQMHhE3TH72PEVhz6A+1t1DZNo2XHNK2xe8PU4YSsFXwKQuN4yubO4QasbaVk0ZFQLW4L6BP4kfCuI1Z0o5tu6CQxp9Zo8XdLMWacjOnKISgHfcLO2ILIfBCJTG8wNuH+OVBVA3aHX+Vki98jKgGrRTm\/QT9fDP3BqCBkR2hrlNnHejlYWwt77SSiu4zq96W6XehbwLXqzhMsGObaMoxiTBDhHykiwI\/gy1D8IMPCEZ7+k\/hHcki1aiodsjngQEPpbg3YkX1qst0pFvczD7LolXZz+LztU2otaw==",
+  "posizioneCifrata": "LRIfJeLS+9Ukf1U\/loZjm8nPF9r2oEskvWuRkknIVVnximLF\/RfToe0uBPoefHzz8oH1OPV4SvEfUeqxtmhmIryWZtXKz3Bb8QYmKOs1Nq84qjXowYrnIBSb5wCXnsxZ5aVqCo\/in24726B\/9RsY1QaL\/\/klS7kPDj9iYUGjodcOaJVja\/lHHr8JDEQVGw5f3Q5fB3e28EdNDOPcjG+75B3jWTb9jwIzSHpj2C7Yw\/VNTCq64vbmupyfict\/fW8QiRi7KtEWMo+Zx0wsu0Mi6gLeTwlIFnEP\/+jaheY857oaHBv1ThOXRzEijeBYcVsO2gOlr2ywK\/+SfBAUqUK0tg==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
@@ -48,7 +48,7 @@
     },
     "com.android.chrome": {
       "installed": true,
-      "versionName": "158.0.8127.107"
+      "versionName": "159.0.8154.58"
     }
   }
 }
