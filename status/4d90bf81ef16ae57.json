@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-14T09:25:30Z",
+  "lastCheckIn": "2026-12-14T09:44:24Z",
   "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
@@ -21,11 +21,11 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "YLGDdS6+AT5HQHwisUHsOQheIkzaSLe1C4htgUZWbv3BuKXxEvohQA4LU9TGxL3khNQkAIB2ZfU7HCr1YHULss4g6\/5lv0szb3y7wpXZDa9AG3M2RJyp4gzlJryV5cX17JX5EaY4vPCKPoq8RyUPtHJmjPu78NlFuo5FNBTUQUD0LPtAahpDX2NO5b1g8vd+S5O7MgH7yU79T0cyxTlijcMkEsKz8ev4rxt8TNHWCE69Fs7VPjrP889sJWW0TJFabMDk7SHSLWguKwjAfKdSoliZeeWmmhnR\/gWK3WFOqveE+XNLOmEshl\/CmSr87yKaP3ANMpT7Eq01qNazt4dgJQ==",
+  "serialeCifrato": "ChpvDtS73GGgIMMBwF51qFZxR+91EUAqiozrvYRPrvqCaDJizhjeiCENtJmb1WAkq1udaLuwXtiUDVJQnf6L0KHVKu1Z144ALwtZqyWDi4ErU\/GfcglcxkrZjtFHv\/tXRtkwGk6CSmf8JlpwGuF9OnaflHc8I6iGAK7eG4pKNHoxCl8mBgfOQHzq3l7scj0daAu6uLCuemFzEq4R43AfnBKLXSDBYyU8Id47BQkNITiq+iYlBFluXFzALdrKbOnbhmWHS8vV6jIrbMQzGGgLVqJ+Nb3\/7xQLDKVZGV+tG5mH8UtKQPm+i4wCiWwq8in9KP9i5VDsnqKeZ3fhoMbbfQ==",
   "simCifrate": [
-    "GLsbPT\/tzKJb6q+gj21amN7u4P8dOUT12iQ549at1D+SqTbcHSZLgPmFedkPYmdomSknjSnw7Arg9U4hGf4oWHgxYK4Ch8HJCCXcpOSbKjdMj4xGdmJySP5ClF\/m0iKq9EzCMz9lVu0GVy04vK9jIpE0H3JgNnJzgsm63oH0yjIYmxVjp34vrPINpXrNIL\/7hloKDvtFzDtRddQn8cpDkMfhUEEl+sXdT06WHJt+tQdtXgnCq3\/rbBLk15Pyk6PmpHbyFeUtBOhPeKVVetzbQUKDPiVVASecyhQQ6x+iec7EX9p\/h+EHZvRL4nJqr9A9EomTK6QxibdXIqUV0wCoGw=="
+    "yYJXQMvtkDyDCVcUQVATnAsA74v4iDle\/yPxUYTHKlfV7J7CREqUAmPHrLXQCw6dxyhAemM1\/nPwLeNjzS2fY5gCs40I7R3535pRA4bk+n0pFYF+YKP0i18DBvoMy58azKGKzpFltaZYdzy\/dwKHoXkBo8NfL\/Hmugmz0x9yulYfJNRr1SZJQ+WQTQGXDKpYML08hfp6Q9ypgDo5JxZUtcAONYZGLHqTe3nRPxwaYgN42kA1ID3Ybvrqp3q1pP1PAB0E2JvWhFopXP\/vb47XeDP\/IbCNV9LZkCw1hRgrIHpDINiVCYmWs\/lKhxbnb1AUkAjqjmxix3o+Sg2TOovljA=="
   ],
-  "posizioneCifrata": "rOpJ9mcE73sAz5FG4z8igwNnUJW+UxSMvnQmrVtuLlzhBtcXUIdPnizVjFGkTAn+YtQ+wD0VS3OaAZQZXUvHm\/vPeOHH5f0Yop\/uh2xJG4+7NAUZVPyo5sZ1Xi\/YEu5WLoI3mnNcHwzKE3A5Co0sa92z0ESeuCZxAmq4bufeACfrPoSR1ZAJXomiEOaKcUS\/w5UUg5Y0joF1fOWOYTJ0OsXIa\/EKdpZsFkvmEBr4FDa4EcPNsu\/uI0q2ZEXWpSdFE\/UHkB27hY9MzAKP6PfY39myYvzIe0N\/xlq37Wmd1lYZzVAMKnNMVdavuKsbuYhq52O8xQfRpwrbNMeLR5zkUw==",
+  "posizioneCifrata": "SFT93urv1l6B1l1d53lvAKhyflseYdFYWg1PzLuVk+6EWQaQco4u5a0NiraKy5iNpFTYCAsRI7tQxgQZumkEHTu6WGABXuBg62\/XM8GnWvSvswPXrtO4nNp8ZuQ51PUJQz0FGtFJCs0NNABRWUTP60Umql1yF3FZvP0WsWdxGEj7x+klA0\/mxWfvefYLBO37xPBxdRQ0v9SvBZc1uUbvbC3a1ZJQrKwgPJFx1CSLtCIjHxx0E9htpf8TTnMlkzfIj3tDU0DEAY4Aib5F93uYjI1LYj3WfPr9tuMV6JHcBatI2kldCg+aXmXr2PsEYdQYMJ\/3ak24HwZAXIztr7B\/JA==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
