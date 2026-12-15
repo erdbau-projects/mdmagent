@@ -202,6 +202,10 @@
         {
           "packageName": "com.android.chrome",
           "displayName": "Chrome"
+        },
+        {
+          "packageName": "com.nextcloud.client",
+          "displayName": "Cloud Erdbau"
         }
       ],
       "impostazioni": {
