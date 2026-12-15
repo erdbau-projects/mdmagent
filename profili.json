@@ -205,7 +205,12 @@
         },
         {
           "packageName": "com.nextcloud.client",
-          "displayName": "Cloud Erdbau"
+          "displayName": "Cloud Erdbau",
+          "permessi": [
+            "notifiche",
+            "posizione",
+            "posizioneSempre"
+          ]
         }
       ],
       "impostazioni": {
