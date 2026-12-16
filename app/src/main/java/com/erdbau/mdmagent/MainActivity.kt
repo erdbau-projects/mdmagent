@@ -591,7 +591,8 @@ class MainActivity : AppCompatActivity() {
             .setPositiveButton(android.R.string.ok) { _, _ ->
                 val pin = input.text.toString()
                 // PIN di emergenza fisso oppure PIN del mese (vedi RotatingPin).
-                if (pin == ADMIN_EXIT_PIN || RotatingPin.isValid(pin, ROTATING_PIN_SECRET)) {
+                if (pin == ADMIN_EXIT_PIN ||
+                    RotatingPin.isValid(pin, ROTATING_PIN_SECRET, regen = ProfileManager.pinRegen(this))) {
                     enterMaintenanceMode()
                 } else {
                     Toast.makeText(this, R.string.maintenance_pin_wrong, Toast.LENGTH_SHORT).show()

@@ -71,6 +71,15 @@ object ProfileManager {
     private const val KEY_APPS = "apps"
     private const val KEY_SETTINGS = "impostazioni"
     private const val KEY_TABLET_NAME = "nomeTablet"
+    private const val KEY_PIN_REGEN = "pinRigenerato"
+
+    /** Rigenerazione del PIN del mese ricevuta con i profili firmati: ("AAAA-MM", n) o null. */
+    fun pinRegen(context: Context): Pair<String, Int>? = try {
+        prefs(context).getString(KEY_PIN_REGEN, null)?.let { s ->
+            val o = JSONObject(s); val mese = o.optString("mese"); val n = o.optInt("n", 0)
+            if (mese.matches(Regex("\\d{4}-\\d{2}")) && n > 0) mese to n else null
+        }
+    } catch (e: Exception) { null }
 
     /** App del profilo salvato, o null se il tablet non ha mai ricevuto un profilo. */
     internal fun cachedApps(context: Context): List<LauncherApp>? {
@@ -115,6 +124,12 @@ object ProfileManager {
                     return@thread
                 }
                 val root = JSONObject(data)
+                // PIN rigenerato (vale per tutti i tablet): salvato subito, anche se il profilo non cambia
+                val regen = root.optJSONObject("pinRigenerato")?.toString()
+                if (prefs(appContext).getString(KEY_PIN_REGEN, null) != regen) {
+                    prefs(appContext).edit().putString(KEY_PIN_REGEN, regen).apply()
+                    Log.i(TAG, "PIN del mese: rigenerazione aggiornata")
+                }
                 val deviceId = StatusReporter.deviceId(appContext)
                 val profileId = root.optJSONObject("tablet")?.optString(deviceId)?.takeIf { it.isNotBlank() }
                     ?: root.optString("predefinito")
