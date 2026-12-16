@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 38,
   "dpcVersionName": "1.5.6",
-  "lastCheckIn": "2026-12-16T10:51:22Z",
+  "lastCheckIn": "2026-12-16T10:54:56Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -29,7 +29,7 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "3zIGtozHgxPrPWXz5mEowkMgbq4umC+UUUlSFDyPUzbw65i2a6yCyiYI2F\/8gA\/GPmneBBO3HhNpOt5XwZQc3NU91KqnSgbWZdoeu+1bOewoWmxZ4DjzCdVIWSWzR+Z8oKo\/ZPtvZm4ZejnpDJyuvrZJztWe5IcYVkvLmpehq\/Q\/S0hkDRRrVd0cGq60FfNA73p0iwj49Z1jYlxRiseNWuqcgkr5sEWAYtMy+D4s+GOAh1qtHHC1lByFjf\/ntjQ0miY8sXU\/mv5SZ5GCirSTimLyIv7Ii1VlbrUdP6oEnxzDf3wNG33H87G02AXxQG7uTCNXsH0HNUY8FbtxfyWR0A==",
+  "serialeCifrato": "Uu+qEVua9plO4En0GZ3amRYDNJEkLv1cZOT8ksIgKT73kC+H66am4Qpb\/ZBGNG9f6AU9tYdAOGzPELejsRJZbhtwxu5QPwsyu6kOBLXi+QFHs3ml74szq6myc\/x3dcIr+PEglSuA7ecfL4Rwllf8USOBTg+mZTxEVQojQwBR12uB3EB0p39lROLPa8pUQrf4HGNvVy4OzJUwzUbCBggiHhcAsOH3Nh0+pQQSjOZrcSz9GP2t3TqQkklkSqk0QaFQAvWAll1HO1xLZcDyWsMqKVLWdB83+J72qVKMab6ViI9WrWOQIeQHW2OdixTEgxyKh9WYkcD3r55OWldJXNv9vA==",
   "simCifrate": [],
   "apps": {
     "com.sec.android.app.myfiles": {
