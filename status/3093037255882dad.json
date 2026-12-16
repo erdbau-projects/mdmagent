@@ -1,9 +1,9 @@
 {
   "serial": "3093037255882dad",
   "model": "SM-X236B",
-  "dpcVersionCode": 36,
-  "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-16T17:14:15Z",
+  "dpcVersionCode": 39,
+  "dpcVersionName": "1.5.7",
+  "lastCheckIn": "2026-12-16T17:14:20Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -20,13 +20,16 @@
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
+    "dimensioneTesto": 1.7000000476837158,
+    "permessoImpostazioni": false,
+    "aggiornamentiNotte": false,
     "schermoAccesoInCarica": true
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "X2vr9WRs5gyPRiXbWmsniGvvdUN3fL\/yqCjI7Bh5OnszildrbnBnik1eSbRODMFxhFN2YscFPZnRuV3LLYs3S0mAnwJKjeiJBZxWFSSojhRvLuRNxTFzu8aleT7emrwCqDS9owPTkm4KYUdAK5io1qDW5fm08+LeBr7UDLBNbCbkeV9nBJByuNSeouyNASDTZskkkO0YSGGYOakMG+poCnRs7fmavfKMVYoJQVyViIUapU+3cmfoNGCb0DGjwSOFI5hsJ2adlC2tpSnww99Co+a8WJTLTApHvYSesAaJ8ow1YfRKA5bIYfg+ZF3FRfCegatmZFcjxvLF7p2IWfw4Iw==",
+  "serialeCifrato": "xnQO8IA35tVjtTEf\/2zoOi7LJJ\/BZ+uJSfwFskMcO1KgANaj0uzKth8p\/hgOzP79AR1dgpnByfeySAm8bXMaDglMW3ZPvPFwMFV6HZlhV2CLUcQLeLMT5IA20PjifZqLweMi2VSyDCd1ZXhu4DOpHiPh\/2pRnghwtSA6n\/+S5cAL\/ta1l9gpz8Y39X9lpJDRaJpKOGZw2Plq437t3NwvXX\/\/FsD5gYpL9GBD3rpCSAF4KO\/aOKPPrSmEu5jHGXVslxj4us\/gXkF\/MCJRifPOEUKYviQqvjiVlXN9lcvvpdUYw2ITvil56zfhqvzQ8jIVWwWhb0v115B09nirZSaAxg==",
   "simCifrate": [
-    "DmYPVa7vIlo+ZqKj3AJaeX3k6sM37u0QZx1Ia4h5ufh2t7FWn5i\/yDSKueobRAKUPpfuNq4rmhb9IvKz656FH2GZDHVrz\/ivbaJpWICbelZ3yuE8P37SmNu+I3iV\/G02lw25VF0Os0eTSO9rNEfolfxb\/Tlx8bpMo\/OqqS47KItcyP4khSmG\/T7vl8aKOYDJP2rQ98wQTov3KYZNyG+PQC2czI7ShWQboeyPts9NjDK0JDE752xe\/QlvWLXdXhO\/lxinvMICcG+jAMMXP9H2iXe5vvMMk7848KibVlvkBp\/IJzN612KLgrQV2TGFwIRauCpE4hTbSkXarDq6j9qwtg=="
+    "iIH97voG1u1j1WMFfUBZFItF8cW2KW6+VZPXLV2VgX0CmWEsjn9suOplf+dD+jhU4pWg\/toNOSwvPK7hrdRLGQ+5eJAJaab1Os\/5x0v\/cwg7wzmevh6KKc1PFEp+0a0uuVIYCaIo+yQ6jkayhH1MFjtLyJungIpxe378fE8ZHl\/dYgsW0PKPpqg5g7KNNCdHEuO4FpemkTVg5smXNWvDdTmtNoPZQ+5ZwjLoFjHJR1YS56tcdYh28W9ubu6qga6QNBGw8U36e1FfmAlKSoH3kt6KgvS1LfpWkAto+kl0H+86XpkVEc5pMLC5eGE5gd49KTeYBUd39uNXPppihwPEBg=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
