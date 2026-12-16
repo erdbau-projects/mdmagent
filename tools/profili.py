@@ -44,7 +44,7 @@ FORBIDDEN = {
 # Impostazioni del reparto e permessi per app (vedi DevicePolicies.kt).
 SETTINGS = {"posizione": bool, "bluetooth": bool, "wifi": bool, "oraAutomatica": bool, "schermoAccesoInCarica": bool,
             "bloccaReset": bool, "volumeMinimo": int, "bloccaHotspotRete": bool, "playProtect": bool, "telefono": bool, "inviaPosizione": bool,
-            "intervalloPosizione": int}
+            "intervalloPosizione": int, "aggiornamentiNotte": bool}
 # Valori ammessi per le impostazioni numeriche (default: 0..100, es. volume).
 SETTING_VALUES = {"intervalloPosizione": {15, 30, 60, 180, 360}}
 PERMISSIONS = {"posizione", "posizioneSempre", "fotocamera", "microfono", "notifiche", "bluetooth", "foto", "telefono"}
@@ -97,8 +97,8 @@ def validate(d: dict) -> None:
         for k, v in imp.items():
             if k != "dimensioneTesto":
                 errs.append(f"tabletImpostazioni {tid}: impostazione sconosciuta '{k}'")
-            elif isinstance(v, bool) or not isinstance(v, (int, float)) or not 0.85 <= v <= 1.30:
-                errs.append(f"tabletImpostazioni {tid}: dimensioneTesto tra 0.85 e 1.30")
+            elif isinstance(v, bool) or not isinstance(v, (int, float)) or not 0.85 <= v <= 2.0:
+                errs.append(f"tabletImpostazioni {tid}: dimensioneTesto tra 0.85 e 2.00")
     if errs:
         sys.exit("profili.json NON valido:\n  - " + "\n  - ".join(errs))
 

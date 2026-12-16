@@ -3,6 +3,7 @@ package com.erdbau.mdmagent
 import android.Manifest
 import android.annotation.SuppressLint
 import android.app.admin.DevicePolicyManager
+import android.app.admin.SystemUpdatePolicy
 import android.bluetooth.BluetoothManager
 import android.content.ComponentName
 import android.content.Context
@@ -34,7 +35,9 @@ import org.json.JSONObject
  *                                    schermata di chiamata in arrivo/in corso
  *     "playProtect": true            verifica delle app di Play Protect sempre attiva
  *                                    (resta anche in manutenzione)
- *     "dimensioneTesto": 1.15        grandezza del testo di tutto il tablet (0.85-1.30);
+ *     "aggiornamentiNotte": true,    aggiornamenti di sistema (Android/Samsung) installati solo
+ *                                    di notte, tra le 02:00 e le 05:00 (SystemUpdatePolicy)
+ *     "dimensioneTesto": 1.15        grandezza del testo di tutto il tablet (0.85-2.00);
  *                                    di solito impostata per il singolo tablet
  *                                    ("tabletImpostazioni" in profili.json). Serve il
  *                                    permesso "Modifica impostazioni di sistema"
@@ -148,7 +151,7 @@ object DevicePolicies {
         }
         step("dimensione testo") {
             if (s.has("dimensioneTesto")) {
-                val v = s.optDouble("dimensioneTesto", 1.0).coerceIn(0.85, 1.30).toFloat()
+                val v = s.optDouble("dimensioneTesto", 1.0).coerceIn(0.85, 2.0).toFloat()
                 if (Settings.System.canWrite(context)) {
                     val now = Settings.System.getFloat(context.contentResolver, Settings.System.FONT_SCALE, 1f)
                     if (kotlin.math.abs(now - v) > 0.001f) {
@@ -158,6 +161,15 @@ object DevicePolicies {
                 } else {
                     Log.w(TAG, "Dimensione testo $v non applicata: manca il permesso WRITE_SETTINGS")
                 }
+            }
+        }
+        step("aggiornamenti di notte") {
+            if (s.optBoolean("aggiornamentiNotte")) {
+                // Finestra in minuti dalla mezzanotte: 02:00-05:00 ora del tablet
+                dpm.setSystemUpdatePolicy(admin, SystemUpdatePolicy.createWindowedInstallPolicy(2 * 60, 5 * 60))
+                done += "aggiornamenti 02-05"
+            } else if (dpm.getSystemUpdatePolicy() != null) {
+                dpm.setSystemUpdatePolicy(admin, null)      // tolta dal profilo: torna il comportamento di Samsung
             }
         }
         step("permessi app") { done += "permessi:" + grantPermissions(context, dpm, admin, apps) }
@@ -209,6 +221,10 @@ object DevicePolicies {
             put("dimensioneTesto", Settings.System.getFloat(context.contentResolver, Settings.System.FONT_SCALE, 1f).toDouble())
             put("permessoImpostazioni", Settings.System.canWrite(context))
         } catch (e: Exception) { put("dimensioneTesto", JSONObject.NULL) }
+        try {
+            val pol = context.getSystemService(DevicePolicyManager::class.java)?.systemUpdatePolicy
+            put("aggiornamentiNotte", pol?.policyType == SystemUpdatePolicy.TYPE_INSTALL_WINDOWED)
+        } catch (e: Exception) { put("aggiornamentiNotte", JSONObject.NULL) }
         try {
             put("schermoAccesoInCarica",
                 Settings.Global.getInt(context.contentResolver, Settings.Global.STAY_ON_WHILE_PLUGGED_IN, 0) != 0)
