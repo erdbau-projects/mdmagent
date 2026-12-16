@@ -34,6 +34,11 @@ import org.json.JSONObject
  *                                    schermata di chiamata in arrivo/in corso
  *     "playProtect": true            verifica delle app di Play Protect sempre attiva
  *                                    (resta anche in manutenzione)
+ *     "dimensioneTesto": 1.15        grandezza del testo di tutto il tablet (0.85-1.30);
+ *                                    di solito impostata per il singolo tablet
+ *                                    ("tabletImpostazioni" in profili.json). Serve il
+ *                                    permesso "Modifica impostazioni di sistema"
+ *                                    (WRITE_SETTINGS): senza, non cambia nulla.
  *   }
  *
  * e permessi delle singole app ("permessi": ["posizione", "fotocamera", ...]
@@ -141,6 +146,20 @@ object DevicePolicies {
             }
             if (on) done += "inviaPosizione"
         }
+        step("dimensione testo") {
+            if (s.has("dimensioneTesto")) {
+                val v = s.optDouble("dimensioneTesto", 1.0).coerceIn(0.85, 1.30).toFloat()
+                if (Settings.System.canWrite(context)) {
+                    val now = Settings.System.getFloat(context.contentResolver, Settings.System.FONT_SCALE, 1f)
+                    if (kotlin.math.abs(now - v) > 0.001f) {
+                        Settings.System.putFloat(context.contentResolver, Settings.System.FONT_SCALE, v)
+                    }
+                    done += "testo=$v"
+                } else {
+                    Log.w(TAG, "Dimensione testo $v non applicata: manca il permesso WRITE_SETTINGS")
+                }
+            }
+        }
         step("permessi app") { done += "permessi:" + grantPermissions(context, dpm, admin, apps) }
         Log.i(TAG, "Impostazioni del reparto applicate: ${done.joinToString(", ")}")
     }
@@ -186,6 +205,10 @@ object DevicePolicies {
             // Impostazione nascosta di Android: 1 = verifica app (Play Protect) attiva.
             put("playProtect", Settings.Global.getInt(context.contentResolver, "package_verifier_enable", 1) == 1)
         } catch (e: Exception) { put("playProtect", JSONObject.NULL) }
+        try {
+            put("dimensioneTesto", Settings.System.getFloat(context.contentResolver, Settings.System.FONT_SCALE, 1f).toDouble())
+            put("permessoImpostazioni", Settings.System.canWrite(context))
+        } catch (e: Exception) { put("dimensioneTesto", JSONObject.NULL) }
         try {
             put("schermoAccesoInCarica",
                 Settings.Global.getInt(context.contentResolver, Settings.Global.STAY_ON_WHILE_PLUGGED_IN, 0) != 0)

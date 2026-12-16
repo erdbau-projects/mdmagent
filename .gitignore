@@ -37,3 +37,4 @@ docs/
 
 # Note locali
 /Instruzioni per installare MDMAgent.txt
+__pycache__/

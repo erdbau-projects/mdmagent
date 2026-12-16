@@ -134,7 +134,14 @@ object ProfileManager {
                             .put("permessi", JSONArray(it.permissions)))
                     }
                 }.toString()
-                val settingsJson = (profile.optJSONObject("impostazioni") ?: JSONObject()).toString()
+                // Impostazioni del profilo + quelle del singolo tablet (es. dimensione del testo):
+                //   "tabletImpostazioni": { "<id del tablet>": { "dimensioneTesto": 1.15 } }
+                // quelle del tablet vincono su quelle del profilo.
+                val merged = JSONObject((profile.optJSONObject("impostazioni") ?: JSONObject()).toString())
+                root.optJSONObject("tabletImpostazioni")?.optJSONObject(deviceId)?.let { own ->
+                    own.keys().forEach { k -> merged.put(k, own.get(k)) }
+                }
+                val settingsJson = merged.toString()
                 val name = profile.optString("nome", profileId)
                 val p = prefs(appContext)
                 if (p.getString(KEY_ID, null) == profileId && p.getString(KEY_NAME, null) == name &&

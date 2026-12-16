@@ -89,6 +89,16 @@ def validate(d: dict) -> None:
     for tid, pid in (d.get("tablet") or {}).items():
         if pid not in profili:
             errs.append(f"tablet {tid}: profilo '{pid}' inesistente")
+    # impostazioni del singolo tablet (MDMAgent 1.5.5+): per ora solo la dimensione del testo
+    for tid, imp in (d.get("tabletImpostazioni") or {}).items():
+        if not isinstance(imp, dict):
+            errs.append(f"tabletImpostazioni {tid}: deve essere un oggetto")
+            continue
+        for k, v in imp.items():
+            if k != "dimensioneTesto":
+                errs.append(f"tabletImpostazioni {tid}: impostazione sconosciuta '{k}'")
+            elif isinstance(v, bool) or not isinstance(v, (int, float)) or not 0.85 <= v <= 1.30:
+                errs.append(f"tabletImpostazioni {tid}: dimensioneTesto tra 0.85 e 1.30")
     if errs:
         sys.exit("profili.json NON valido:\n  - " + "\n  - ".join(errs))
 
