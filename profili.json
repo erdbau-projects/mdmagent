@@ -241,5 +241,10 @@
     "873483afaf5f96ce": "ufficio",
     "d6569d468c9ad310": "servizio_neve",
     "4d90bf81ef16ae57": "servizio_neve"
+  },
+  "tabletImpostazioni": {
+    "388c9b857cd9ce24": {
+      "dimensioneTesto": 1.15
+    }
   }
 }
