@@ -225,6 +225,8 @@ object DevicePolicies {
             val pol = context.getSystemService(DevicePolicyManager::class.java)?.systemUpdatePolicy
             put("aggiornamentiNotte", pol?.policyType == SystemUpdatePolicy.TYPE_INSTALL_WINDOWED)
         } catch (e: Exception) { put("aggiornamentiNotte", JSONObject.NULL) }
+        // 1.5.8: Play Store aperto a tempo dalla pagina di gestione (vedi PlayStoreWindow)
+        put("playStoreAperto", PlayStoreWindow.untilMs(ProfileManager.cachedSettings(context)) > 0)
         try {
             put("schermoAccesoInCarica",
                 Settings.Global.getInt(context.contentResolver, Settings.Global.STAY_ON_WHILE_PLUGGED_IN, 0) != 0)

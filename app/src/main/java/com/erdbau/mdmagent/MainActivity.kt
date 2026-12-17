@@ -92,8 +92,20 @@ class MainActivity : AppCompatActivity() {
     private val periodicLocationRequestCheck = object : Runnable {
         override fun run() {
             LocationRequestPoller.pollAsync(this@MainActivity)
+            // 1.5.8: "ricontrolla subito i profili" (es. Play Store aperto dalla pagina di gestione)
+            ProfileRequestPoller.pollAsync(this@MainActivity) { current?.get()?.refreshProfile() }
             updateCheckHandler.postDelayed(this, LocationRequestPoller.POLL_AWAKE_MS)
         }
+    }
+
+    // Scadenza del Play Store aperto a tempo: lo toglie dalla whitelist (Android chiude
+    // da solo i task non più ammessi) e riporta in primo piano il kiosk.
+    private val playStoreExpiry = Runnable {
+        if (maintenanceMode || isFinishing || isDestroyed) return@Runnable
+        Log.i(TAG, "Play Store: tempo scaduto, torno al kiosk")
+        enterKioskMode()
+        startActivity(Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT))
+        StatusReporter.reportStatusSoon(this)
     }
 
     private val periodicProfileCheck = object : Runnable {
@@ -344,7 +356,14 @@ class MainActivity : AppCompatActivity() {
         // Più i pacchetti di sistema voluti dalle impostazioni del reparto
         // (es. app Telefono e schermata chiamate, vedi DevicePolicies).
         val extra = DevicePolicies.extraLockTaskPackages(this, ProfileManager.cachedSettings(this))
-        val lockedPackages = (listOf(packageName) + apps.map { it.packageName } + extra).distinct().toTypedArray()
+        // Play Store aperto a tempo dalla pagina di gestione (vedi PlayStoreWindow): solo
+        // finché non scade, poi playStoreExpiry rifà il kiosk senza.
+        val playFino = PlayStoreWindow.untilMs(ProfileManager.cachedSettings(this))
+            .takeIf { it > 0 && isInstalled(PlayStoreWindow.PKG) } ?: 0L
+        updateCheckHandler.removeCallbacks(playStoreExpiry)
+        if (playFino > 0) updateCheckHandler.postDelayed(playStoreExpiry, playFino - System.currentTimeMillis() + 1_000)
+        val playExtra = if (playFino > 0) listOf(PlayStoreWindow.PKG) else emptyList()
+        val lockedPackages = (listOf(packageName) + apps.map { it.packageName } + extra + playExtra).distinct().toTypedArray()
         dpm.setLockTaskPackages(adminComponent, lockedPackages)
 
         // Ci registriamo come home/launcher di sistema, imposto dal Device
@@ -393,7 +412,9 @@ class MainActivity : AppCompatActivity() {
             Log.i(TAG, "Lock Task Mode avviata (${lockedPackages.size} pacchetti in whitelist, profilo ${ProfileManager.cachedProfileId(this) ?: "integrato"})")
             findViewById<TextView>(R.id.statusText).text = kioskStatusText()
             findViewById<Button>(R.id.exitMaintenanceButton).visibility = View.GONE
-            populateAppGrid(apps)
+            populateAppGrid(if (playFino > 0)
+                apps + LauncherApp(PlayStoreWindow.PKG, getString(R.string.play_store_tile, PlayStoreWindow.label(playFino)))
+                else apps)
         } catch (e: IllegalArgumentException) {
             Log.e(TAG, "Impossibile avviare Lock Task Mode", e)
         }
