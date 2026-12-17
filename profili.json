@@ -81,7 +81,16 @@
           "packageName": "net.osmand",
           "displayName": "OsmAnd"
         }
-      ]
+      ],
+      "impostazioni": {
+        "oraAutomatica": true,
+        "schermoAccesoInCarica": true,
+        "bloccaReset": true,
+        "bloccaHotspotRete": true,
+        "telefono": true,
+        "aggiornamentiNotte": true,
+        "inviaPosizione": true
+      }
     },
     "servizio_neve": {
       "nome": "Servizio_Neve",
