@@ -188,6 +188,7 @@
         "bloccaHotspotRete": true,
         "playProtect": true,
         "telefono": true,
+        "aggiornamentiNotte": true,
         "inviaPosizione": true,
         "volumeMinimo": 50
       }
