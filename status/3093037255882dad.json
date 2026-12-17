@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 39,
   "dpcVersionName": "1.5.7",
-  "lastCheckIn": "2026-12-17T06:04:32Z",
+  "lastCheckIn": "2026-12-17T06:04:41Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -22,14 +22,14 @@
     "playProtect": true,
     "dimensioneTesto": 1.7000000476837158,
     "permessoImpostazioni": false,
-    "aggiornamentiNotte": true,
+    "aggiornamentiNotte": false,
     "schermoAccesoInCarica": true
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "BmdSLltKNAM\/DXjfjG0ntG2FM7f6xzskUJ2ZMNsbnGUEpQnAgiUf5HQojG\/8y0RwrnPj3EDoP8nQssRhSqWX8OLy7aNgTQx7JmSQh94t+O2wqMek1CREUysC59UW4s10eEZMm4XwOp\/\/u+5dCAGE7JI0eiqGkR7iYApdLWv0btmC30ig3kJx5PEdCcD\/YnQ\/lrtIkgAKc764osVFHgzJiwQ7\/RaeRGMFLGzZ9kj1HQwqyGjPmjEXY+yxHmdOWzc95Z1CZ5alegYPh3QN4DDHFF8e6BAR3u\/1vTa35UqobtIsI0bfOUPlAuXpEZhlqZ67UtmXG8RQu\/qhpui0Mm5DOA==",
+  "serialeCifrato": "6tT61woBSTTT8pfW++i3ZQfWlHEgYjG7v6AXfbHISjia5\/Jv8pLrJ5UhqJSaXpBcmAvGYMsPezJUyt3FvqkVQ2Mfgl1tR7r9wn7bpQKVDgvR5qvtVSfTpedI4D7no+zNVVbVJwirTMiPEKyCXj5\/riFfXHfzhcDvrnt8HhJScSXTKcqasPc6UEelaXxrZtkCEIzHihwi6bFj9CyoSIep1cDIHZy\/2HYEjmwJdiA9CK5p9BjBBlbLF1A5mcXNcQiGG4ZlnYTTxmY7XEnv0+A1ntbmsp5DiGbLQv7ZUe68WabLUpNpVKqHQKHeTbqZO70oySjM+lZfg+rlPkQ1LOZhmg==",
   "simCifrate": [
-    "qxYPDK6vs5WIq9u557d9d+Y\/bA7d0C6gYx1Gy+pYJl0zWZNf40VNZK4+i+4CRGQZZVFaiRoeHqLjq6WwJ3PyRP2cItL\/Zssw6ptJ4txd\/rvkkb4RWIZ4NuIoX6NiASIYzXFE9Zqx\/zveVsAw+U8LXgcaQ7DBbx045OTD+HxwmkKKHdrt6tJFE21jg6BjHI6EZznLosZvwJQ0RFO4oRF\/fDvWIXuXLThiMam3fAqF9+ytg\/lgz3RJWKf5aOD+H6XAs+fOAtG8BNvR0jvxjr\/NHwRseZxh5rPrMpfzeeamfOb9TArAAnZaoAGX2jTr+keTLCkrJfTmU4dq+E4w2PoJRg=="
+    "njfD3UNuYWBZsa+pLYYSi9kfy8xPqQ4Naop15rcy5YTshKcPAsyJMF4ZwgnAviB1nOR50QllcGfeYfw9QZNsg4cODgJ9kE6uuWPmMFcG5R+dVHkebhlZPltQoV2DsQNZm1yJoSqwpG+L4wDY3Z9T7xBNAkVE6+vleFWj5XxYJHKEOl+Wv8sdrKFFFVT34I\/o5l1xkj8W0H0YxGp1bNI5Fi2XswyQxPacGxRugEdFb2ALRRMQ2Co9QruEKbdJk4sRNnhfUb2+n9NCuiMdi4Hhwf22LPvRJHD1ZTSsdpZhk+z3uco5fz2TfXoBjPzuMPriXNAVe2GjEQMlMRcK6HsnYg=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
