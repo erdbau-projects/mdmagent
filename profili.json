@@ -129,7 +129,12 @@
       "impostazioni": {
         "posizione": true,
         "wifi": true,
+        "schermoAccesoInCarica": true,
+        "bloccaReset": true,
+        "bloccaHotspotRete": true,
+        "playProtect": true,
         "telefono": true,
+        "aggiornamentiNotte": true,
         "inviaPosizione": true,
         "intervalloPosizione": 30
       }
