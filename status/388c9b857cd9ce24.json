@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-17T07:02:04Z",
+  "lastCheckIn": "2026-12-17T07:02:06Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -32,9 +32,9 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "YqiT845tchkXCzsgThNwD+1yOnsksfTv+BY0xl1+DtggNpz6AIFeX08M4mMnwDGF34+UzUjrRBtTdCgsw1LxYO5ztI4I5NxICSnMJnwbsla2XhUird6Kbx0jy2hC4Zux19jmV8diDR9A3v+K0JVMIdj5q4g47YA+kFXtECBK5UqwE9KZUri8ayfCenT6R8NlGn6VSih7JKRDtBWjo5v48F0rRZr+9q5\/EH++aOQv4kS0h5M0D2cDXn9vdU4Re\/cqa6mRIKxMwT8uPCrxw1wA+A+ox2qRMYmTIHEbtX3pP8wuaEkPVHHw8YqyyToa51wdzPYswVLQkpm1tqB82dC7ng==",
+  "serialeCifrato": "zKuCFJeTsOVyct8jQsfpHcaErFuI6w8uqvA0woYAV4AfHERQGeyXk4DqWGzYIvMAlUXmiint6PTA7k8fJdNIBjp0Rqr0jSPUVTsKJZaWbsQ9kuphHOpO9RtO9up3qIbOriZaYcJCS7oPBVpApM7jF\/U\/zAV3vOi94x8R5XpQ4KsSUdgbEotPMfa+gliRPR5kNyHwXMam5BSQmDpSfmpdkxuKCHAKQcN2BJItPtd+RWTnkiiZTjyxgJOA9YD00EYN9FWOnwCg+21dbYiBDfT5uhEX6vL7lSoDoVQoohthtG\/I8W3GYQCFONbfJ5vRJxKuO4BCltI\/Ef8Z2aL\/RvCP0Q==",
   "simCifrate": [],
-  "posizioneCifrata": "PHrT29kqtrTIaCs+EtcFfh6BJIs2MQYRo3UjWXiCtHPHSFsReAPDAubAQTsK803rtKlJb8UcfQ4BUzSUNhFNdazK6EomAUJgSP\/tWiLJou\/iDCNH7E1WYCoahBOMs6mmSBChvQIfJIXacH5PmFeUB\/4jTOG1Mec\/BBMkkVe8qZ765fpjzwENnmsaxhku8L9cI\/Z53NVycCGtu0WJoj1yftXQKxVD3MuyKI9VzCohG\/bfc5UTsXsS+gBsCNBTb8cz4\/FYl4wvIb00QxkE8ZfvaCTFcdJuCDTaEwJK0fx7omXjI0kewzadkQPAd6lcwz6kPd1sBhPQaOd9KdJBbWuR3Q==",
+  "posizioneCifrata": "Adp5\/If4I972Xed0649m7SDh22ENWZ3apaGxSpgzw1OTr\/JuQ1CAHT4yOexNI9e\/pAzhash5Bl7iuET77UI9rQyAS66kb4uby8f98fE29MDhCvfQ71NdO8PJMH4pD9IfDQAjJMBeabBfcocnQenmxSOuGmTLA\/awKp5ZJY1GXCGG7AYNA80zyfQymMSCDnwQNhPaSWFKaHV6og7Ssv6GFQheHzPbK\/6yXqKCu+GOH0cjktJit\/fqEb1KhYcGaJRo62S0oBFdg4F5WcaoWg1or798gZZOClzP7uipXuL9O1Ds77fohdg6esQjiGDu3cVsjuXOAr+\/gOtQm6uxT6wkpA==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
