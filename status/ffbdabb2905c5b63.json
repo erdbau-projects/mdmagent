@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 39,
   "dpcVersionName": "1.5.7",
-  "lastCheckIn": "2026-12-17T06:00:20Z",
+  "lastCheckIn": "2026-12-17T06:04:39Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -27,9 +27,9 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "ehpxCElo4z\/9hUHrxbcc6OVsLUr9APEH7PsyxYxbYx+pyJDD9AIRv\/NrbANbshk62dI6YTqsqV0fa40f48xDOLsruteRrJQujPwhTqfxTT70DC85p6JVInG\/n3\/XIOvJVekpf2JviG1GxAeZbe\/Klx4um1MV2nSns\/H9t\/ABC0tm7YUwtfQza7gb7lXnuqP9R9TZXDankR5XKPUO04wbjgvip+tC8JYxOIsEmHxE1GEIrj13I7RbnWhq6Mb8NR9w4oiT7s1VncLXkyB\/mKenUodUWMndjxuJEsX6tFvyNN4jKpX1cZlJRZ9ktY17NabwscwUBeprwdHT931+D62wkw==",
+  "serialeCifrato": "jYOrXmKMexWqBSgs2kbnEpbSfqMlfF3EU1OUxPCVMczXhz4WGHSxwIDpCfPYsgKDlOZsx2ys4Nxi4znN5UYR7rhwC+3HS32AW6bfQFcrMAUrHXUkDN+dTmwFFAk8cGc+iJ0ZRnRPOSBb6aTbzfsP8dvxaacSU3MXbXl17\/EJOzTOsy\/3go3IcEhBgtKA9RCWlhlDQbJKB1Cog4u2djnUc57TH+IHH4tY\/Tv59FBqQrncNLMKW8dA6GBNbFJRXzbJn3BaRuXdazdqI4\/1Vq5UeBLxTLRIf+y0BrhTd2\/y6nB+Nux+1dHKlkwWOlpjOVNnAeA+2g0lDffXeL4\/8LNm5g==",
   "simCifrate": [
-    "qwU+0foHSTsGQRGfBTqdn9BCMrqbEFJPvIalRFpCiXfmFmPnZ9JAq0rrsIOdme9Mh6e2f2HT16YH6xx4QFDmvJ5UdAgfVYiHyp8NzO1rwj8aFv7YXtVfpB+xhhiWOsyqo+KppR0oIUqxAuOJBepmNSEIb5v\/gScvkPDGAuq59xIAr4obzZeev277yM9I22jV+GGJrztmchWdEAfMMeESDmEYE1hKrqlzlhRIv2yxTYcgy9aYc1dyDteORY803tNGtp9YwkU4XakKPUuGV8dKcXUXQ31gxTf6+CjE0Hr2a7U2V1fbQu88o3gE3oSL9gg1EZ8HOpqP7\/wS3MatzTu1bw=="
+    "wmJXPXEfeIni4U4nk58E2bUcmqsqGSKwtcoCk5hLNZnhfX8inMFYibGihry23s6xYVOseP\/36m6VtqoUFwFVMla1zE+J7MLBVKlZQw3jA6MpCJPEWtv6bpMF7p5A5t83HZKaue5NQUbQYHEDoBEO9nHqIqmRwLnX1mdlYhAxvbdyY7BIZSfuKntk6BwcQXcTFOL+PFsV0eOk\/MGK7vTnkqKmN4zROFJlKXYvoKVy7nZoPNytuWlr5fFnLO4B7um61JNvbLbz\/T5ja0+8OXMnfk0XNLX4w48YHOsjIf7XU3hFjcFo\/OO9O1cEdoGzmZ6V9e5\/eDzereXkHBGXjeaqHw=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -38,7 +38,7 @@
     },
     "com.adobe.reader": {
       "installed": true,
-      "versionName": "26.10.2.51485"
+      "versionName": "26.12.0.52347"
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
