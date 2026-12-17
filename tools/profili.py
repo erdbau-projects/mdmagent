@@ -95,7 +95,10 @@ def validate(d: dict) -> None:
             errs.append(f"tabletImpostazioni {tid}: deve essere un oggetto")
             continue
         for k, v in imp.items():
-            if k != "dimensioneTesto":
+            if k == "playStoreFino":       # 1.5.8+: Play Store aperto a tempo, ora UTC
+                if not isinstance(v, str) or not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", v):
+                    errs.append(f"tabletImpostazioni {tid}: playStoreFino deve essere un'ora UTC (AAAA-MM-GGThh:mm:ssZ)")
+            elif k != "dimensioneTesto":
                 errs.append(f"tabletImpostazioni {tid}: impostazione sconosciuta '{k}'")
             elif isinstance(v, bool) or not isinstance(v, (int, float)) or not 0.85 <= v <= 2.0:
                 errs.append(f"tabletImpostazioni {tid}: dimensioneTesto tra 0.85 e 2.00")

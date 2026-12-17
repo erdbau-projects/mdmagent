@@ -17,4 +17,5 @@
     <string name="button_enable_screen_timeout">Abilita timeout schermo più lungo (tocca poi \"Consenti\")</string>
     <string name="maintenance_pin_title">PIN amministratore</string>
     <string name="maintenance_pin_wrong">PIN errato</string>
+    <string name="play_store_tile">Play Store\n(fino alle %1$s)</string>
 </resources>
