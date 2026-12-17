@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-17T07:01:21Z",
+  "lastCheckIn": "2026-12-17T07:02:04Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -26,15 +26,15 @@
     "playProtect": true,
     "dimensioneTesto": 1,
     "permessoImpostazioni": true,
-    "aggiornamentiNotte": false,
+    "aggiornamentiNotte": true,
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "70fAXWNWjYASMvQLrTbkMcIH764I0CHiMaIEpJiPGKbFUioINtvOlR435e8ob9lIIxk6rP\/tYEdVGOUz9QBAv46aqk78eomQPQOiKCB+HdX8Ly88iZtDbDROMN1BqKVWhVr3tlXjsYNgfHaAnjBD\/SMX7NhYLxcj0LwAcrhQYh43CSayQbXk4Hoit2Aov5YmNS\/BawaMjs5Ga\/die7Xs7OszMG1QoApOwRJwBKBMBkfkzxDtNyvyJuS4M9POdmLIWpVKacBc5UnM9iHkqhd3Blom95i6Wz9iXc2TNKDwfhOPf3CvblGjHDuVn0tyZ4jw\/+MXy8rcUQr6uXj\/SE0eGA==",
+  "serialeCifrato": "YqiT845tchkXCzsgThNwD+1yOnsksfTv+BY0xl1+DtggNpz6AIFeX08M4mMnwDGF34+UzUjrRBtTdCgsw1LxYO5ztI4I5NxICSnMJnwbsla2XhUird6Kbx0jy2hC4Zux19jmV8diDR9A3v+K0JVMIdj5q4g47YA+kFXtECBK5UqwE9KZUri8ayfCenT6R8NlGn6VSih7JKRDtBWjo5v48F0rRZr+9q5\/EH++aOQv4kS0h5M0D2cDXn9vdU4Re\/cqa6mRIKxMwT8uPCrxw1wA+A+ox2qRMYmTIHEbtX3pP8wuaEkPVHHw8YqyyToa51wdzPYswVLQkpm1tqB82dC7ng==",
   "simCifrate": [],
-  "posizioneCifrata": "JND8iQyI5MW\/\/rEQ9SVEkbfVtqAEP\/fP8G17gz3uhaMtWtLi3Gabj632fSZL2glb8LdCHKzAgET72KOV2vJ1BOaM6wuI230CYSREnbSAU2Ify3sfoLuFyN5am9UVDjSRC7ToRgw0Z3f1N\/Yub5HwZx2k7ATvgcWW\/YI0Q8NORmJcWUMQxtc9N1AM0WY8eV2aLzmZO6gnPwrwrdsBJPriqq0OqHUehUOykKnIOyCXT52Gu1kC0OfMSO1lMoqhoseSTtcGPwuN8GZTUpRD1Wn2xkukCmHWTWSnpya9N33q1Rp15QJ0lYj0vKczVP9EDwTFVaGxlyykdrnqhtWFs7NHbQ==",
+  "posizioneCifrata": "PHrT29kqtrTIaCs+EtcFfh6BJIs2MQYRo3UjWXiCtHPHSFsReAPDAubAQTsK803rtKlJb8UcfQ4BUzSUNhFNdazK6EomAUJgSP\/tWiLJou\/iDCNH7E1WYCoahBOMs6mmSBChvQIfJIXacH5PmFeUB\/4jTOG1Mec\/BBMkkVe8qZ765fpjzwENnmsaxhku8L9cI\/Z53NVycCGtu0WJoj1yftXQKxVD3MuyKI9VzCohG\/bfc5UTsXsS+gBsCNBTb8cz4\/FYl4wvIb00QxkE8ZfvaCTFcdJuCDTaEwJK0fx7omXjI0kewzadkQPAd6lcwz6kPd1sBhPQaOd9KdJBbWuR3Q==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
