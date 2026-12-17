@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 39,
   "dpcVersionName": "1.5.7",
-  "lastCheckIn": "2026-12-17T06:30:44Z",
+  "lastCheckIn": "2026-12-17T14:47:32Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -27,9 +27,9 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "4J6wHimByvaG3FrujCxcZDX02L54gnfPGyL71ZKAnQItEPWNhamzT15By8l8bdpdqI8nYaUuxtyfcUVWvQOkUIeWM0FtY1NAnpoYe8jhRfLwQ33+ZJ8gxDGbYWPAyXT+sowogP3e11dUUaI0td24bllFleEwgVpBxddj2f4RIlh8B3Yy+Q8cykszbvybZUqHnI4FGVcGoCvIVHcp07BOHFmyhTpE94SPWPq4DZxAkajgzZ3ByuZA\/+053B\/hUTpRo6AjMcIOjDsxgGBNuKjp5ggFchLmeU\/ii1HE6jvr6TOzCLeGCCbwlIhrzSN3MuDn+sLEYIRo6wYsgLXBKoHugg==",
+  "serialeCifrato": "60wuMwRqu+bRfZosbQF9Qlsvqsgnp2lQPcSe2bqyL+yBp3nWHlHALO\/GOUBPNyGyIAjSK7dbOlJVjRc3GbQVp8lLYgoDUFk4MiBs5VPBFVsZtoW07\/uSyOzzJq\/biySIV6\/Uag4x149e\/90Apg2u6vPabzferUClwwImAUuHdriO45wuln5cfrvB9A+rInJgmGHziV+k7cTXqmFf02heJQ+OyqEqhKO2Xb6+pZ\/RDt8teLlXewIphlv44TKLItXlzu4Po4OxrLyy2bUxGrrPk+b3eWA3uiWsBMQGA9CW0V+VTXog8uKN6X6c2l1IBq9\/b1NeOWz3WEMbhi3Q4du5yw==",
   "simCifrate": [
-    "pyjLWyTmo4Tdcw2sedWaCiIpxa7YiPuW2OXjkjryqJ8Z2hxZQd6ea1DvoJEpi42iKWkucALsIX0bt8ncpAf87hMcdCnWI+A5Y4DPcd6qCnMj9kwnGS59ikAuavcCE3X78WIG4uEhXBev4eETRxALAMtTMpyHTAbUMMXIwgmRm3z+Ke3V0xkw9U\/d\/EEefqcs1BKUZbJQ\/3TVaj+7FQqNkrdQIr7+UF5NbOGB8CVpugcvyb5aCFWa4hFRYDzEIrFr\/vvx9lRatY0KEWWuvdZwq1gEaGciX29KleN9sxRH1iR7A4X2AXTZjz4rA3X431JFGx\/UC8tb0JTc\/FvdSv40zg=="
+    "7q4OBwm4slOPOV7hROkp2O\/LnsJFr3xWGDn4BW7FCwVRLG7V6FunXbkxxiY3RxHVmBrwMTNUB9kYcdpVEmhq6JWL3qhkdG4I2tji9sztQ4rqjWL+XJ90jxgUJ3CSLdH8eRvyPv1ySkJF52QqVO3XR+ZkRJwyagq5x25QZ53z94RIcOii2Mrhe41iefSE2GZanIP45em8AyxKLJZzIkydpEM4tVViBFUAinjHTQizA0xJoGFb44zSiDvAcdvPvPlS09McDJE4hgwaJTu+WPts2CI2Y8hlHf0UByh5uHS2F78Wi6WVWCCse6n9Eqkct02QqPnT8ahSwFim2x9KT\/4UqQ=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -50,7 +50,7 @@
     },
     "com.sec.android.app.camera": {
       "installed": true,
-      "versionName": "16.0.00.77"
+      "versionName": "16.5.02.43"
     },
     "com.google.android.apps.maps": {
       "installed": true,
