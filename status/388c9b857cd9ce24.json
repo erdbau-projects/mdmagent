@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-17T07:06:57Z",
+  "lastCheckIn": "2026-12-17T07:21:02Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -28,14 +28,14 @@
     "dimensioneTesto": 1,
     "permessoImpostazioni": true,
     "aggiornamentiNotte": true,
-    "playStoreAperto": true,
+    "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "q7D+bY+scRvvo4oNdaq5+SzpkuHJFXbMdwUWa8sxPXCED85zhbAGgWLlu0Bi\/XOp4k\/LXiOoGlVx+9IOoxXSzvLMQDgjxNVT\/qJ42gNM1cxYk8Al1ilu6FgaOTJd9gdEL\/ZXduTwUnQc3S9gAXJvBY\/+7P6VaBqSxUyQbK0ein\/ASl5oyDwL\/fIqX28zcpv9WhchOziX+bqEAIw1w0JMsa3hohFPbzAUE5Q0ZpGr0KjNzolw8gfKPOsg+\/0v4xFEF77Kj8In1zGyQuMka5\/J\/Erpi3G762lFhWvIN+HTybnw8VlVXPMHF5cysnQn\/vwz8TJhMc\/66djkN2CJqWb65Q==",
+  "serialeCifrato": "be741zYFcSWT6XD1nGWBthDiG51to4kw\/P\/81cRhXdg2wc5JfJNF5BAjGCyv5ly4hBp43qpHbx3VnnkhbcRHg6eJFYGHJwcgPzUxabbqD7g2uXzpgtsec8njq\/omlqpVO1UXAVk3D\/vxmFGd\/AUh3dYXT0eOFq8ozjiFq0DnM0KDHt8zvuyEYTCcXMSsX59lAYLy+v0zCzSgDAn1OIYvNjEgZW+IXz5fdqjpEN+OLMtP0b0nnv6rZXT41vi5FD8NPXD+E5U7PfHgybsZWKCuDN+c7wxgp8b8LDShwRXnGVds2\/6KRMZa2KkJoSKXaitV5V4LMb3f5HZe0RCS4J6vSQ==",
   "simCifrate": [],
-  "posizioneCifrata": "WT1leg8fI0tqU4iySTiKolqbXUIECGuxkkbRflNvVG\/bdvNIse1dR23KpdSRGs9W6Hl0IawIU6nuCA8BHW95ITqp7SKBiSQbMeuPNzsXW1ZHX+LiQHXrYPm0AAAun+phPFcHA0tThzlV3iWFgGUATe+dXEBGHKx2WsQ\/gITvECdQRu+sML1mOJ8L6jZ+LDiY8rwiRO1i\/7YJ8Pxrdc169\/NYpfn1bYyLnWj78UpTXUU7YXGE79ZbQUVbrSEz4PItpV9kmYYG8D9IiYYTbqzRjPlifVdIWIA+Sls3XbjXgzaDftIhsaOZae7HgJrpQBZpTtzGJJGWUfk8SQE9dfjrhg==",
+  "posizioneCifrata": "oGhBeg2tn6VuwH6vMwMFKjt+BIsoxWUWht\/xwHlQhAPAbZWGwT\/vdUcY+atgjj1SnbgXS8koSMuPyfshB\/YRvxBGRY\/AtwgAwkPmmyL9irH4hlxgHeKb9cm7UKTe+ikb22HS9vxjBLc27InOzjnr32gRi02SL+8zFORG3tEtuQpzgqkPmLcwIW6ETlx1\/ZmCEsyo+9EKInhLDXTA1\/QnjB8BnZC4TRB41OcfxwzZnYFbU+M9O6PP0RiZIivGJkGLfi+SCw0lQcV2BqWnUu8kd1zLzeIwNyQuDU2P1g2KV\/H4Y6W2Rx2upstxGtyQfWgKxw2cMcf2xIwdNq9lxxXraQ==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
