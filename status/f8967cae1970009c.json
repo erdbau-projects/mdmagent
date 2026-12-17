@@ -1,9 +1,9 @@
 {
   "serial": "f8967cae1970009c",
   "model": "SM-X236B",
-  "dpcVersionCode": 36,
-  "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-09T15:17:22Z",
+  "dpcVersionCode": 40,
+  "dpcVersionName": "1.5.8",
+  "lastCheckIn": "2026-12-17T08:14:05Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -20,13 +20,17 @@
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
+    "dimensioneTesto": 1.7000000476837158,
+    "permessoImpostazioni": true,
+    "aggiornamentiNotte": false,
+    "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "U6A2Yy3ENvtMJ7VUGz80o0LM2b49zLcw+tExTfltPLLZYuKDf+uOztGXDHIAZ\/0wlbJw47giiMve983NpLd2PzpnjXQPKFw4V7GbJUB6dOxdDhGfEdqiPt90K7FPzxTvZkvpUUL4kbKjByQUgxzTU6XI3ULp65OftRY4kZ5P0KKcllQdc\/Gsi9\/9d1JZa9+vH7c7SeFF2SMGEJgVybHVt1FvOiGJ\/MoMb9zd1G9ZHnz4Ij5GtFiEEqBvoTmzu3hxe4lZ0GIWV64hmu5gSarrak+V\/u5YLaVQZT7ySlLvH12gdBYdR7wy6aiE\/Ou7oYzGEXYksMOjNMi0q+5J\/hz3dw==",
+  "serialeCifrato": "4E9L48LVgSPS+VVqwm1KP2LR6sCFmZZ+66XR63U+x3GPMISvnaOWhcD0HhXH8dvU+5AfTvIVrTvqrTJapucVdBIaQVelrPn6zMkjlsIINWVCpCncNxseF+LprsdwURxMi5Tm9xODO21R6zEqCpSZTeIRRnr4GboJn5zFFohi5WJs6KhaMt23cqXH89Fp5uGFpLdoundaNw6obJiKYdZAOCX1UVzCjct\/I38OKjCzMcD11VGkf7VxW8M5omAnVNXdLIcc2Hh+8GPe1mBlbr2AwKg7nhZFyTnE7dWrNFTgxkfFkjZ5+SCaHCtsGOR2IjSFbYjyPcFlh3DjXVl\/Y9JeqA==",
   "simCifrate": [
-    "Oy8nwFFc4mEI7QJ6t6XvfPG0Aw7PgQ63S3zvE6jQCByKnDVUK439TX\/IqwJ6M1Hthy2oEVrMT7YX3xAnza7NJ1JDNZNvz0ATN3YYda1GFV\/w3yrhZE5tmSr9dUgBMTjL9JLqAj9rD2HZlxY\/QW+XggrMPbDhOFbPtbXbx\/b7CZaHVVjSJXHRNPZgQ9mGIRUkhenL072fd\/UgtLIm1N0gZn4S88qVS4kp++jZkn9ewquROuWKOE53qCqTusS0IrmtSas8QQPCXedLAHe6V01rakUV7QdTe7nts\/JZQqibFzYu2Gh18yvngAFoDPpGaclPIBTCmLboyHLwsKNZqieLGg=="
+    "vXHQrn7GWmbEj\/\/Z0RhuViXYzid0sQI7WMHinFMxEcnvEc7kctzqUw9TZdMl4o\/gR5wuJcoNZbKKbw58atiWCKN6ngDK1XEh7OwpnK4wXOElh5BhSBMYcvL+nfJUtZ2RoEaKNl1Xe9ynHYIrXR4MsAYHIUGv4tyF5TLDZ2KjH3T72FyR1quvltEAdCIxdEzqpSey70UT4FPb8D+IorDRLnYA4BtMaGlJg9+7jEVhwdxxBJ1Z+AkKvIIdeeNDLOT9\/iAyDRrcaKAh1avvBsyvXK0o1kQQrZ56T4Ml9X1ML+yvfgdWFfLCpTxAkXz9p9BmqKE5c2NvKEoWFVqQ1SED5g=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -35,7 +39,7 @@
     },
     "com.adobe.reader": {
       "installed": true,
-      "versionName": "26.12.0.52302"
+      "versionName": "26.12.0.52347"
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
@@ -51,7 +55,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.48.00.1027729593"
+      "versionName": "26.50.01.1037654286"
     }
   }
 }
