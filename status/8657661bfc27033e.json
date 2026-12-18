@@ -1,18 +1,20 @@
 {
   "serial": "8657661bfc27033e",
   "model": "SM-X236B",
-  "dpcVersionCode": 36,
-  "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-18T09:32:21Z",
+  "dpcVersionCode": 40,
+  "dpcVersionName": "1.5.8",
+  "lastCheckIn": "2026-12-18T09:33:15Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
+    "wifi": true,
     "oraAutomatica": true,
     "schermoAccesoInCarica": true,
     "bloccaReset": true,
     "bloccaHotspotRete": true,
     "playProtect": true,
     "telefono": true,
+    "aggiornamentiNotte": true,
     "volumeMinimo": 50
   },
   "stato": {
@@ -20,18 +22,22 @@
     "bluetooth": true,
     "wifi": true,
     "playProtect": true,
+    "dimensioneTesto": 1.149999976158142,
+    "permessoImpostazioni": false,
+    "aggiornamentiNotte": true,
+    "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "Y2k49njFIkntPBTTNM2HBMspTHpeWP0QuL1zBw30BkLO5lmwHBfEK3OK1Gqb4ZSJCbMRLQLWoxRWAtl+T0GuCcrNvbIC1g9vX4+lt7IzL+c3U7qILM0wCQhS+r\/BO\/PZxdCWMc1FZWjq9JnRC2YlUYktfkPjSzDgvj1h2KLff1h4m8FFH2anZIEn1bzNcD4wmS7v7RP1svjbcuaHLvtmGe2FGUZ\/WwINIEsgESxAsZ5ErZOeyZN\/GSM\/7Z2ypPBCmv51OEpM85o7RvoNcB8MrM+s\/or0jjIf\/LCZwubu6N9gYzeaDC25LVUrdfH375PDxIbcH0h6kt+xMTXVnLT2LQ==",
+  "serialeCifrato": "ryUHZW+iy8ksSlg3jQx8fnwsxI+Y\/aHZ7tEiRk6DAbdh7E2zj24kalb+fBFeWFeVreW7ubZUGyCqhNRBDRvg7znHqPYlRMFFym2U08SD+pZvcsYqnYGH6F9L\/saFdcg8Csm1b2++Rjwew6U3jqKAQLefI9wmCxIBpmA8a08mX\/Z0aBdlUxPx9R3SL0jbz+aucvOMq59ejOgoBgTw28Wg7KBoSWo9ISWVsHoXfiDDKDeDX5ouY6BP22RxY7exIIeXAwvfvrwuXL2853BeP9ubewu4GlNfmJJPyY2XJSqj9ws90lNXp6HVMY71knMEkZhk0z0h1oKwkAe0en53M2eLqg==",
   "simCifrate": [
-    "lxJuYVIMqpQZ6+1hbjhaAOSb4SO9EamBYODVyqXwUq440MpvWdrUgpJvBoW5fpOm2bWocAY3usHMW4nClHCMDoAscInGWVUTrgp4drld25cdwfnxcBGCG6J\/Gq2I7KhGWAbIJRMCHbRiUUgBrs1ul3F\/HQUucm0K\/vxJ5DcC0qt\/p1eyCOGSSH1LCCjKZJhRh\/McSZYLhHkgpv1NoOEXu3kQi0Y9S8Cilb26DyBYawGVi1MuxBSpzM98BKHRb9lU1J21gzeoeT5p8PRGLXyVtxTrt+ZIjfwDjIMwdZSRsvqEd0DUdZg3+U8dWrtGm6I+yUAKKKSzDH70kRv5Zkc\/SA=="
+    "Equtv2Capoyb+U+e6GQQGglrUsDbbJtxc6Q339w5QpdVS6sL+7wMr5aBvF4LPukSpZQRF1c3olqzgh2+j7to+btIzRXBQIOXtrb8SrdxfZb7IRjvi14j\/BYRD1XD9gqcgKfhGqLv6v5sXaZrsLqXmQ9mBhY8rOmbyUDCsqfy5U47zJjtAo\/v6Hmb5P4NEzBOSSUUueeEJ1QZUkFc6TmYVbgNpO0scLnJ6DZgMz0AgfH0YBNIDaES1FZ2w0b9bbx+iCAjr+eP2ApOlsS4j8tkP86MAY5dyRP270xpTfy+6Fmw34CEvWhvtCaXXTCcE\/9w4Aq73+V8YWYsc4DVKzdXtg=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.8"
+      "versionName": "1.7.10"
     },
     "com.adobe.reader": {
       "installed": true,
