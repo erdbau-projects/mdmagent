@@ -246,6 +246,7 @@ class MainActivity : AppCompatActivity() {
             // Profilo del reparto (quali app mostra il kiosk): vedi ProfileManager.
             refreshProfile()
             LocationScheduler.ensure(this)
+            NightBeacon.schedule(this)
             // E ricontrolla periodicamente finché il kiosk resta acceso, così
             // un tablet mai riavviato riceve comunque i nuovi aggiornamenti
             // (e resta aggiornato anche il suo status/<seriale>.json).

@@ -90,6 +90,9 @@
         <!-- Invio posizione a intervalli: LocationScheduler.kt -->
         <receiver android:name=".LocationAlarmReceiver" android:exported="false" />
 
+        <!-- Segnale notturno delle 03:00: NightBeacon.kt -->
+        <receiver android:name=".NightBeaconReceiver" android:exported="false" />
+
         <!-- Provisioning da QR code (Android 10+): vedi ProvisioningActivities.kt -->
         <activity
             android:name=".ProvisioningModeActivity"
