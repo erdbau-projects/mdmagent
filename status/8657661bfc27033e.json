@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 36,
   "dpcVersionName": "1.5.4",
-  "lastCheckIn": "2026-12-16T07:47:45Z",
+  "lastCheckIn": "2026-12-18T09:32:21Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -24,14 +24,14 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "M1fD0\/odZEVBkUa0FI7IhsQ5Pnvuv5wSkGbTaA9T7QTPXZA2KLAAunYXLvHisu1R7ycnQ+M5dUA0vN8V5GXL7k\/hV7AoSgB0Cr24X1\/hq7bWh+\/K2Yp\/LJh+fHAybwJJQ81TjN2fOPsgpxDnSZZoqWW7900FUqf8RkaBC0naKU4DUwl98RwJyHEp\/ZNMnndRT2dZYasckeuGwgOFfjMSKXySCb2Fj09mvI764zs8LcRb066egFEnc5DdFjXg3nd3ozW20Q4aoBVUsQII4KmxE4DtRrZQgOpD116E22JNZbZwybo6Ra1kX54HmWFGFYG7XDQwcERbgyfDdqb2E94EeA==",
+  "serialeCifrato": "Y2k49njFIkntPBTTNM2HBMspTHpeWP0QuL1zBw30BkLO5lmwHBfEK3OK1Gqb4ZSJCbMRLQLWoxRWAtl+T0GuCcrNvbIC1g9vX4+lt7IzL+c3U7qILM0wCQhS+r\/BO\/PZxdCWMc1FZWjq9JnRC2YlUYktfkPjSzDgvj1h2KLff1h4m8FFH2anZIEn1bzNcD4wmS7v7RP1svjbcuaHLvtmGe2FGUZ\/WwINIEsgESxAsZ5ErZOeyZN\/GSM\/7Z2ypPBCmv51OEpM85o7RvoNcB8MrM+s\/or0jjIf\/LCZwubu6N9gYzeaDC25LVUrdfH375PDxIbcH0h6kt+xMTXVnLT2LQ==",
   "simCifrate": [
-    "TSkz+hq+DB6DGqIVzD0Xt5zhIokuqyYqBo65SYA0SOVM\/qxryHSMFYIGB0iJ37xZRLU1fuXdeZe+\/YaVKBisN5iblJQS1jKzyDbHJDoPKdIQfCdUPkE3hMSag6bimExqogIDeJ2qBECaTqbsjOC6nJQ5jNzb+0JRXneI5Lst8eVo7g07+09X+dM1lUbj5\/rRPsQBPkKo49FRHiZfI9HJGV7V6AzXj8DmsoEgFWZdvVStLu2Owj94RrZnNMRIbgjVwpWZdyPXLhCNTdLCW7QkEuhmOCCwk\/ANRA2vlsvI2Zq5VvEXFawqUFb+x7nHimyboykJYb5tZh3pTcBlc88QIA=="
+    "lxJuYVIMqpQZ6+1hbjhaAOSb4SO9EamBYODVyqXwUq440MpvWdrUgpJvBoW5fpOm2bWocAY3usHMW4nClHCMDoAscInGWVUTrgp4drld25cdwfnxcBGCG6J\/Gq2I7KhGWAbIJRMCHbRiUUgBrs1ul3F\/HQUucm0K\/vxJ5DcC0qt\/p1eyCOGSSH1LCCjKZJhRh\/McSZYLhHkgpv1NoOEXu3kQi0Y9S8Cilb26DyBYawGVi1MuxBSpzM98BKHRb9lU1J21gzeoeT5p8PRGLXyVtxTrt+ZIjfwDjIMwdZSRsvqEd0DUdZg3+U8dWrtGm6I+yUAKKKSzDH70kRv5Zkc\/SA=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.6"
+      "versionName": "1.7.8"
     },
     "com.adobe.reader": {
       "installed": true,
@@ -51,7 +51,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.49.00.1032234246"
+      "versionName": "26.50.01.1037654286"
     }
   }
 }
