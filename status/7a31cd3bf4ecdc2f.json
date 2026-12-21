@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-18T15:33:55Z",
+  "lastCheckIn": "2026-12-21T07:51:17Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -30,18 +30,18 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "nyUiKsHLJ8YLNtwjn7izJ++mC29Og7zOCE7\/e6mruYOKD6GbkmVzGY5RQkuNWNTWJQU9cxBg0p77s+ODRhKsCX6TRuOIXGEtbrla46P2Fg3EWfz6eLBRCsPUMFRQkPNokmV7qPj+iL2q5G1Zhgt\/2JxMQFekFQ6TaDni8jSBNmguoLKfgJ6wSm99gFsTgxy837Nr3VxbV+LSSZfKETGBG0SraiMO5409ZC0uWnVgZqFOPrEs9VrAqJZkbkfuCgGMwUoNT5MGeFvsPLnvza\/UNOMEYo3GanKtVmWpQv1G3c+pj0ptEzWpsN3lS0tcHCTnFBcwD7oWGQcSrXDtu8\/Gvw==",
+  "serialeCifrato": "h2Ps8etoxVdIvuImooKp2nmuDvBspP\/wsYoQwOueFOn6Q02nbT9mK2AWwQaddUINol06GcfHiXj7QWQPc3lZbMd9UBcSRy\/hGh+8uexLCRD52MZs7zOoKFayK\/Xk\/wIhB6IaE\/8eDeKugsP6t+X9jCnUDy2drTtTJzCLXKkgvoFrmbtm47oteksDhrvuH8h024CGhRejavoX32BuQ\/ZMllWR3RA3puEw1l37F3G0DzasxuryfAF4zpJSclWRsAJckscaDdhFn\/YAinSJgqy5qxr38mqxkqfgnilgiWSHWBRXWOyfhE4yCLsWW7cxOnVYpRD\/rRFUyoruE6iFc2GLKA==",
   "simCifrate": [
-    "9I6tueDy1EaLA5CFNqfpgfc6flPQS\/prPLA0GgygMZDcIJkH34Yv9m8Wyf0t\/gm45rzHkmuMStLvTRjAIojf1OzVpUbneWlXteo0PkaonHFamwIWolFcfBBVgMUn6MCtNQwMeO4tT75JeQTJl1a2ZdgT+IJqiguWtBe6WQIpPCnT40GEq38GjGBXo1Ap0l2wztBGr0C+zrlaMtDr5UP+GCTPxGLc1ou62jM4udRIpFdvrRdSrnGL+1QQEnohG1RwjckPL0Djuim+p+Z+r4lAQsVZMbevTYDlT3DwGCVXFx7yDR1f7lHliz2NbQ6ALm0H1rAQUklwe73uhshEeoIP4w=="
+    "tkt9GVN+Ct4vz0KnK87V85w8u6UITSv6Bidk\/MYzwMAISC5hc\/pKUtuKrFCMoci8LC7wKi2DNEkmIsqI5Us\/RsfYnDnIZ97Zp1znSKip7zcXD2lqP+KSif0VR8e8BFhR7Y1Ii0KdXFzPV4FaOtbc+7Ctut5rlyFe+Ri9IsN\/tWqphH6g51u4a8\/+wEMD4y\/ive7g7FjZwJ6SphruWXBjY\/BTyDZa8hE0XoUi1\/bEZSghVhqQu7vPM1oLqcUQCWWXG1NaJGEukI7JeT\/hzLrg2pyWL+GPhiyptev4mIwIcxSp7ucG\/2S+lK1O4sRadnuGkolj6QL4mjDxg7Yc3qPjWA=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.8"
+      "versionName": "1.7.10"
     },
     "com.adobe.reader": {
       "installed": true,
-      "versionName": "26.12.0.52347"
+      "versionName": "26.12.2.52610"
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
@@ -57,7 +57,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.49.00.1032234246"
+      "versionName": "26.50.01.1037654286"
     }
   }
 }
