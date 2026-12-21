@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-18T06:46:11Z",
+  "lastCheckIn": "2026-12-21T05:22:13Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -30,18 +30,18 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "f2h\/ue4j4dFHpVvLhMXkGJu4KkCp3D4Fx7eKOi7PyWOLjp25ULN9K4C77Gv36nsYBqS4f5DTPi+1Mx6Zi7lYeMHiGuh4mLYnaf50sqcBGcDPFWBYMwBZLdJkbnVNy71WAZYl4ICOHUEvbavCHoqFWxDWM85XU94hOxlB3gEFtIy1p115QCsa1UOLnl3rC6PXirZ7SMxeiu0FmoKtZ9Y1OWWR3KOgMil3Xgiiv4YXOpfG\/WWwjm8cCq+FTtu3hEMtBFB1QwhpyPf5tDF0uQ4b\/gRatrjoL1NijWOUt4FXqtonn2VjFbCPA7hHxxqLvfozjYmANuuRmHx4jaSIgbKrPg==",
+  "serialeCifrato": "dUxDwmOHAEfMNmjHo7I+vPad2\/D0E\/egOlrStvs\/rxWrVhzzgV9SXM++P1qs74PORN8xV8P5u98Y9VuCz1b5vSKY9okAlm6\/uVAobZwEMBiMOnpSJyjNB+lkkZTViqEkyFVWddCvTmnoYdlpcFSzWOviXMGmIPQDZjcYlIetkBaU6kbodKv6lq6Jxu7X3A0rOPDF\/UgMQUaVH9S9gGhnR7On0evmZebKLknI0gXkszAbjT5\/eIxJ+3l7tLXRYR0dBqsDy+89wHHZTVCa9LhOAQVd9iLg1mOZYBlGdT8iOV5MbLecfGp9djScjomZsZGTOIRmZsA44BKhfFV2tZHGaQ==",
   "simCifrate": [
-    "Uc9+2vvg2L5f+WSU72JKcAh8QLG1iFVbYYwcRb8A52NsurSk2K5oJOLN5k3kcy2LJ0Cn3ZhDXa7SmVKQtnUYGLOimM78Dqp9GU82qWXcrNpSQ9J17UhqseSiSkzieKAh9U51LDlj2KXH9a0jMIqEprCBQ6gWSIU+zo3i+VapNzsl4oFDJk1x1o82Nzn87BSnzbXspxlWVfHPcN5DDabTnt4u7XKB4dab5ob1BxHIrYuQgveNy8CbTNtWtWpOvgdxawZXwE1aRoE+9fQcVayulOQSFCyAsrItbrD8WHwZTmdKgKV4SWeOj3OXhcnZJTAzoy1LPNVAwJN61PzNWsJpMg=="
+    "ZQjszKa765C2lEfNjIICoD9hJtc4KsQ6neV6oyEuV\/6jcNLtJZlZSWfESlMfOzA\/atQ0rPbfEsSLlC8qiH0D+ftBcaNf3f\/9peGmQZ8tIlpmXc1YzXrZcLoGZ2WL2Vc6BT\/ZRUOPU5zvIo25kEG+q6489AjHkXscL2M0mSel6iSUBxTHWQZjzhwPMLXJ+ru5ABS6TE2tyrfA3Udbz3M+XAI+PpbwAPts5XM9w81Io4XAe+BgQ\/Tw8Z2Kxuogipp5JwhORNVBh4VP05Z4IWT3YpkTHOinqlUM5E1xlPvn3gi3\/XtG2VDnfzzPrRKXXywSLOhbMLSj5+PbZvW5gDW7hw=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.8"
+      "versionName": "1.7.10"
     },
     "com.adobe.reader": {
       "installed": true,
-      "versionName": "26.12.0.52347"
+      "versionName": "26.12.2.52610"
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
