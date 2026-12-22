@@ -1,9 +1,9 @@
 {
   "serial": "f8967cae1970009c",
   "model": "SM-X236B",
-  "dpcVersionCode": 40,
-  "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-22T07:49:25Z",
+  "dpcVersionCode": 41,
+  "dpcVersionName": "1.5.9",
+  "lastCheckIn": "2026-12-22T07:50:01Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -28,11 +28,12 @@
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
+  "ultimaNotte": null,
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "eCZLayYkOd\/M3U5gEJkuq+\/gXpjK5PFfyKFw3a5gX2Ifc7t8Loc22HQGgejIGiPj0qe8u1e\/At\/E2758WJaa+oRke0yMQKC1cUJxepqzNlo+g84fKVITr7jav+HPqun7iaZmpTjlrOkN+GL567MHL7tloqUvlUtt3WtxtK6Lu2PkJp5ysQMziXAPPcrOrkJdmrIEkpCagLWFvcugpw2xgu5+6VM4IIwuC6hKwNfKNZiX9BasfCkGbOXO\/m0v2i3hsksG3hoIGCqNtHvK4daxSeBEwbgIKo4Cew7bQjV5rWGt0PimC71z02w8V7SVSqerQ807p9kkQRyIVMFweohDJg==",
+  "serialeCifrato": "tFUH4NHB1sNPJK7Jkw38K82OhCqDfB\/xqpvzvziKDnZACKCHa30RCP7v8NhSxB1zaq0nNDki818YjxWJq+RuzUkeBUaKUobX7FRQlpQP7FHqLy4N0po7xjJBgrMa5pYc+trv26JHEHROSfVsP+7MHvFavnLH8rrwKvCs0zvQpAPIX6VkoZxQR\/AJhs2DVeGHK1aqLAjpR\/sXtnBbvEOCXvj39ZzEigldq0tN8gb2o4cQiI5VE2ZhYJQ5Q2B+hh7iTt2JKWURq7o4Mi1TDzfqNkpy3STLx4EMW5whIy88VcjD+vrnaZPrXoxiH5LuxH\/1o\/D9EF5ZJFHXi1ZZ0nfnAQ==",
   "simCifrate": [
-    "lkumLp15QvygSY\/9P7AFpNUljwgSOnapYMNqjjaL5cI04N76vWprnBe\/SO4w2JihEX9ibSlLhpOA5U9DsB6c7UQMudwAZmEg9GVk9OEA+srQoKEnr4vzb2Rn8FPEV4JehjbhDoJgLKBevBzotFOkJaq4H4CO\/nYDlfPChZM69d0XaLgxIidQflgR\/LcDchEDVOtuHtqevcZqf+K+p2PFZ\/Xw1LgJJUxMa2Jag9FMI0hyOnYLgb6GGQxrpMoLmxeJ988hl3y4iO9a1erLPb9\/Rv1dMduhHpLj11moFWBLNZF3YF5hBHpgYTku8r6iKb18MyB1ChUWcloKEq6bGIaNDw=="
+    "PylqAFr7Vh9I5WbaqaPNjsHC3TOB6tl5LT+dkahYVtP0gXRRmc6TJcce\/IBcRPvCi4xJlE8ahhftBnLPdYDUdpOmWiRr+gTwmS5zXDpTw4LOLd0FkxZ8BGnV0KMHtltAIgJY7kb2iCc+93b4AvKbBSzalNNArEk8u158S6nEMiUiVMIBMCWSJMkKT\/G+lpzmvrybYjVeejXq1f6BjNKTyBKWqSRPWILgL1DKYJDpJn2QuPf7kKEYJ5FcR9bmSYL0XuS+03G3mxSUipT9Fa\/elypYek6PkaigUL1ArHqUPf\/B2GyY+obtsy\/IfcEHdznr9P5ENjZMJkrb9\/8KUJ7CMQ=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
