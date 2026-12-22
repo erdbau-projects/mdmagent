@@ -143,6 +143,8 @@ object StatusReporter {
             // Impostazioni del reparto ricevute e stato reale (posizione, Bluetooth...).
             put("impostazioni", ProfileManager.cachedSettings(context) ?: JSONObject())
             put("stato", DevicePolicies.state(context))
+            // 1.5.9: ultima volta che il tablet era acceso alle 03:00 (NightBeacon)
+            put("ultimaNotte", NightBeacon.last(context) ?: JSONObject.NULL)
             // Lingua di sistema del tablet (ITA/DEU/ENG per la pagina di gestione).
             try {
                 val loc = android.content.res.Resources.getSystem().configuration.locales[0]
