@@ -1,9 +1,9 @@
 {
   "serial": "7a31cd3bf4ecdc2f",
   "model": "SM-X236B",
-  "dpcVersionCode": 40,
-  "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-22T07:08:49Z",
+  "dpcVersionCode": 41,
+  "dpcVersionName": "1.5.9",
+  "lastCheckIn": "2026-12-22T07:09:16Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -28,11 +28,12 @@
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
+  "ultimaNotte": null,
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "tkw1ad42G++z1ec\/JFEckzKasJ\/jzylZW+YOSSBvvoRdTMoCMBiPpJP+1UBjEKdfeSlo6Vm7VPQmhofCxiKD3nPptDoJxggB8uhZcAJRFhJC9e4vgIqzlYYb7sgU9wtjrmWodcB3H22rKT1YZX9h\/UanLwv8EW8ZHcc4DOgotBQ2sWttOEFeuuUrQL+Sg4aWNOyvZN3Uuac8Y0kK2ehsSziYqLIvuX7YCBlUPwwkhsHJ54w5zgmPW2L9CgNWiqQnLgL4lhtBR4KG8u92DbaUJoW3MqTHeAByJQCj\/aVSqDyqqG0VOYsDo5dmkakbNE3mVojbXzlV4VD5vThGeQCENw==",
+  "serialeCifrato": "Ix3xN7IUHmf23u2cUoYrNrB4apuHjAsB+0AYmwFXyhznBGrKKsSXu4NnZCoYqBdYPrpgtMtzU2OOqMHaRl0tgwGerin\/mcHN7k43hnViE0tb7WxPQxsPP3Xu2HBH6dG0+Hpf+wcUOzmvzpzSsayLm\/N8UDtQu8EKnfpZEQJhqL7k\/Wfp7rY2M1L9quvKc\/rarJ6GqIser+pH\/EjonmvPZcpHfmTwy2HtWM7Kth0loO\/KtsOqpc8HCjtVBCme\/q0OVg9t0opzme9a16UBTs9+CtaFvpB5Pz72ieweEgei\/CmXCBAIBCzEnq\/m5PVgkn\/nqM6V1RcqBx+iqAttQnjWMg==",
   "simCifrate": [
-    "FFArP7zsZTJEUEPvWzDcCbRbYzjea\/HzKJkYGIsL5SZdArFyPJqLdBqUk5ihUE012dfJiSLbDtAa53YdecG58IwkOtNfSrxYDQRSBuwFsCh\/R2AVsUpuBA7QqA+sLaS0+kmXEmIRD9ufA2ZG4zMXqxsKrpAvUQtczLF4QmEp0RSgsZm\/MZdJeQD83iJfua0PglsCxY8h7yRrnsr6bj0K0P4977xx5\/4tvM07cyjSoLvnEEKPcE3b7YTksNS+YzVw55Goe9FMn0eruY9cxHl98R7IEoxDVxg1+1dqg5b\/enlH8DjFXXKxB1w6SESX0YyQSZwUFRXQ3P8IKZxML0um3A=="
+    "igF17eDjot41mxgRg8a5E23feZsiFG2QUqoEFHNCELvwVPEh0\/bY2aGFdtser13txiUMF60JbXSemrk7S1UarqRBCB87yAO0qkCp\/KN8L97m88ugUeuVx8BqBPDYZXyFfN3\/mkes5VgUqF21dlPiLdPJE4wyrpPbxaHbEwyE1aW9cvaa\/h3Q+xcpqCPjvMrIwcdRn\/QQxrskD9TNkPsoE9kAvt0T7F44tLGs8mKo6\/tRlII5jKw0tZOWJaqj\/ctamv\/mnBgExEyYqhJPzn43SBVsvd+pHtSm0SKdVhyGa9T3sZS8NTg7TSkCX2mn4kwEpUo1AdJAsgRBH2htsa7Fnw=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
