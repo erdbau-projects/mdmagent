@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-17T11:11:59Z",
+  "lastCheckIn": "2026-12-23T06:51:44Z",
   "profilo": "ufficio",
   "impostazioni": {
     "posizione": true,
@@ -31,19 +31,19 @@
   },
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "0cLGkx2mP\/\/REUJiPau7MA\/NG0bw0mo+5\/BC42UW6lCU9P0YJI2BVQAbP67F3EtyiEbutU\/5upa\/Dn\/7X5AyHlLKq\/EjOGZOBAaAa9+8XDaIHFy3YAjebXvmAlbHpB6KZpNmShHG4ftw9T1CLbXiowFF7EKw6u7NOGi3VYiG5ZG2ZK5bZokFhOlpAHMQjgSxoXx\/GTqH\/pFx8BPb1ciEgpBE0jnBL9HPYmHjdDAFoarS36fCBT7fKn4F2gYqyl5rfx4BknwEzWtABxSuNRbtHRRO0H23vfIU11LSjIcuEP+b4Ek9jRFiZtCHg31r9Xj4pi1JvApJ\/y9mZcNSIxT03Q==",
+  "serialeCifrato": "LhCYorithyUexghcUEzKm4oiJsCAxxVpiKK8TAsSqcTOEmhFwCUBtO1uRHagUx8uxuDZb5J5D3CAq8VBCjvXhQTjIemcfJyKgQWElS3Dt30uU0n3ZJ3lUmDKBLodqMNXDD8Q8gUQiRNd041tOuj5qP54qpQSRac6zh+opUKwlD0vrefjfXRyUYSqJiO6bGPy7HVKxTxEnohFNd8gdtx98mfnqXi50OD5efd0vnCmgg4tWTi\/f34w2\/F\/HNsYhv\/GU0Ms8OGnsw4LIhq\/f54mSvnrzCfkLCvqC7IFv4yse0uhB1xov1dDLvlzVdOcfmb1hC5FAGL\/KNz4rIgwbmfzPg==",
   "simCifrate": [
-    "nQ+3QB0CboT2VI5swLcrk1cHYOK7\/FDZY4JguefchFCh2o5sgqs02\/25XP2JlppD72p96AGopiiw9JKYEAS7t54lFDXXsGTQV6AdPlHGh4h85nIReHPHuvLsr9Jef9X+WDNszgd7fQ2gIsmUTpAS1A\/ltXIrLvY5vL+tLxXVAZBBy23FFqHd4rMK6tmR+gzsqD\/6RlnexKzQnA63HfsTPHBsQm0OsKh752SXFth++K82rj+C3ue\/4wmMgoY5hGvt12fZf8kgBXxV37XCKgK\/\/+3V4kPnO\/B1d8O3Fgta2KXfDTdgjRdETrzAa7ptwNgAltXzOFKsLbphHt\/0crPHsw=="
+    "mCdeSzG1gTlJqRz3xNLQP5fM0xrC25F1Gn0peK0pNP8IQu+ifR3KVHf+R+XX+py082dU4n7V0m1B6\/nSURLU0RHJuiiZ28VUNq\/jGEXPH7Nha68gSx9VfoPmNx10Gd6t0WrwdKdHP1cjdNyuP3lQj00IdHnQ2pwGjq02zsA5BuuUtPkK8UgCC29SYe1HM+T2pfjWuvzMSaG5p4\/NpE8OrPoMocQ6Z5PgInZtExMxwAyV5DhnRoFIaR17Fra7ISHw6QdNyuEs+BFE6cb8TkMP3dnjnxC9OJnGfbs4QqlZEytypktcfESAOrkpeiZfl84bk1qwhn\/f5bR6tmvvfvFarQ=="
   ],
-  "posizioneCifrata": "BlcqT3Y\/9ryyNYmfIfSx6\/So4lw3+sjr416HBhqA79+9626U+VkcZGgucvfV9TiIER50Hr0Gf6\/9HPMSnsf7JbHpE9r\/RImtyTXLLWXkkNVOKBrgp2lWfDeXE+keTKsJoLkdyIXFpPx4p04UCGFdw5YsxEl7exJVTCkF+ckOr85nJ3yarFsQDVj\/Xu\/6LzgNjaG2dmdpBUs1CQ2E54kPKOnRqmkYsdxWQRLU0KdZOMK80S7vL\/V+GqcNaZj+87fObZYByWvvjTz6Tc1BYW8RLK5CkOZoNQWC\/SRM3DsGvspZU0PrECRK+V5XNF1XiQvJvBurCmRA9WatuIcEY6\/sbQ==",
+  "posizioneCifrata": "3+dr9\/1Z80nb\/LcW5cm1DODEOoRfAz8+VFFxQ13G42\/wf7eKvEc7oSAZQL\/CRiSeO8dXo5xL7O1Z\/Qcjq285CPw2O8H1vw3gEvIwWujb2oJwzmkj+IWqM3vUB6j4izmdUuj47+qbWrQvRl\/r1MVGOkaanMwIsf8KMCRpH6hlViQ5BL9ua1Iv2JWID3x2yHGSFRlZX18e8hY4eipimTirKziP8gRNIYjzvY4XTkJNXfKQi19l4qk74z5KwxYx+tSLPrTB0Tb94DqOoFIyiVyZzqvQscgVPAUAsw8wDO5XXApPTTsJsdWAmCeT1SKm3I4zRz1qPJ1SfOM88sS6btYaKA==",
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.6"
+      "versionName": "1.7.8"
     },
     "com.adobe.reader": {
       "installed": true,
-      "versionName": "26.10.2.51485"
+      "versionName": "26.12.0.52347"
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
