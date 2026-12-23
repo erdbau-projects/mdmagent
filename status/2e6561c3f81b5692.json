@@ -1,9 +1,9 @@
 {
   "serial": "2e6561c3f81b5692",
   "model": "SM-X236B",
-  "dpcVersionCode": 40,
-  "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-23T07:33:02Z",
+  "dpcVersionCode": 41,
+  "dpcVersionName": "1.5.9",
+  "lastCheckIn": "2026-12-23T07:33:53Z",
   "profilo": "ufficio",
   "impostazioni": {
     "posizione": true,
@@ -29,11 +29,12 @@
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
+  "ultimaNotte": null,
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "U6+\/bUrow3\/eNrSx51EUY\/7Q3Ys0a8XJiEEGYB2N+S\/BUEB0VekgnZbjZrANeEqw9HpMav5wd5P8UGmBthHLQr\/xLvTjQgyCVYYZypJblegX9V2DnHbxGtw1CHXnB0P2WsJK4Eeda+CiXvAUu9eCqr6L7vr8YKkdCRigMsmw2JShEqava8oO7nYoS3\/3jInBIRVosyB4473vW8BzzSm0ooyrvQeY+IbTDDUjQP2f5JzM08vymmsdX5uZ4DgPvPYbx8EuhHMSESe38t\/LYwzrYz8Sn8JijMELSVzCt9\/dzb143Nbncq5RAGBzv2RZ89iBEBuwCBhzvaXHBmcRkvNneg==",
+  "serialeCifrato": "ASHEmTXpaMbngd85CBSafLN6zicQBcRkw1LlqRXAfl12k9cKpS91iwC2sHExlJ1+MHvTV2RJk9sBRbYCvFZB0VZj+2A\/+fn59IDm3dG61\/3l40mVwScqzK4PXdaFIGrYjQeyaujteD+4\/4JGR+0cNqLwahR+PsMDYHGPCMktCA\/hXW6BolC4thcrY9lkFOHcPdqwcaL\/pPlsXuhVaq5jiKymgtSZiqCWSl5kMLGpUbAWOyCMpntubr9lXVADnUOCEISswxy5QuC7ZAHixr5U5rfdV6i8ie6MkFxp4sfPtRnaakyK9bCxPECM3ICkXxjgke2nhmUsLeWxv6QQm3Ya4A==",
   "simCifrate": [
-    "lKtG\/6R2LZdbxbFDC7Onluz2ZfFJtQ7CubNwcetAth1XvqgKSz+cGuP+hvy+LLKj0tQrMKWD711+HUvBbUSfL8juo+pKcs58CpFx01nOPPOq5cDPPo50Z5\/qX22xJu\/bREfWo201oJXPzfLTZoetSqa9lNtJTdLDNe6052fS0jD7H29vPrSmKwpzdXZevt0IqdFUritVZ\/8xy\/laEbatyjyq\/3NjA4+DTNyaGdbwaipEg4xmHE9zHWCkXrt13qp4EFf7OyKCNvlrdp1kqOqWUTP4kre9gvQYzMEx\/HbJXYgUPe39sM3Q16BGdtWzFdUPSh+Yhy56b4yR4VAKLetSPA=="
+    "OmZr9iSZRGHxqPbAUouSxJXXJbRBDPNfRuw8G6cfZCzfW1HvMP36zrWIM0poMQIi9Rgw\/J\/XiHnxOb6qaz+xvyYK+dsjvekgxl7RZHZThSB4UC711hnfgT6PNeGtzBxiWJfi4T\/rCC5YhKzoj1Na1qiUBmfwbrZKkUb4LUI545C3PQ5kScQt3Cerj67R6MwK07kpqt+p1NhJu7rhuYbHykIzr4iu7D6+w6SGDd4JWzuqZ9sglxPiYGNPaoEVt3kzxrapPNlsyNCjXo4KxwxSJvngwzqFKWeAPmnAsl8WGx3Q5JJaOv6RO1QN\/1zFNeQodx6Q5iIgfefQ6MfxmK2KFQ=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
