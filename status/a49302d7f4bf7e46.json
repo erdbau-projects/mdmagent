@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-17T11:12:08Z",
+  "lastCheckIn": "2026-12-23T06:51:07Z",
   "profilo": "ufficio",
   "impostazioni": {
     "posizione": true,
@@ -31,19 +31,18 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "TUjjoDziS32xQHwbpHUCtWXuaJbXVBdBtCagPuTYbrWfMOOdTGKtwWQcXqV8NHXh7AUTZ9xi6Cs3ml7CVYsHgjDnJ9pZKLP5lkfbaVKwiYeYVX5Gy1Ao5odNm7KNT9C0\/wvui+IoP46LAYL6fdjLqZqdGOUYb2DD05OZufX5KL6IWbVisJEOvsFIUg0Ik\/yFwakYzr96pQ42J4HnFNj5ST6XH79vMWNKgvVKGBQJIRcrTXNWYeNgKcLY3AkkxTfiXdKwqOC1iHjm4whAb0eBHWK\/orZjhatxzw9p\/XbbIALaN9XPqABcI3+yX+T69GU+hA6g2LPppcmA5kLJENtPWQ==",
+  "serialeCifrato": "8qCBP9HbK1E11K7kX40n\/49bQYaQglLGq0c2IwhaLCCFbWq5Gs9\/A9kWukqAXmAx4NW+VCT1eyvZCiDqU\/bqk7oJoe5Q4dws0q0TfVHRsvE\/5XM4iwrjM6wwVJ0gF5pethtlkQ4dRHH0ksHIBSDJLbj6SIIgfukzpZkfLgW2OmJeMFYmMsYmVozsjIeAezWzb2pLNIy2HeLDlg9CHm2qNLBGn4+VD8g56Aj8KfVkcbH9Bz8Z\/MkYWVrlRw4jmqxB6M8Kk1eW4jsj\/cI+HAuTQpVatyOp7e6sa4v1MTNaUpslcX3oOJHbzkd6dO2FSHwCZTyHSIdKmkVMfNqLFGvuXw==",
   "simCifrate": [
-    "vstJ9JUKLbDoKOQpTjc7aU8q5uveGth+\/KaU4Qex591xkPeIhInbh\/+MYiNR7HVZLeZoGhD8+kFU5aP+QT9YzSF8RcS9\/T0EEvtsBF32dkitNaOzhPUJx7qLe8VoLRY5O3hZVVQ54PO8ovgb4EQmsQl\/02aJyYVs9uo38Mkcpua3n53NxVAJ4Mu1qbZrsYv56wgF5X24c\/ZVLY5gCV+GmKx0e7ohwtVc0opEellwKwDfhuMlj\/9D6UDYyz1zxfExxLiINJ64J+kYCMaKqYSOHAd69GxHx4exx6DCHrFeGH6du2sKARScz8BbSkzrLodn6jxH7H4BVEXX4XORCuhPsw=="
+    "8N2Wnh2IFhDHybh6\/POHFIjtb2eBkfNM\/KFpSHbeMpezcwED+FnmdKjvlwu0KrfKuWE0AIrIaNJQPJmGMkdi+5kl51HDC6Id5O1htf1kncV+UML5e5zNEERw9uwFocFOTWNhLGx+H8TZoKkN6e9nTQGl26F8to95Mh60teaDLY3Eyux1YdI3PWox7jfHdjApPGwCf8d0qsgvYDB6u7vydl93HbaiPbJLfZyskTeu2HfqtJNy34QPf1EyK0Wi7BUTG4ALeJN2rJC5iCS\/uiymY620V+cBg9oRNQ9Vh2tkiAw8Nf2tm1QfstELAxAHVHG9\/FkX+Uew64Ibi+WhX404HA=="
   ],
-  "posizioneCifrata": "Mr69Iuho4RZDwx6XE3BTKIlWrg8MvFrtafZEWre\/jZt6Ib+iV2T8RzVT+zlYOCY0qcBiSEHzUjjOJHSYY+mRFfzOa8a9+6dR36W1IXH1EjM248SA8Mv8McUkQ1dLhgaoZofz7eqO+8L1dXnxAuI+7bnQIelVo3\/f\/50SUh\/X8aJXSmcnSu52+H+mxsVLmdsnyg0pxkEMPCQx+hFulJVBRI2aImga8sBisp44FUY2txd7r4XvLIkIwHJb6te3q7gEV7VFgqf4m6Ro6EPhoGAtY9q3UFHXgfgVREpK0VkgkmoDXX2JbkjCF9ZYXC\/\/Kyp0K0VrU40Cf4g+0oVfycUZLQ==",
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
-      "versionName": "1.7.6"
+      "versionName": "1.7.8"
     },
     "com.adobe.reader": {
       "installed": true,
-      "versionName": "26.10.2.51485"
+      "versionName": "26.12.0.52347"
     },
     "de.mts_ag.android.mts_smart.mts": {
       "installed": true,
