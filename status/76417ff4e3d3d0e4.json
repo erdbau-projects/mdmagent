@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 41,
   "dpcVersionName": "1.5.9",
-  "lastCheckIn": "2026-12-23T07:12:55Z",
+  "lastCheckIn": "2026-12-23T07:15:04Z",
   "profilo": "ufficio",
   "impostazioni": {
     "posizione": true,
@@ -16,8 +16,7 @@
     "telefono": true,
     "aggiornamentiNotte": true,
     "inviaPosizione": true,
-    "volumeMinimo": 50,
-    "playStoreFino": "2026-12-23T07:18:52Z"
+    "volumeMinimo": 50
   },
   "stato": {
     "posizione": true,
@@ -27,17 +26,17 @@
     "dimensioneTesto": 1.149999976158142,
     "permessoImpostazioni": true,
     "aggiornamentiNotte": true,
-    "playStoreAperto": true,
+    "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
   "ultimaNotte": null,
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "dyXhwJ9yWUABHzgfU182w8hxjOV7AvgC7mpaAPJnDcDjajo8wnxw4IEe+VpV1eo5aPGBNl0HXSlE9oFsUTwvya7mGZwRJNEKOJvC7p\/Tq0WlGY\/40ZrkIPQ5N6D+141OPXqS\/+4D5obyrYvDs4BljSqMwkLa8vx93b0zj\/OZmWLEeFEr+w1fU0Q16nQK2DbdGz2cp2Eg\/H1bXLt6wvLKTbjPpJ2WpqAOUbIw3rkVHFrJAOidjBrmBMa209juX7a28n4S35wsUT0xVrpTaUT9eXRdM6morftPqd2+nvtfvtvy7YWM1DJ1yz7FcJpQEuOK4MYtOEbVkOA+rrDJuWK3MA==",
+  "serialeCifrato": "WiBs+HDA+b2BPbMWr0nsbUoyNjMuON+TtFUAEO4vCaFNk1fZs8S0JIATLvRWJhojiHIAMriA6U5il+\/dWhrMHhJDm+eEh\/fZm2iTVUQHWtn436K3vbxtk3Ekb2Y\/CvN4bogTKvi1txAnG0p2uSzkZgf6OmZe1kd48DBlWbzZjWL4B5wGEjEpqOoft\/xK9IDxrqwEBkG9fVW9WBn8m4GM0HXzblqpzBmuEqTCKqeuI6mRDZ4kBbjsjjbHrTqLVh6g+0JMSdCNXQl8R+QSs4\/2NlwP7+zNcwHBtabZgtnSbXwWfrI33Rm3KTulqDY6YEbRY6bBKyohfsF8QDpAlj9ncg==",
   "simCifrate": [
-    "h3Bs8nKQnnUKC0ROpAEmhUuznzCFFT9KfCY80dlPAE+xV2tzhQswvoTkZbHMCfPa3L5nKOrWxVwBFzNZgQsKI6hYjQ0nrk7Tug\/qXQqOaoVVsdQ3h\/WzVW0\/BKcxPNkSKSMU9Gz55AVegM5FUfQrQUPsU1RfU0HXKXfbPFvfwBOSy1ZwLsffP925DpyBmlOe6FXItrkkWxpo692om+eNKi54kTU2UsqDjQVMGlBTZ3t9haQpUQbc05os5FuPicM83e8V30YXVjZrE6t7C\/kNWV3cYrlujpPQFCK3sx1XIhnXE\/mP+OyS3PmoEoMFq5cEVjEEO37GpxGu9siBSg7Xmg=="
+    "a6k6glcZwwo0aoZkSZM3EvOhw6xM9qGJD9sP3FJSrsbOSRMe1ah4mgvccz1Hy0Ap65UqsOCnhpMiSQWWb7SdesJijoS5jVQ1dPUQt\/2VoeDvFxx9UtcF07NTrFfqEPjGXbS5iQsFtGmAgLC2uZ3T0i5hDEff4LBpJKcHZl\/U0F6ojTnieTxhpMyc4fZnjSmbmEz1I4vUQ7KNmmS75\/kOVU27kcshtIa7p2t1hB+QQwwaFn9nbBLA2AA9BCInLzmT86GyPsS7rZMWwqq3cpfGf7RfPtGEQXdlCLFeF0vB8ygmtAelZFXZ9zrofJBfF4YIDG9JVIRANv6IOZCMg3IMNw=="
   ],
-  "posizioneCifrata": "JxgNg3N4bDkFUTk9pqi\/h9mFHYqKUHY3OZo\/2j7Uk\/\/ZIdhZ0FG0Tirf32LnVvJcqqH\/dYSR9f5hz7ElCpBpzj6uBiF1gVc0lP0L3cXK1ijVar3f2gl9s7Sd2Pw1cDi8EwqpuiiZ+A2nBkP0+3+Ju142V\/LdK0oSMR5rye1qw1oGWYSsnHTWBnvtQHCbenvFDKG9ByOlzLe8tbPr9IV5Gi4rd+XGpgekpXmn20utQnpnFtdmYIIbr+wkPvKQTpwpG7us\/lENsA4KC02WL3FYzLZuvNLb\/eEd0m7JU+KtKkDo4O7SlqoE4UHqeU0MKPvy\/BYMXWyVlgto8N4LCqJFhg==",
+  "posizioneCifrata": "S23iKUE4vAJRj6rTPr4vTcTMcx9XbisPG0fmNTRG1nRJZSk5flidiTS41s8jOvO3UZEbGwct3NFARPoN41ornQdqxilYgzyiIAiccKpte2PBURMeyMLCCsZx2PRbgLrzsHCgrbA0kQmRSBtiTzdpt1Bi3SLxGldMZ5qi3YAitsa9rWRf64\/iKm18pf6zo1YslXvXLJs9BA6FsTHHASp\/cdLOpozPes4ckTg7lG7OBEnGm9cYHBV3SihGiwQvW2V\/cjIDT8dp9RYsUScNdLvW3l7rmhjK6ZpO\/88rKSG556knLGQUIie3GTPss3JfQcKLC1Fvz4sVOTbDdL3kSQUd0w==",
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
