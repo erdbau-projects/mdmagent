@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 41,
   "dpcVersionName": "1.5.9",
-  "lastCheckIn": "2026-12-23T07:35:16Z",
+  "lastCheckIn": "2026-12-23T07:35:38Z",
   "profilo": "ufficio",
   "impostazioni": {
     "posizione": true,
@@ -32,11 +32,11 @@
   "ultimaNotte": null,
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "ugIygqEdR4C22cbgi\/MscGIjXMEcNSrgqfXHZorOcs5hKbfvqcJml6UN54Ng8EK1o9k\/OapZEk2FYNRUliC1uAZF2qLOyXCIRCE1MJBLXkMvXGVkERIhu548rXo8z9yoQG3\/1fb2hnk\/hJM4xrWmX7E9\/zUTthhW416PVEy6PIj9iGQg7LbSAXeD7q5CreXmGEJrFWVDpg5OQ5B7QDKk4awAKoZPNNH3zMK3RcV7kdDtjFOIGSgVyodHvmLNN+e8PBadr+CMTGz2Kxb1v61AEwopgk76O1A6cXEMxTCCRKjLMA2fKm21tfdr6XwOtVQfRIkGHdphENArGsCjnKD5Pg==",
+  "serialeCifrato": "kFBCtBQvsP05orfiDXPCVoknn4jiJ\/rwoTl4pwAP7QXh07UV\/rweRUHKYa9whDLZG5TRsSVRkyvC7njgoYU\/ZqQyeLij1r\/rH7QKo9NkXGMLKdJ5v9swAwb4J3oz03Ih4zQr5TRK0\/WSY6xFCn5P5+Z\/47CP7D+0ACQyvsNpyC\/Ojw5CQ7EajwVZHFFOzbtT\/QEwxDUtkFp9vwMtDbBftlpY5K0MK009LvGlXmYz2BOst+0ptuGU4nXgRgfbULwciDORMjBwoi1tdd5tFGrNOfGnijCp9YRD1zQFtDBT+KnbmVixx1bWfcqfkCbeBQLqddZHcAqJzxwhWQehebAJcQ==",
   "simCifrate": [
-    "t9NZe19F272kt0DBTiZEhhL9I5SfDAxj5+1IotDUcLsQ7DPzpVk1EXxKVvfDewo9+7bYjz0GRqI3VAJwd8Fh5tnP2GZWDI8XINUj5\/9E\/otpIFoNjQp9vpt89jSyRYuKDBNBQamR8W\/HgJg1\/hZCqS5s98eiwBE22MQOsHdVDS1BlQKLrIHTdyJa1ddRbVXRT9eZSeVNwdMnzZDAzndhTEOjYBlNwWEjxMvNnFIn5taTFO1u\/tQV054o+fai8qq1txFo7mtQ8K+cCmnIpGODfrQPBtFw62jxSMX4f\/SF2N9nc32u\/pwiADGyWocjXs922qXwXQgB9XghmPXQny4JRQ=="
+    "nat0mNZx8r\/ldINwvihBwqgDU5Fcy1ofV2kpnReda4x+2H5cvZrsWFolzP0kgYzVBygP1LwM05kGdq0lJgbcXCU4pOhOgz7YcgelZHXRpFsHQZYzkNL+BnQD9zhskuFwihw1Oq7JSsUweg3fRe\/+4cfiEzUt2V9wALvkDhSlAKlVw1r+n5qkdKhDIVkvBsQoOeEWVZ8TCIzfx3wc1yqxTU19lVndO1f34amSE7m29gsgvN1SJGcbYopV3Sgr715C5YsRLHhRHzem65u6+ixA56ljuXzCIAKka1NWZYMStPysKBpvo9i5Y8lMqKZrgsJC\/wtbwQkc2epnXbkTNNak0w=="
   ],
-  "posizioneCifrata": "2\/V5wGnrZ+k8nDsuUVFYA5TJrhHMJdgN4RHMkZ6hzFOqtQTlDOMm0WnMRfnYb+7M3\/mk9mMY3tfjATV74RW99ryfKsIF3LDamyo9L8\/AVNO7ggqGmX6ZcZtMUQ\/G7lZBb29T2YevW7rSUOxSyhQqcG6RqGVv6in6eAogvZZIOaT3ijphiBeyZlnszHUzo36xTrd20iWijJ8i39UMEowlRoZmtlaKifC98\/vf+aT1QhgzEtf9VFAmObO7j6IC2Dbd1KlymFqz2AeV\/kvp+hFkvworb12wlgSNlkGsgGZwQhrMuDXTOdq\/o0a\/s4n1hnLtBUb4i4K4nhnfSKVGGu1G1Q==",
+  "posizioneCifrata": "jKUWTZOCwAehhB06GzPJ+\/86ycnat2Kw1cKj+psN9oK6q7QoeQCBZy98FXYLUWSV+NltnRdG6SWBkQj1qx7idVIVUI6kNUkxVkU6HY3pjq6L3IMMKm0uEqiuK7Uk+YSUam6NnLNtECihsdYxUtIC+TIpn5sE504Sg2dTFOx++qKztxom\/a9Ko0SP4x1zERxS8hZbin5kTklem7t\/Oz6WW7KKLMoCQ\/39ubu0jCa7y7uX21woi3QSkvtZ0JXkjJMtlleiRtxJE5cds9nKVPZH7IF+oKOGNTfw283HJ7Iqg6rePxq\/TD+gZsmTy+wskgw5fZgXYXPBkx+a6xZmWvWGCg==",
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
