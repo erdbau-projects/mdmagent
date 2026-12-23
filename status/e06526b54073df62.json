@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 41,
   "dpcVersionName": "1.5.9",
-  "lastCheckIn": "2026-12-23T06:50:59Z",
+  "lastCheckIn": "2026-12-23T06:55:53Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -31,9 +31,9 @@
   "ultimaNotte": null,
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "lXcY3sALYc5X1If0ZN\/4U3j4q6jgIoz6N9BffII+uGvsvg4fpHhLnPGmbCllhgh4Q7ctKQa6FdV+\/dAqHpMgUe6vaCVyVknAK6NA1u8y87UV2CWUxyc3QZDohJAcFskwaI10ggtr\/BQSof9EJL56Z7M3yt8PCoUSLWLehOWo0kqUOihc8Z4JAA+H0rowfobu0tkKsrhwKdXzNvxLKykFuk5s6onKYxeLAh4ezPeKrsoR7isPrsGeh6v4k\/OP91RytN9PqaWrEFTz3sprsUE\/nARepWdpoAWabXlONpMmjV7j0mIHoThqmyf3jvR\/o8A9q5AhB9A7usp0KLeb+CF4bg==",
+  "serialeCifrato": "C4lNCzo2ot3Pr2tGyVgIVH7fy\/fMLZWSbdTg02oRiljjK2x58AWx3qxuNfcXjkQO0+\/tHPU9cEWPsFClQ8TCxz9ac4S0VS0pbbWP5nU2H0Dq5y1iniKQLIyGG8Rr+NdZeqDhXJ2Ai7lDUsVRD0d9D7ISN02NA13HLiEvFVcvsSTGLXibgqLTs5cO42ElV34jEwvsKYI0AAT0XKEdUC4QIrEP580sFP3bufNk\/4njOeNO2eY1bCLr2Go\/o8nVsdwSFhawQHB+PXLYkCc8lKM1gN3Wy88b5hpAePVaC9rrPPO5X3DVn5M3Z7EZ5okJFB2hsoMq3MU6Ydv73j6Xyg8icg==",
   "simCifrate": [
-    "5jdhTuWou+82hqXU2+23ud4v+eBZlML5Xs4I0WyFUWX+hCWTKGdu7Vwh7f5hRPU+E3E0GaMOPSCgtxtbVe1PQb1jVBhNJjFSQNC408+U70pIKZM5N\/Flf\/5qisVT87hhGEbOQ0\/gWMOBe6NCpH4TdyjEjLTwZjjUded7rGKD6UMUkEG0gSxw4iXvVoO88G7tBHi68kTqSk88ne+uKKEQaDX03THOdTNfHv7xRc8GPv3sLiRImPGYLellFiznp60Ho1af3yVSP+GVw2OrxSVowd415dfO2XBGbygMOH3u24Q8Ua\/MRm36uJpT2DitbFKsq+2FcY7qFpLWBfVAmUxN1Q=="
+    "QdV5TO9ArGHVIgI7ORMWPZiT6RzJC13w9tfP4eNy\/N9KNO9A3dabhYTDkNmlgANiKfnyXSXHzx46wNBrUQHg7DZ5SOtIpmf3rNfmOa2Yp+EElpmC4TbSMMxq909c+ww+H7YTtM1It6NvN19KRnwroO47m7cG\/ZFfBzCHp0QDvwWBIrF1rbIcc7\/O5cdIqp0ud0KsYZnn17B\/QA7HgjI6ICJPBF9JnUGrgHogJUK6VpNvjCIXXUb4TPzyDrO1j9wvH3Mgi+wUstOsBmJ7uma22k\/\/dd66P9ffRlAPfeNj2uzIoJcFM1lwi4udMqUM1ppPdWNfrVqs6iX+HtuaOiKQLg=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
@@ -58,7 +58,7 @@
     },
     "com.google.android.apps.maps": {
       "installed": true,
-      "versionName": "26.47.01.1022347503"
+      "versionName": "26.50.01.1037654286"
     }
   }
 }
