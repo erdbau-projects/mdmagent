@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 40,
   "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-21T05:56:40Z",
+  "lastCheckIn": "2026-12-23T06:49:17Z",
   "profilo": "ufficio",
   "impostazioni": {
     "posizione": true,
@@ -31,11 +31,10 @@
   },
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "Cw6XPJ8UoK9cIrgI8EUYwVjBGQepfus02V0Il7mXtfJH3dzU4HJQ7MwxtvnlgXcLg\/XipybXMzQrdtPU7Pt5vgUFgtsr+eaw2hEYv5kcQKcwXTgn3BZHcv1fyagrtuF98Qw4B5Vfn\/eyfHaiaJVsO0mF1XT3zoRekQLgEQDS65PoTzLU8d7obxJ9SDJF0qPS9EvBIt4pL3qRBVjn2\/bwojVAPFzyl9fSji3RrTnZwPBKKEaU7cPGBQ8SeheOmaCyyDCOmTyQViSEjZ1hrYPSWvan0XBA+TkLfUsvifOHPIA42a+sdM5sG\/jJAglt5j+DQJQe2xP9j\/LePXtDcNVKQw==",
+  "serialeCifrato": "tjBEu8svcQdIovNhlzGhJqu4hP70cZm768C2MJ0KkREwYuUmus\/am8HCudGkhdkicKpqMGKvHTMPVSULQm1OafBgnbgHKUA4ncTU5qeddBi\/tNeHQdKjpGQcfgx4nlKT9DsPLSAKRJ0e481sLqacMb31rbfxZMkfKuoWKRdFaWCczGAoSjPWyRn\/djn+eOpWpmb5jknKkxjdjsW900JfpM78Wf8pp+gTat2r6U4wVeE7s\/CvZ65VnVeCxmHnAvMjTo7sHwcgq4NRybe7dEdYKiXyhvSOOhQvSx7oIFVdJLOLBHVOhXn\/kopTOn7KI89n3YBFpyNzy\/lZqmJxlw7GfA==",
   "simCifrate": [
-    "cBdtj3oEEgSuLPgn\/hM9RgLbOX1UVDhBBvZLEGCOay72kpUBva2Xa3WfEJq22KJtUExs1sbddeoZ1f0GIy7Z9i8nZaASbVGoESQoWtbOj9iQZSQIjvdVWhv3d7jl9MAJtu\/QecfOXueYjlwZKYNKISBpQKAixMJ4u1rjVQQ0bNr34f8cH7xga9kZdSAhs14rJ5tF11N+PgnLzvYnEerlTbowTMtqUPZA14\/4kXCUfYJZ9gr6cC3JrcAuAc\/92aSmMm8ZstHE4LoZHP9RNfsSbKuTeRXVFENAEDixm3TUeOgq+t3+M6OIFdvgtXjvtAsTjuUf0bApi4cyXuLej9Q59g=="
+    "FBEmebHjUfQSMuCeX43eZS\/YjcQUmB0CDUbC6FRIfBhdSpCk1jA3vALXQLu+B54UQ24C\/V8fqPL3ky9phYtV3aKcX78uXc9NvzluXQiz3iA5+O7IYa9f9ZTX\/1bC3EJIWQoz8ReCwyR6++KnDjPo0vtN3bqmxc5vxIogHVCevHq8wpQWHMAih2J07wxYjTtV5sH7LeD11RP1eEHeATOJr+\/iBj7JnVhDM0W66IHSY6NhFLTVTEQ0IFsCzalkV4yO764QCgCrQTrY\/+cUNcoskrSrgfH8PdoI2qI8WyepYQmhYX6ov4Kx73k5yehHq5RO+xRz4\/0Cnl9cAY4SE8ffUA=="
   ],
-  "posizioneCifrata": "8hBhHvzzWh1dRwNbT4pd3Qg62s9iLLTckCFB\/pOo26FU2Y4jNPP9k+6gTUdHqSf\/hNu8Bj4S7uLQRaJRH9EVD3k\/VB2FlmjRfxmUpM3yOR1otcu5z7gGVKQxrpRNpJEcMugANSQmhRnPZqVtUnkWJ6wLqXhDM4Lrh5pFG+RgqcX069e9rNrkWCaaWsUpHuG5psrpJpdRdVXMp1b7F+t0ZoMretv3Eibn4CEnT6wN5MzYQqkuFO1nGUSOyIdT0R+72HK6RKA35YEIJSlEKzpASQQOVxXP9elkp3cEhtAB6zr72zmFzgpyIG4QZcunebNq8DZK9qIB8VnjWFfy76+bCQ==",
   "apps": {
     "it.rentri.appmobile.firdigitale": {
       "installed": true,
