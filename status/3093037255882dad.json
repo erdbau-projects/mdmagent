@@ -1,9 +1,9 @@
 {
   "serial": "3093037255882dad",
   "model": "SM-X236B",
-  "dpcVersionCode": 40,
-  "dpcVersionName": "1.5.8",
-  "lastCheckIn": "2026-12-24T05:48:34Z",
+  "dpcVersionCode": 41,
+  "dpcVersionName": "1.5.9",
+  "lastCheckIn": "2026-12-24T05:49:26Z",
   "profilo": "camionisti",
   "impostazioni": {
     "posizione": true,
@@ -28,11 +28,12 @@
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
+  "ultimaNotte": null,
   "lingua": "de-DE",
   "linguaIso3": "DEU",
-  "serialeCifrato": "AVuwaToBN5WjUCubZcki4DoTOMtc6S4AoUdkax6A3DojlfYgZnbSNU3BmlgFdLzDLTCHWeTgl9hf9jJU+tjSKQOMl2klECbkiUjLvWrYftv4gfdy8j3o6txCYS45\/W7BZbEdZqieCXZ4lNg4TRbvyHxZb5Y\/QJVioCPfjnoett\/Gi3lXSb3TL2BD2QQT5h0Ug7vs\/lzn5bBx9pIxT8esyyj6bxDa1S9qNG0eaCMGqbjpp25Kg1JJuKZJVjugy6Jy\/YE\/l3f0ABjbb5DZ2oKe2T4p9EKk+GGC65\/WeLCqfm8B\/XgHFEqT0l7YvTYXabnrY2Ce+kW95YNzbeLOkptbnQ==",
+  "serialeCifrato": "5rFg\/WJAxjpy1pnNcajPTKZLnNuSw1gIJksnX6+61Rjmq\/IOJX+jTgGeizmJ25Sp6G85qajt0IaH79Px1XtiCdfQ7vr3DsLHV8DyW5MfRPGjUhxxkDFOozoadZ9FZqQP84tN82Urg4wY9McM\/kK\/SlTcqc5Qwx5i59IFpfgXnVFQe0j06831UbvkfwSyW\/Mf+DwvNAjVhLQzwx4+nxd6N8IQ9T\/4+n7VJK0wfqQujhWVtoYhFszJpsWx8PYTVdWWduaPaRlGIqeYrRa9v2ir9Z+lJulTWCsYY8VIzsvq4JMhm3+9Dg\/tYBuv3JpW9aH371fNYyrke45UFN4Kre\/S0A==",
   "simCifrate": [
-    "eXbVEgUhPnKBgL2aXxraVcUgx137io6Kxw4UBFu2GAMwAi21vdIp8WdPXVk8ITPjImVm9KLs0V1UOFXxGOc\/vcfWy6Ic6zZ4opQAbMs+Aw3gNcvPZdgC6CuGvEXZvbWzuQYQTz4ADzBXT\/JkSzSdkmBTXy+e\/I8mqmgo6k9VdhVkvFuJ9pUoaRWiGrGDVogT4W46Y8vCRgjazTpzhvSgcjf0FBQ8s2MmwkkPxquR49Qg3LoQkP00HY1vkYtXmiSNn4ZhfiV4kYBNGtPYWb\/H4m3Js8QPvWAf0VonyITyvz9gv9wvCzfiGVBoEXpVLV\/fhfoDKHpyndaBtnBaoFq3VQ=="
+    "4TU86CMwxCrVRm+5Lz8PzBGvGZyjXmEi6MY0Y0jFLOP1izmGc7i1absyXU52npiZNPX+f3LYcTgYPocVX+CJH1GyVuRmWtD21fZrKZmA4ddKIoHhKi4SGW\/rKZty68hB0VZHPNwB3agwTHdOsUfRACaCV9tGGbRt\/usfyF\/9mtBb+q2RdbZmlula5CrU47kGtH8MXbvHAgSNVm3BNEP\/VnvbS6L6Ohuinz1R7JammahH3e+l0zNwPCOIZa6vSC+dygKojARDnOJyO83HCDuEJ6yBzm6aBtpmSq+BfqjB2Jr6m854kDdD0zhHNxPUqSdJ01QfPIi0\/Rwpm+NoYp7g9Q=="
   ],
   "apps": {
     "it.rentri.appmobile.firdigitale": {
