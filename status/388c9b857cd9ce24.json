@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 41,
   "dpcVersionName": "1.5.9",
-  "lastCheckIn": "2026-12-23T10:12:16Z",
+  "lastCheckIn": "2026-12-24T20:25:21Z",
   "profilo": "firma_it",
   "impostazioni": {
     "posizione": true,
@@ -30,12 +30,12 @@
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
-  "ultimaNotte": "2026-12-23T02:11:42Z",
+  "ultimaNotte": "2026-12-24T02:06:37Z",
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "4P0MsitwndEL47c2goWlU\/Vakf88YCaYwI+sJ2V+s7L5NHdTWRw0NB5yEOCo8ZYCKyCRxOKnBRkYn642+iIFd6NVBDT7cMsG+Q+Cbqj5HDH5sgFfOOVUVRmJNoV8PYqjxt1GDcl5UNSGhKIJiQ3YgEaTNgavagNh9N9g8oIfjMFOsT4gDmpMSw1\/wmSQxy3IUUMX1ED1IlOK3eC3Hk3Juwc\/lr0gfx55duFbjxS1LZw1Fcjq\/9IY25\/YRKpsAaS7tnlqPp3rByB62GG+PqWK1\/ZTb3qPR6nrczZRYFx7tTG\/\/2cK\/t3vqrpj\/6WlUMJOQJUTHDF6v+\/gphvon2nkQQ==",
+  "serialeCifrato": "TGXec12T0\/2rRHSjSpMoSxGYc2abKbxru3zp4jGWKpgrbthjFB9symtt1xBfvJdEapboc2y6dNyEHrC\/Zhya0nFbNuSM6leQIWeKcHe+zEAyGuxtJyuE2Gpb+JPY+N9su3p16328wZVg4Ng8p3IgvG\/B7PdMKm95yPwWKSdEpylg9EC8Ic\/AF5JTwYRnLZQmWqYV3vE+2sB6aqsyKefQipwSOWbUnQ11kNaHzSMme6HCkbwyHiL31vdzh\/o1pl3yQo25e8qsaxqWYoNA0GPcqYCqvTjWzKmoEUFiuMIBjbDQMoRiu8H3kt5Nq6RlAEEVs7fczfUBA739oF27JHR0+w==",
   "simCifrate": [],
-  "posizioneCifrata": "Jmefo1uU\/9F4eh93UAXbsA+V0hAwINasqJIwGlVSpWwo8mvxZbV74GL8069RNLUPAvGwZYVHzdQM1g0JeCnumL0mbdZUVXh1WNOMszR0sXyTeRlhAqLD4oNUXM5ydFMV2TKHKDvJJnXeusJxQK0waGkjI\/V2EIiMJwtR\/dednr4s90KaZWnbGnaNSbwbm887YtW5rr8KNVt7u3sloa5wJBEzxv+1klvDIxH6h9\/T5+GWbUdzp2Bu4cDvg+iCZTDiJxl0+KL0tixJZgrGNIa68M8I8GVXQvEHgXcPbjB7tJjRndihy2aF9lOmDoZ1+PsYKR4hPQZvluvVm\/GuVSoTFA==",
+  "posizioneCifrata": "n+ZizAYruNS8re37M6SRAxTZLpC36uDDse64SP+4i119yEUsiHsuH1d0upqLDaqw41j5\/PME8n+tXCLJzAqndcvFaU9Ok5O684nY15TOYk1wv2Yd2yQFu\/ksC2NtMw06P9IiS6OtWr0r6a+0LP+4HlJUKBCsd6W1z3WIMgsOih+YlRrI7OW7UazyQV8RFnJ4SNxVzk9HtOTsvGYzVi0IfuhCjwidDtnefAXMwmZt7CMCYQ2PHyZseFtJuIL31QA5RiQe1hlaqXL7XIJ3y1tcJRzgN\/Mn7e8CiTnmTQzhy46CqVqSzqEDlp9c9SMHReJTg94MFh\/mdz\/RguZwTAko4g==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
