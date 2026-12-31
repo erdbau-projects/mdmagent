@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 41,
   "dpcVersionName": "1.5.9",
-  "lastCheckIn": "2026-12-31T01:19:00Z",
+  "lastCheckIn": "2026-12-31T02:00:54Z",
   "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
@@ -28,14 +28,13 @@
     "playStoreAperto": false,
     "schermoAccesoInCarica": true
   },
-  "ultimaNotte": "2026-12-30T02:00:50Z",
+  "ultimaNotte": "2026-12-31T02:00:54Z",
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "FaPn7c+dtyypfGhIk7GabiBvRXPAnphbG1jOtJrD0KRXUyWjPQ9er8ErAJX\/KBhIPrUJWzIcDw33V8XRNvl6Cwn1xNLHaFWFHbp4pplDfSmBZ0hod226+xR57PXydK701jwWakbmtvT4e\/Toz+KFDxIufeWKGAV\/peVnZmlaAkOck15OLfwCqnpLTsCi9AfwbeLhinmgm+apvUgKs6WPkqJna7xWWC+34YOoUp2nnCReIjH7VmMLo6GMG1uJW6KbYkOxszm+DfWC5d\/Gw9quQsBR1fqJipEAkevNQLJbkdl5tqXP0y310M4W1wmSKZwuTVtg1qTtJSa\/tsI20UG6zg==",
+  "serialeCifrato": "4SGl1vfSKLkVGVIaE0eu8h0eRfPw+cDNu50G\/3wOB+j9eU4oa8EssNUXtvrGAir4o9tiWm+zPCB\/v6ssJx5U7b1JMPTyGZUmzO\/tMBHolw3wYwKuIge5zJWJAuFzcUhVkdq7Pu4OpfmVfMxpUlsDOhaMMr\/SDxnsArM\/txQ7JsY6+fVU65PbPGiXWQ\/lqmMRIvi5HUfZjHnHOANbCul1MlzJMQzmSca+9MLlyFkQkv4Hd3UMCL8NnbKd8Yfq0YDervtCy7\/3A9xvLVQL89Y9QxyfFzAVAMzH2AJzgTc09CWMs7g\/T5gHSWq4JXFtYg3w8Le1TXzrPTznMayyQ+AQIg==",
   "simCifrate": [
-    "A39w8sPWG\/f8hsgpI2+WZwBE0mcVuukmGlUQWRmkPDvwGWf3Op7XXgKkyNtjEOet85JGkrn5l1VmvaFyJi0oFRC6ZH9EfgmBCcZ0vY7hih9s\/hWrDdDjFkYHXLdwuAzluSN7C9H2S+M5yPiNg3nYtBBzP3xeR6YRUB1TwQ9hz7y\/N4W4nmoXiqmwWsD9GOStngyOwTSCjZOa0kAAWgNKobOhjdIDatwhRzPer+F3MXY0eVi+lyeBAY1S3AeLZEz0QHoXb4Dsf2yQWH8s9FEA1vHxE0yFBT+vbz9\/uPtSSjFhJgdM6J5CEgJNtWouSj7XarGKRAaOGJ6\/YMdljSPzeQ=="
+    "FoEfEMBlzJj9FsqIlnG\/fIHtZxV1WAUHXi8zC2wIw+MoNDbZpdvPWw7DlgPLEnhm8NhL24YJD4NS6HT5UkPcA0aAaNjVxYRlK7RkNorkV+cYTPgE898CVhWbw2Ts7sJ7ArU611KDnmM7ViUw30LH\/NLS1rY4a2Bb1GIVpMUtx4eyqBS1M\/jfumhOFR0u\/u8OoRv8ScVvDifaz4bDWQDSWSw+Y+zt5O9m3u3dwp9g+92CkiW3mH93gZW+4sZ9v7G6J7FGiUGU7TQeQTa4LVY5H1PFgbsHdlNBzJR2wl114AfR\/w5EnwEI8AWei\/EeFhM6bpsDbVUaRdrtfjbnaue4Ig=="
   ],
-  "posizioneCifrata": "hK8Llly3Z37CV2JtOtzm8JQg5vtVDAtsNfdeq3xi0AGLtfJY8G92UDhdCt\/rWTvTwQxArzmipr1jobTGWXx2o4mdiRSC9EKB1Q4NsYOhF2sUzqSP+8Pnl3MGLxPWl0ePxgko8egEQwwzvfaFGIg\/GCgWQnJdVD51nwowScm5Z6qgFOI+oi0lyFTsVwOxnoWAdS2Cqsh9\/X0ZN05+VNflVgE1XVCWMIO0z65xNsBYYSlIt4hD9Q0sJlmYGYsi7rhEMtq7xDoRliAHk4TnhjZreQfM9nYt0LoCgTjB+9FrWNzcdD04KiCLZqTM6qFeHjVyMx7B3l7TN60eG1Z\/RvtXYA==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
