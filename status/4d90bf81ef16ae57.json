@@ -3,7 +3,7 @@
   "model": "SM-X236B",
   "dpcVersionCode": 41,
   "dpcVersionName": "1.5.9",
-  "lastCheckIn": "2026-12-31T02:00:54Z",
+  "lastCheckIn": "2027-01-01T00:01:20Z",
   "profilo": "servizio_neve",
   "impostazioni": {
     "posizione": true,
@@ -31,10 +31,11 @@
   "ultimaNotte": "2026-12-31T02:00:54Z",
   "lingua": "it-IT",
   "linguaIso3": "ITA",
-  "serialeCifrato": "4SGl1vfSKLkVGVIaE0eu8h0eRfPw+cDNu50G\/3wOB+j9eU4oa8EssNUXtvrGAir4o9tiWm+zPCB\/v6ssJx5U7b1JMPTyGZUmzO\/tMBHolw3wYwKuIge5zJWJAuFzcUhVkdq7Pu4OpfmVfMxpUlsDOhaMMr\/SDxnsArM\/txQ7JsY6+fVU65PbPGiXWQ\/lqmMRIvi5HUfZjHnHOANbCul1MlzJMQzmSca+9MLlyFkQkv4Hd3UMCL8NnbKd8Yfq0YDervtCy7\/3A9xvLVQL89Y9QxyfFzAVAMzH2AJzgTc09CWMs7g\/T5gHSWq4JXFtYg3w8Le1TXzrPTznMayyQ+AQIg==",
+  "serialeCifrato": "CGFpSyOwNLIDuIPE6Zv8ijr8E00g4N6Nwtv6gQLVd+uHcNeeHi6R77MVeUAFFYWoVm6Uwm3h6oTC8r0OBsJpg6GS9LxmCQtozdKIACivrFxENz0Apa0AMEu34oBaFot\/3vONH0Z7CJUZhxNFb5yTr0bdsUGN9+VcY2r2j+aKQaF+TVsKCunPOPks7hNUjuzceQpuNpV8XPU4qE9aQIv7QAleFdUxUB\/\/T44pzMKxI4GiSZ361EhyHWBpLSqChSMkOmM1MvPjKrOe8kCnL8vrIYhZ0S5BmpOpgPIj69Nu2h0DImn9r3BX0TPm2gpk3uDdEMlyfC\/6lzinyKgdqSeJ4Q==",
   "simCifrate": [
-    "FoEfEMBlzJj9FsqIlnG\/fIHtZxV1WAUHXi8zC2wIw+MoNDbZpdvPWw7DlgPLEnhm8NhL24YJD4NS6HT5UkPcA0aAaNjVxYRlK7RkNorkV+cYTPgE898CVhWbw2Ts7sJ7ArU611KDnmM7ViUw30LH\/NLS1rY4a2Bb1GIVpMUtx4eyqBS1M\/jfumhOFR0u\/u8OoRv8ScVvDifaz4bDWQDSWSw+Y+zt5O9m3u3dwp9g+92CkiW3mH93gZW+4sZ9v7G6J7FGiUGU7TQeQTa4LVY5H1PFgbsHdlNBzJR2wl114AfR\/w5EnwEI8AWei\/EeFhM6bpsDbVUaRdrtfjbnaue4Ig=="
+    "3B7S9PjSePyTv+MnIfaXprhfTrjGAvXl\/fXUxrhhOoqD81zMckLhECThatLbDDqN84zgVA1FaTTW6NBZKCi+8Qmh3mltXzFjK4s1uMIJBKNQzJfI+pqz7dYT+MgNJBgzo5n1EiRxvQG1I8KkEx6evHEvCnzuv\/eH5hSV59WSN697QdHAHeClJakqkpDK5ZHO97hX8so\/8qoZSn\/HBz2\/4tJNkravTFTgOsBcjIguvWqcE1J9Cb+XAwFZ6Nq4p+IAOuowAtOPKe9WdlNznPHpYVBqOy\/acrocPp7WTMCN9nrhD+utC2acdPGS8wCl4nHHWYL2gdVn5YlSDRX53L5fFA=="
   ],
+  "posizioneCifrata": "EZ03MLnsbqI7+EoDZMI2LUsdHMfNMMJv\/doSbqDYSgheZGf7Y5eNkTvYloHEm4YkMtxBaBdZFI+QpW1ViKXFlX6\/J3wxXvokBSL9NsI21R0ywHfdGSnCOtsGfM7P+KaRy2181aPAwObaGZLv8tw+yBBbYMcxufQbQ4\/I6p5WY4tw9+lUvaE4Lq4CY377Fe1cJcQGQEuHvx+Tj+q7xbTZW6NRGjhEvPjMFciDKfnETsgQ6SGUC6UmGYbiZ+JZoMM+cc7IG4B7nmMy+P5fmiUGkpXHSi37gPL3hkhIGybpFmVe1jm5l2dczb818znNWXYKm+ipYB3E3odJlwQ8MfOvpA==",
   "apps": {
     "com.sec.android.app.myfiles": {
       "installed": true,
